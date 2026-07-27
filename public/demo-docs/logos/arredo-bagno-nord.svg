@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" fill="none">
+  <rect width="240" height="64" rx="8" fill="#1e3a5f"/>
+  <rect x="12" y="22" width="36" height="26" rx="3" fill="#e2e8f0"/>
+  <rect x="16" y="26" width="12" height="8" rx="1" fill="#94a3b8"/>
+  <rect x="30" y="26" width="12" height="8" rx="1" fill="#94a3b8"/>
+  <circle cx="30" cy="18" r="6" fill="#cbd5e1"/>
+  <text x="58" y="28" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Arredo Bagno Nord</text>
+  <text x="58" y="44" font-family="Arial,sans-serif" font-size="9" fill="#93c5fd" letter-spacing="0.8">SANITARI &amp; MOBILI � PORDENONE</text>
+</svg>

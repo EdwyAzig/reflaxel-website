@@ -1,0 +1,523 @@
+/**
+ * Flexius Showroom Manager — tema demo (blu elettrico + indigo del logo, sobrio).
+ * Attivo solo con html.cms-demo-active.
+ */
+html.cms-demo-active {
+  --brand-primary: #3b82f6;
+  --brand-primary-dark: #2563eb;
+  --brand-primary-soft: rgba(59, 130, 246, 0.1);
+  --brand-primary-ring: rgba(99, 102, 241, 0.25);
+  --brand-primary-shadow: rgba(37, 99, 235, 0.22);
+  --brand-secondary: #6366f1;
+  --brand-teal: #22d3ee;
+  --sidebar-bg: #0c0f14;
+  --sidebar-hover: rgba(255, 255, 255, 0.05);
+  --sidebar-active: rgba(99, 102, 241, 0.14);
+  --surface-bg: #f4f6f8;
+  --flexius-charcoal: #0c0f14;
+  --flexius-accent-line: linear-gradient(
+    90deg,
+    rgba(34, 211, 238, 0.45) 0%,
+    rgba(59, 130, 246, 0.5) 45%,
+    rgba(139, 92, 246, 0.42) 100%
+  );
+}
+
+/* Bottoni: blu → indigo, leggero, niente glow eccessivo */
+html.cms-demo-active .btn-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #4f46e5 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.18);
+  filter: none;
+}
+
+html.cms-demo-active .btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2563eb 0%, #4338ca 100%);
+  box-shadow: 0 2px 6px rgba(67, 56, 202, 0.22);
+  filter: none;
+}
+
+html.cms-demo-active .flexius-brand-text {
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+html.cms-demo-active .flexius-brand-accent {
+  background: var(--flexius-accent-line);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.cms-demo-active .flexius-wordmark {
+  color: #f1f5f9;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+html.cms-demo-active .flexius-demo-sidebar {
+  background: var(--flexius-charcoal) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+html.cms-demo-active .flexius-sidebar-logo-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+html.cms-demo-active .flexius-sidebar-logo-plate {
+  position: relative;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  padding: 2px;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #11151c 0%, #0a0c10 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+html.cms-demo-active .flexius-sidebar-logo-plate::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(ellipse 100% 80% at 50% 0%, rgba(59, 130, 246, 0.14) 0%, transparent 70%);
+}
+
+html.cms-demo-active .flexius-sidebar-logo-img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 10%;
+  border-radius: 6px;
+}
+
+html.cms-demo-active .flexius-sidebar-title {
+  background: linear-gradient(90deg, #93c5fd, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.cms-demo-active .flexius-login-panel {
+  background: var(--flexius-charcoal);
+}
+
+html.cms-demo-active .flexius-login-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 80% 60% at 30% 20%, rgba(59, 130, 246, 0.06) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 50%);
+}
+
+html.cms-demo-active .flexius-demo-banner {
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  background: rgba(99, 102, 241, 0.06);
+  color: #4338ca;
+}
+
+html.cms-demo-active .flexius-nav-active {
+  background: rgba(99, 102, 241, 0.12) !important;
+  border: 1px solid rgba(99, 102, 241, 0.15);
+}
+
+html.cms-demo-active .flexius-demo-sidebar button span[style*='brand-primary'] {
+  background: linear-gradient(180deg, #60a5fa 0%, #6366f1 100%) !important;
+  box-shadow: 0 0 4px rgba(99, 102, 241, 0.3) !important;
+}
+
+html.cms-demo-active .bg-emerald-600,
+html.cms-demo-active .bg-green-600 {
+  background: linear-gradient(135deg, #3b82f6 0%, #4f46e5 100%) !important;
+}
+
+html.cms-demo-active .hover\:bg-emerald-700:hover,
+html.cms-demo-active .hover\:bg-green-700:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #4338ca 100%) !important;
+}
+
+/* Piano demo — integrato in sidebar / menu mobile (non più flottante) */
+html.cms-demo-active .demo-plan-indicator {
+  position: relative;
+  width: 100%;
+  z-index: 30;
+  font-size: 0.875rem;
+}
+
+html.cms-demo-active .demo-plan-indicator--mobile-menu {
+  z-index: 70;
+}
+
+html.cms-demo-active .demo-plan-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.625rem 1rem;
+  min-height: 2.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgb(148 163 184);
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: left;
+  transition: color 0.2s, background 0.2s;
+}
+
+html.cms-demo-active .demo-plan-trigger:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+html.cms-demo-active .demo-plan-trigger[aria-expanded='true'] {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html.cms-demo-active .demo-plan-trigger--mobile-menu {
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  background: linear-gradient(135deg, rgba(67, 56, 202, 0.14) 0%, rgba(37, 99, 235, 0.1) 100%);
+  color: rgb(51 65 85);
+}
+
+html.cms-demo-active .demo-plan-trigger--mobile-menu:hover,
+html.cms-demo-active .demo-plan-trigger--mobile-menu[aria-expanded='true'] {
+  background: linear-gradient(135deg, rgba(67, 56, 202, 0.2) 0%, rgba(37, 99, 235, 0.16) 100%);
+  color: rgb(30 41 59);
+}
+
+html.cms-demo-active .demo-plan-trigger--mobile-menu .demo-plan-trigger__eyebrow {
+  color: rgb(79 70 229);
+}
+
+html.cms-demo-active .demo-plan-trigger--mobile-menu .demo-plan-trigger__name {
+  color: rgb(15 23 42);
+}
+
+html.cms-demo-active .demo-plan-trigger__icon {
+  opacity: 0.95;
+}
+
+html.cms-demo-active .demo-plan-trigger__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
+}
+
+html.cms-demo-active .demo-plan-trigger__eyebrow {
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  opacity: 0.88;
+  line-height: 1.1;
+}
+
+html.cms-demo-active .demo-plan-trigger--nav .demo-plan-trigger__eyebrow {
+  font-size: 0.625rem;
+  letter-spacing: 0.05em;
+  color: rgb(129 140 248);
+  opacity: 1;
+}
+
+html.cms-demo-active .demo-plan-trigger__name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+html.cms-demo-active .demo-plan-trigger__chev {
+  opacity: 0.9;
+  transition: transform 0.2s;
+}
+
+html.cms-demo-active .demo-plan-trigger__chev.is-open {
+  transform: rotate(180deg);
+}
+
+html.cms-demo-active .demo-plan-panel {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  left: 0;
+  right: auto;
+  width: min(22rem, calc(100vw - 1.5rem));
+  max-height: min(70vh, 28rem);
+  overflow: auto;
+  border-radius: 1rem;
+  border: 1px solid rgba(99, 102, 241, 0.22);
+  background: #fff;
+  box-shadow: 0 -8px 40px rgba(15, 23, 42, 0.18), 0 20px 50px rgba(15, 23, 42, 0.12);
+  padding: 1rem 1rem 0.85rem;
+}
+
+html.cms-demo-active .demo-plan-panel--mobile-menu {
+  position: fixed;
+  bottom: calc(max(0.75rem, env(safe-area-inset-bottom, 0px)) + var(--mobile-tab-bar-height, 56px));
+  left: max(0.75rem, env(safe-area-inset-left, 0px));
+  right: max(0.75rem, env(safe-area-inset-right, 0px));
+  width: auto;
+  max-height: min(62vh, 26rem);
+  z-index: 80;
+}
+
+@media (max-width: 767px) {
+  html.cms-demo-active .demo-plan-panel--nav {
+    width: min(22rem, calc(100vw - 1.5rem));
+    max-height: min(58vh, 24rem);
+  }
+}
+
+html.cms-demo-active .demo-plan-panel__head {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+html.cms-demo-active .demo-plan-panel__eyebrow {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin: 0 0 0.25rem;
+}
+
+html.cms-demo-active .demo-plan-panel__title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+html.cms-demo-active .demo-plan-panel__price {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #4338ca;
+}
+
+html.cms-demo-active .demo-plan-panel__desc {
+  margin: 0.45rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+html.cms-demo-active .demo-plan-panel__badge {
+  display: inline-block;
+  margin-top: 0.45rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #4338ca;
+}
+
+html.cms-demo-active .demo-plan-panel__plans {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+html.cms-demo-active .demo-plan-panel__plans-label {
+  margin: 0 0 0.4rem;
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #94a3b8;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-list li {
+  margin: 0;
+  padding: 0;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.4rem 0.55rem;
+  border-radius: 0.55rem;
+  border: 1px solid transparent;
+  background: #f8fafc;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-selectable {
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-selectable:hover:not(:disabled) {
+  border-color: rgba(99, 102, 241, 0.35);
+  background: #eef2ff;
+  transform: translateY(-1px);
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-selectable:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-loading {
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-current {
+  border-color: rgba(99, 102, 241, 0.35);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(59, 130, 246, 0.08) 100%);
+}
+
+html.cms-demo-active .demo-plan-panel__plan-row.is-unavailable {
+  opacity: 0.55;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-badge,
+html.cms-demo-active .demo-plan-panel__plan-here {
+  font-size: 0.58rem;
+  font-weight: 700;
+  padding: 0.1rem 0.4rem;
+  border-radius: 9999px;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-badge {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-here {
+  background: #4338ca;
+  color: #fff;
+}
+
+html.cms-demo-active .demo-plan-panel__plan-price {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+html.cms-demo-active .demo-plan-panel__cols {
+  display: grid;
+  gap: 0.65rem;
+}
+
+@media (min-width: 420px) {
+  html.cms-demo-active .demo-plan-panel__cols {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 0.75rem;
+  }
+}
+
+html.cms-demo-active .demo-plan-panel__section {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.35rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #059669;
+}
+
+html.cms-demo-active .demo-plan-panel__section--muted {
+  color: #94a3b8;
+}
+
+html.cms-demo-active .demo-plan-panel__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+html.cms-demo-active .demo-plan-panel__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #334155;
+}
+
+html.cms-demo-active .demo-plan-panel__item--on svg {
+  color: #059669;
+  margin-top: 0.1rem;
+}
+
+html.cms-demo-active .demo-plan-panel__item--off {
+  color: #94a3b8;
+}
+
+html.cms-demo-active .demo-plan-panel__item--off svg {
+  color: #cbd5e1;
+  margin-top: 0.1rem;
+}
+
+html.cms-demo-active .demo-plan-panel__hint {
+  display: block;
+  font-size: 0.62rem;
+  color: #94a3b8;
+  margin-top: 0.05rem;
+}
+
+html.cms-demo-active .demo-plan-panel__foot {
+  margin: 0.75rem 0 0;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  font-size: 0.62rem;
+  line-height: 1.4;
+  color: #94a3b8;
+}

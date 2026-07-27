@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "description": "Documenti demo fornitori Flexius — anteprima HTML con catalogo interno",
+  "buyer": {
+    "name": "Flexius Industries Srl",
+    "logo": "/flexius-industries-logo.png"
+  },
+  "suppliers": [
+    {
+      "id": "sup-profili-design",
+      "category": "profili",
+      "name": "Profili & Design SpA",
+      "logo": "/demo-docs/logos/profili-design.svg"
+    },
+    {
+      "id": "sup-gres-italia",
+      "category": "ceramiche",
+      "name": "Gres Italia Distribuzione Srl",
+      "logo": "/demo-docs/logos/gres-italia.svg"
+    },
+    {
+      "id": "sup-rub-lombarda",
+      "category": "rubinetteria",
+      "name": "Rubinetteria Lombarda Srl",
+      "logo": "/demo-docs/logos/rubinetteria-lombarda.svg"
+    },
+    {
+      "id": "sup-arredo-nord",
+      "category": "mobiletti",
+      "name": "Arredo Bagno Nord SpA",
+      "logo": "/demo-docs/logos/arredo-bagno-nord.svg"
+    }
+  ],
+  "documents": [
+    { "id": "doc-ship-003", "kind": "DDT", "number": "445/2026", "emailId": "em-001" },
+    { "id": "doc-ship-004", "kind": "DDT", "number": "118/2026", "emailId": "em-002" },
+    { "id": "doc-ship-001", "kind": "FATTURA", "number": "1204/2026", "emailId": "em-007" },
+    { "id": "doc-listino-gres", "kind": "LISTINO", "number": "LIST-2026-01", "emailId": "em-006" },
+    { "id": "doc-mobiletti-001", "kind": "FATTURA", "number": "1897/2026", "emailId": "em-009" }
+  ]
+}

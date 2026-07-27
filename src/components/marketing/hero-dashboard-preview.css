@@ -1,0 +1,442 @@
+.cms-hero-preview {
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --radius-card: 12px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.05);
+  --brand-primary: #3b82f6;
+  --brand-primary-dark: #2563eb;
+  --brand-primary-shadow: rgba(59, 130, 246, 0.35);
+  --radius-btn: 8px;
+}
+
+.cms-hero-preview .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.cms-hero-preview .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.cms-hero-preview .hero-preview-logo {
+  max-height: 40px;
+}
+
+.cms-hero-preview .hero-preview-sidebar {
+  width: 112px;
+}
+
+.cms-hero-preview .card {
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.cms-hero-preview .kpi-card {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  padding: 0.5rem !important;
+}
+
+.cms-hero-preview .kpi-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+}
+
+.cms-hero-preview .kpi-card.kpi-blue::before {
+  background: linear-gradient(90deg, #3b82f6, #6366f1);
+}
+.cms-hero-preview .kpi-card.kpi-teal::before {
+  background: linear-gradient(90deg, #14b8a6, #0891b2);
+}
+.cms-hero-preview .kpi-card.kpi-amber::before {
+  background: linear-gradient(90deg, #f59e0b, #f97316);
+}
+.cms-hero-preview .kpi-card.kpi-red::before {
+  background: linear-gradient(90deg, #ef4444, #ec4899);
+}
+.cms-hero-preview .kpi-card.kpi-green::before {
+  background: linear-gradient(90deg, #22c55e, #14b8a6);
+}
+
+.cms-hero-preview .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  font-weight: 700;
+  font-size: 0.6rem;
+  border-radius: var(--radius-btn);
+  color: #fff;
+  background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-primary-dark) 100%);
+  box-shadow: 0 2px 8px var(--brand-primary-shadow);
+  border: none;
+  white-space: nowrap;
+}
+
+.cms-hero-preview .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  font-weight: 600;
+  font-size: 0.6rem;
+  border-radius: var(--radius-btn);
+  color: #334155;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.cms-hero-preview .kpi-card .text-2xl,
+.cms-hero-preview .kpi-card .md\:text-3xl {
+  font-size: 0.9rem !important;
+  line-height: 1.15 !important;
+}
+
+.cms-hero-preview .kpi-card .text-xs {
+  font-size: 0.55rem !important;
+}
+
+.cms-hero-preview .kpi-card [class*='p-2.5'] {
+  padding: 0.35rem !important;
+}
+
+.cms-hero-preview .kpi-card svg {
+  width: 12px;
+  height: 12px;
+}
+
+.cms-hero-preview .kpi-card .mb-4 {
+  margin-bottom: 0.35rem !important;
+}
+
+.cms-hero-preview .hero-preview-kpi-grid > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.cms-hero-preview .hero-preview-chart .h-56,
+.cms-hero-preview .hero-preview-chart .md\:h-64 {
+  height: 5rem !important;
+  min-height: 5rem !important;
+}
+
+.cms-hero-preview .hero-preview-chart h3,
+.cms-hero-preview .hero-preview-pipeline h3 {
+  font-size: 0.65rem !important;
+}
+
+.cms-hero-preview .hero-preview-chart .card,
+.cms-hero-preview .hero-preview-pipeline .card {
+  padding: 0.5rem !important;
+}
+
+.cms-hero-preview .hero-preview-chart .mb-5 {
+  margin-bottom: 0.35rem !important;
+}
+
+.cms-hero-preview .hero-preview-actions h3 {
+  font-size: 0.75rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.cms-hero-preview .hero-preview-actions .grid {
+  gap: 0.35rem !important;
+}
+
+.cms-hero-preview .hero-preview-actions button {
+  padding: 0.45rem !important;
+  pointer-events: none;
+}
+
+.cms-hero-preview .hero-preview-actions button span.text-xl {
+  font-size: 0.95rem !important;
+}
+
+.cms-hero-preview .hero-preview-actions button span.text-xs {
+  font-size: 0.55rem !important;
+}
+
+.cms-hero-preview .hero-preview-actions button svg {
+  width: 14px;
+  height: 14px;
+}
+
+.cms-hero-preview .hero-preview-actions > div {
+  padding: 0.65rem !important;
+}
+
+/* ── Tablet (640px+) ── */
+@media (min-width: 640px) {
+  .cms-hero-preview .hero-preview-logo {
+    max-height: 46px;
+  }
+
+  .cms-hero-preview .hero-preview-sidebar {
+    width: 128px;
+  }
+
+  .cms-hero-preview .btn-primary,
+  .cms-hero-preview .btn-secondary {
+    padding: 6px 10px;
+    font-size: 0.65rem;
+    gap: 6px;
+  }
+
+  .cms-hero-preview .kpi-card {
+    padding: 0.65rem !important;
+  }
+
+  .cms-hero-preview .kpi-card .text-2xl,
+  .cms-hero-preview .kpi-card .md\:text-3xl {
+    font-size: 1rem !important;
+  }
+
+  .cms-hero-preview .kpi-card svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .cms-hero-preview .hero-preview-kpi-grid > div {
+    gap: 0.45rem;
+  }
+
+  .cms-hero-preview .hero-preview-chart .h-56,
+  .cms-hero-preview .hero-preview-chart .md\:h-64 {
+    height: 6.5rem !important;
+    min-height: 6.5rem !important;
+  }
+}
+
+/* ── Desktop (768px+) ── */
+@media (min-width: 768px) {
+  .cms-hero-preview .hero-preview-logo {
+    max-height: 52px;
+  }
+
+  .cms-hero-preview .hero-preview-sidebar {
+    width: 148px;
+  }
+
+  .cms-hero-preview .kpi-card {
+    padding: 0.75rem !important;
+  }
+
+  .cms-hero-preview .kpi-card .text-2xl,
+  .cms-hero-preview .kpi-card .md\:text-3xl {
+    font-size: 1.05rem !important;
+  }
+
+  .cms-hero-preview .kpi-card .text-xs {
+    font-size: 0.6rem !important;
+  }
+
+  .cms-hero-preview .hero-preview-kpi-grid > div {
+    gap: 0.5rem;
+  }
+
+  .cms-hero-preview .hero-preview-chart .h-56,
+  .cms-hero-preview .hero-preview-chart .md\:h-64 {
+    height: 7.5rem !important;
+    min-height: 7.5rem !important;
+  }
+
+  .cms-hero-preview .hero-preview-chart h3,
+  .cms-hero-preview .hero-preview-pipeline h3 {
+    font-size: 0.7rem !important;
+  }
+}
+
+/* ── Large desktop (1024px+) ── */
+@media (min-width: 1024px) {
+  .cms-hero-preview .hero-preview-kpi-grid > div {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cms-hero-preview .hero-preview-chart .h-56,
+  .cms-hero-preview .hero-preview-chart .md\:h-64 {
+    height: 8rem !important;
+    min-height: 8rem !important;
+  }
+}
+
+/* ── Hero column — tablet (768px+) ── */
+@media (min-width: 768px) {
+  .cms-hero-preview--hero {
+    border-radius: 1.15rem;
+    width: 100%;
+    box-shadow:
+      0 0 0 1px rgba(148, 163, 184, 0.12),
+      0 20px 40px -12px rgba(15, 23, 42, 0.13),
+      0 10px 20px -8px rgba(59, 130, 246, 0.07);
+  }
+
+  .cms-hero-preview--hero:hover {
+    box-shadow:
+      0 0 0 1px rgba(6, 182, 212, 0.18),
+      0 28px 52px -14px rgba(15, 23, 42, 0.16),
+      0 14px 28px -8px rgba(59, 130, 246, 0.1);
+  }
+
+  .cms-hero-preview--hero .hero-preview-sidebar {
+    width: 156px;
+  }
+
+  .cms-hero-preview--hero .hero-preview-logo {
+    max-height: 54px;
+  }
+}
+
+/* ── Hero column (landing page desktop) ── */
+@media (min-width: 1024px) {
+  .cms-hero-preview--hero {
+    border-radius: 1.25rem;
+    width: 100%;
+    box-shadow:
+      0 0 0 1px rgba(148, 163, 184, 0.12),
+      0 24px 48px -12px rgba(15, 23, 42, 0.14),
+      0 12px 24px -8px rgba(59, 130, 246, 0.08);
+  }
+
+  .cms-hero-preview--hero:hover {
+    box-shadow:
+      0 0 0 1px rgba(6, 182, 212, 0.2),
+      0 32px 64px -16px rgba(15, 23, 42, 0.18),
+      0 16px 32px -8px rgba(59, 130, 246, 0.12);
+  }
+
+  .cms-hero-preview--hero .hero-preview-body {
+    min-height: 420px;
+    max-height: 480px;
+  }
+
+  .cms-hero-preview--hero .hero-preview-sidebar {
+    width: 168px;
+  }
+
+  .cms-hero-preview--hero .hero-preview-logo {
+    max-height: 56px;
+  }
+
+  .cms-hero-preview--hero .kpi-card {
+    padding: 0.85rem !important;
+  }
+
+  .cms-hero-preview--hero .kpi-card .text-2xl,
+  .cms-hero-preview--hero .kpi-card .md\:text-3xl {
+    font-size: 1.15rem !important;
+  }
+
+  .cms-hero-preview--hero .hero-preview-chart .h-56,
+  .cms-hero-preview--hero .hero-preview-chart .md\:h-64 {
+    height: 9rem !important;
+    min-height: 9rem !important;
+  }
+
+  .cms-hero-preview--hero .hero-preview-actions > div {
+    padding: 0.75rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .cms-hero-preview--hero .hero-preview-body {
+    min-height: 460px;
+    max-height: 520px;
+  }
+
+  .cms-hero-preview--hero .hero-preview-sidebar {
+    width: 176px;
+  }
+
+  .cms-hero-preview--hero .kpi-card .text-2xl,
+  .cms-hero-preview--hero .kpi-card .md\:text-3xl {
+    font-size: 1.2rem !important;
+  }
+
+  .cms-hero-preview--hero .hero-preview-chart .h-56,
+  .cms-hero-preview--hero .hero-preview-chart .md\:h-64 {
+    height: 10rem !important;
+    min-height: 10rem !important;
+  }
+}
+
+/* ── Demo teaser section ── */
+@media (min-width: 1024px) {
+  .cms-hero-preview--teaser {
+    border-radius: 1.25rem;
+    width: 100%;
+    box-shadow:
+      0 0 0 1px rgba(148, 163, 184, 0.12),
+      0 20px 44px -14px rgba(15, 23, 42, 0.13),
+      0 10px 22px -8px rgba(6, 182, 212, 0.08);
+  }
+
+  .cms-hero-preview--teaser:hover {
+    box-shadow:
+      0 0 0 1px rgba(6, 182, 212, 0.18),
+      0 28px 56px -16px rgba(15, 23, 42, 0.16),
+      0 14px 28px -8px rgba(59, 130, 246, 0.1);
+  }
+
+  .cms-hero-preview--teaser .hero-preview-body {
+    min-height: 430px;
+    max-height: 490px;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-sidebar {
+    width: 164px;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-logo {
+    max-height: 54px;
+  }
+
+  .cms-hero-preview--teaser .kpi-card {
+    padding: 0.8rem !important;
+  }
+
+  .cms-hero-preview--teaser .kpi-card .text-2xl,
+  .cms-hero-preview--teaser .kpi-card .md\:text-3xl {
+    font-size: 1.1rem !important;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-chart .h-56,
+  .cms-hero-preview--teaser .hero-preview-chart .md\:h-64 {
+    height: 8.5rem !important;
+    min-height: 8.5rem !important;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-actions > div {
+    padding: 0.7rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .cms-hero-preview--teaser .hero-preview-body {
+    min-height: 450px;
+    max-height: 510px;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-sidebar {
+    width: 172px;
+  }
+
+  .cms-hero-preview--teaser .hero-preview-chart .h-56,
+  .cms-hero-preview--teaser .hero-preview-chart .md\:h-64 {
+    height: 9.25rem !important;
+    min-height: 9.25rem !important;
+  }
+}

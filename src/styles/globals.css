@@ -1,0 +1,409 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  html:not(.cms-demo-active) body {
+    background-color: var(--flexius-bg);
+    color: var(--flexius-text);
+    @apply font-sans antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-cyan-500;
+  }
+}
+
+@layer components {
+  .site-light {
+    @apply bg-white text-slate-900;
+  }
+
+  .section-light {
+    background-color: var(--flexius-bg);
+    @apply text-slate-900 relative;
+  }
+
+  .section-muted {
+    background-color: var(--flexius-surface);
+    @apply text-slate-900 relative;
+  }
+
+  .flexius-gradient-text {
+    background: var(--flexius-gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .flexius-shimmer-text {
+    background: linear-gradient(90deg, #16a34a 0%, #0891b2 35%, #7c3aed 70%, #0891b2 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 4s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flexius-shimmer-text {
+      animation: none;
+      background: var(--flexius-gradient-text);
+    }
+    .mascot-walk-cycle,
+    .mascot-idle-breathe,
+    .mascot-legs-walk .mascot-leg-front,
+    .mascot-tail,
+    .mascot-orbit-ring,
+    .mascot-shadow-pulse,
+    .lexy-aura,
+    .lexy-tail-sway,
+    .lexy-shadow-walk {
+      animation: none;
+    }
+  }
+
+  .glass-header {
+    @apply bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-sm;
+  }
+
+  .card-light {
+    @apply bg-white border border-slate-200 rounded-card shadow-sm;
+  }
+
+  .card-light-hover {
+    @apply card-light transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md;
+  }
+
+  .card-premium {
+    @apply bg-white border border-slate-200/80 rounded-2xl shadow-[0_8px_30px_rgba(15,23,42,0.06)] transition-all duration-300;
+  }
+
+  .card-premium-dark {
+    @apply bg-slate-800/50 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.25)] transition-all duration-300 hover:border-white/20 hover:bg-slate-800/70;
+  }
+
+  .card-muted {
+    background-color: var(--flexius-surface);
+    @apply border border-slate-200/80 rounded-card;
+  }
+
+  .section-dark {
+    background-color: #0f172a;
+    @apply text-slate-100 relative;
+  }
+
+  .section-elevated {
+    background-color: #1e293b;
+    @apply text-slate-100 relative;
+  }
+
+  .card-dark {
+    @apply bg-slate-800/60 backdrop-blur border border-white/10 rounded-card;
+  }
+
+  .card-glow {
+    @apply transition-all duration-300;
+  }
+
+  .card-glow:hover {
+    @apply -translate-y-0.5 border-white/20;
+    box-shadow: 0 0 24px rgba(6, 182, 212, 0.15), 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .glass-dark {
+    @apply bg-slate-900/90 backdrop-blur-xl border border-white/10 shadow-lg;
+  }
+
+  .glass-light {
+    @apply bg-white/90 backdrop-blur-xl border border-slate-200/80 shadow-sm;
+  }
+
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .mesh-bg {
+    background:
+      radial-gradient(ellipse 80% 50% at 20% 40%, rgba(34, 197, 94, 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 80% 60%, rgba(124, 58, 237, 0.1), transparent),
+      radial-gradient(ellipse 50% 30% at 50% 80%, rgba(6, 182, 212, 0.08), transparent);
+    animation: meshDrift 20s ease-in-out infinite alternate;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mesh-bg {
+      animation: none;
+    }
+  }
+
+  .section-cta-gradient {
+    background: linear-gradient(135deg, #16a34a 0%, #0891b2 35%, #2563eb 70%, #7c3aed 100%);
+    @apply text-white relative;
+  }
+
+  .gradient-border {
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.5), rgba(6, 182, 212, 0.4), rgba(124, 58, 237, 0.5));
+    padding: 1px;
+    border-radius: var(--radius-card);
+  }
+
+  .form-input {
+    @apply w-full px-3 py-2.5 border border-slate-200 rounded-lg text-sm bg-white text-slate-900 placeholder:text-slate-400;
+  }
+
+  .form-input:focus {
+    @apply outline-none ring-2 ring-cyan-500/30 border-cyan-500/50;
+  }
+
+  .grid-pattern-light {
+    background-image:
+      linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .hero-desktop-stage {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .demo-teaser-preview-stage {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero-desktop-glow {
+    position: absolute;
+    inset: -2.5rem;
+    border-radius: 2rem;
+    background:
+      radial-gradient(ellipse 70% 55% at 30% 40%, rgba(34, 197, 94, 0.14), transparent 70%),
+      radial-gradient(ellipse 60% 50% at 75% 55%, rgba(99, 102, 241, 0.12), transparent 70%);
+    filter: blur(28px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  @media (min-width: 768px) {
+    .hero-desktop-float {
+      animation: float 9s ease-in-out infinite;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .hero-desktop-tilt {
+      transform: perspective(1400px) rotateY(-5deg) rotateX(2deg);
+      transform-origin: center right;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-desktop-stage:hover .hero-desktop-tilt {
+      transform: perspective(1400px) rotateY(-2deg) rotateX(1deg);
+    }
+
+    .demo-teaser-preview-stage:hover .hero-desktop-float {
+      animation-play-state: paused;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-desktop-float {
+      animation: none;
+    }
+
+    .hero-desktop-tilt,
+    .hero-desktop-stage:hover .hero-desktop-tilt {
+      transform: none;
+    }
+  }
+
+  /* Product demo surface — matches real showroom system */
+  .product-surface {
+    background: var(--surface-light);
+    color: var(--text-dark);
+  }
+
+  .product-card {
+    @apply bg-white rounded-2xl border border-slate-200/80;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .kpi-accent-blue { border-top: 3px solid #3b82f6; }
+  .kpi-accent-teal { border-top: 3px solid #14b8a6; }
+  .kpi-accent-amber { border-top: 3px solid #f59e0b; }
+  .kpi-accent-green { border-top: 3px solid #10b981; }
+  .kpi-accent-violet { border-top: 3px solid #8b5cf6; }
+  .kpi-accent-red { border-top: 3px solid #ef4444; }
+
+  .demo-banner {
+    background: linear-gradient(90deg, #22c55e, #06b6d4, #7c3aed);
+    @apply text-white;
+  }
+
+  .guide-panel {
+    @apply bg-white border border-slate-200 rounded-xl shadow-lg;
+    box-shadow: 0 8px 32px rgba(15, 23, 42, 0.12);
+  }
+
+  .guide-highlight {
+    @apply ring-2 ring-cyan-400 ring-offset-2 rounded-lg;
+    animation: guidePulse 2s ease-in-out infinite;
+  }
+
+  .mascot-walk-cycle {
+    animation: mascotBob 0.45s ease-in-out infinite;
+  }
+
+  .mascot-idle-breathe {
+    animation: mascotBreathe 4s ease-in-out infinite;
+  }
+
+  .mascot-legs-walk .mascot-leg-front {
+    animation: mascotLegFront 0.45s ease-in-out infinite;
+    transform-origin: 140px 96px;
+  }
+
+  .mascot-tail {
+    animation: mascotTail 2.5s ease-in-out infinite;
+    transform-origin: 52px 98px;
+  }
+
+  .mascot-orbit-ring {
+    background: conic-gradient(from 0deg, rgba(34,197,94,0.15), rgba(6,182,212,0.1), rgba(124,58,237,0.15), rgba(34,197,94,0.15));
+    animation: glowRotate 12s linear infinite;
+  }
+
+  .mascot-shadow-pulse {
+    animation: mascotShadow 0.45s ease-in-out infinite;
+  }
+
+  /* Lexy mascot */
+  .lexy-aura {
+    background: radial-gradient(circle, rgba(34, 197, 94, 0.18) 0%, rgba(6, 182, 212, 0.1) 45%, transparent 70%);
+    animation: lexyAuraPulse 3s ease-in-out infinite;
+    transform: scale(1.15);
+  }
+
+  .lexy-tint-brand {
+    filter: drop-shadow(0 4px 12px rgba(6, 182, 212, 0.25));
+  }
+
+  .lexy-tint-light {
+    filter: brightness(0) invert(1) drop-shadow(0 4px 16px rgba(255, 255, 255, 0.3));
+  }
+
+  .lexy-tint-dark {
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+  }
+
+  .lexy-tail-sway {
+    animation: lexyTailSway 2.8s ease-in-out infinite;
+    transform-origin: 30% 70%;
+  }
+
+  .lexy-body {
+    background-size: 200% 200%;
+    animation: lexyGradientShift 8s ease-in-out infinite;
+  }
+
+  .lexy-edge-peek {
+    overflow: visible;
+    z-index: 35;
+  }
+
+  .lexy-shadow-walk {
+    animation: lexyShadowWalk 0.45s ease-in-out infinite;
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% center; }
+  100% { background-position: -200% center; }
+}
+
+@keyframes guidePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(6, 182, 212, 0); }
+}
+
+@keyframes meshDrift {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, -20px) scale(1.05); }
+}
+
+@keyframes mascotBob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(-1.5deg); }
+}
+
+@keyframes mascotBreathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes mascotLegFront {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-12deg); }
+}
+
+@keyframes mascotTail {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@keyframes mascotShadow {
+  0%, 100% { transform: translateX(-50%) scaleX(1); opacity: 0.12; }
+  50% { transform: translateX(-50%) scaleX(0.85); opacity: 0.08; }
+}
+
+@keyframes lexyAuraPulse {
+  0%, 100% { opacity: 0.6; transform: scale(1.1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes lexyTailSway {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(2deg); }
+}
+
+@keyframes lexyShadowWalk {
+  0%, 100% { transform: translateX(-50%) scaleX(1); opacity: 0.1; }
+  50% { transform: translateX(-50%) scaleX(0.75); opacity: 0.06; }
+}
+
+@keyframes lexyGradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Legacy aliases used in demo modules */
+.aldem-surface { @apply product-surface; }
+.aldem-card { @apply product-card; }
+
+@layer utilities {
+  .landing-section-lazy {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 32rem;
+  }
+}
