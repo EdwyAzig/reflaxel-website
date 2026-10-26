@@ -19,7 +19,7 @@ import { HeroPreviewSalesChart } from './hero-preview/HeroPreviewSalesChart';
 import { formatUpdatedAt } from './hero-preview/heroPreviewUtils';
 import './hero-dashboard-preview.css';
 
-const PREVIEW_BRAND = 'Flexius Demo';
+const PREVIEW_BRAND = 'RE: Flaxel';
 const PREVIEW_APP_SHORT = 'Gestionale showroom';
 
 const SIDEBAR_ITEMS = [
@@ -110,7 +110,7 @@ export function HeroDashboardPreview({
       className={`cms-hero-preview group block rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200/80 shadow-lg sm:shadow-xl bg-white transition-all duration-300 hover:shadow-2xl sm:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500 ${
         isHero ? 'cms-hero-preview--hero md:rounded-[1.15rem] lg:rounded-[1.25rem]' : ''
       } ${isTeaser ? 'cms-hero-preview--teaser lg:rounded-[1.25rem]' : ''}`}
-      aria-label="Apri la demo interattiva del pannello Flexius"
+      aria-label="Apri la demo interattiva del gestionale RE: Flaxel"
     >
       <div className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 bg-[#0c0f14] border-b border-white/5">
         <div className="flex gap-1 sm:gap-1.5 shrink-0">

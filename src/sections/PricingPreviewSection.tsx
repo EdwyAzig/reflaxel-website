@@ -11,7 +11,7 @@ export function PricingPreviewSection() {
   const t = useContent();
 
   return (
-    <Section id="prezzi" tone="muted" size="lg">
+    <Section id="prezzi" tone="muted" size="lg" className="sx-pricing">
       <ScrollReveal>
         <SectionHeading title={t.pricing.title} subtitle={t.pricing.subtitle} align="center" />
       </ScrollReveal>

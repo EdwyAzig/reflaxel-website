@@ -7,19 +7,19 @@ export const DEMO_USERS: Record<string, AuthUser> = {
   OFFICE: {
     id: 'demo-office',
     name: 'Marco Rossi',
-    email: 'demo@flexius.it',
+    email: 'demo@reflaxel.it',
     role: 'OFFICE',
   },
   WORKER: {
     id: 'demo-worker',
     name: 'Luca Bianchi',
-    email: 'magazzino@flexius.it',
+    email: 'magazzino@reflaxel.it',
     role: 'WORKER',
   },
   ADMIN: {
     id: 'demo-admin',
     name: 'Admin Demo',
-    email: 'admin@flexius.it',
+    email: 'admin@reflaxel.it',
     role: 'ADMIN',
   },
 };

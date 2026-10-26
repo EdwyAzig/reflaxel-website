@@ -164,7 +164,7 @@ export const LexyCharacter = memo(function LexyCharacter({
         onClick,
         onPointerDown,
         onPointerUp,
-        'aria-label': 'Lexy, mascotte Flexius — trascina o clicca',
+        'aria-label': 'Lexy, mascotte RE: Flaxel — trascina o clicca',
       }
     : {};
 

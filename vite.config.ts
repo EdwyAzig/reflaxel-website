@@ -1,13 +1,20 @@
 import path from 'path';
-import { defineConfig } from 'vite';
+import { fileURLToPath } from 'node:url';
+import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
+const projectDirectory = fileURLToPath(new URL('.', import.meta.url));
+
+export default defineConfig(({mode})=>{
+const env=loadEnv(mode,projectDirectory,'VITE_');
+const siteUrl=process.env.VITE_SITE_URL||env.VITE_SITE_URL||process.env.URL||'https://reflaxel.netlify.app';
+return {
+  define:{'import.meta.env.VITE_SITE_URL':JSON.stringify(siteUrl)},
   plugins: [react()],
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'),
-      '@cms': path.resolve(__dirname, './src/system'),
+      '@': path.resolve(projectDirectory, './src'),
+      '@cms': path.resolve(projectDirectory, './src/system'),
     },
     dedupe: ['react', 'react-dom'],
   },
@@ -29,7 +36,7 @@ export default defineConfig({
     port: 5174,
     strictPort: true,
     fs: {
-      allow: [path.resolve(__dirname, '..')],
+      allow: [path.resolve(projectDirectory, '..')],
     },
   },
-});
+};});

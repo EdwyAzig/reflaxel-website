@@ -1,15 +1,23 @@
 {
-  "name": "aldem-cms-website",
+  "name": "reflaxel-website",
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {"node": ">=22 <25"},
   "scripts": {
     "dev": "vite --port 5174",
-    "build": "vite build",
+    "build": "vite build && node scripts/prepare-site.mjs",
     "optimize:assets": "node scripts/optimize-assets.mjs",
+    "optimize:social": "node scripts/optimize-social.mjs",
     "sync:cms": "node scripts/sync-cms-system.mjs",
     "typecheck": "tsc --noEmit",
-    "preview": "vite preview --port 5174"
+    "preview": "vite preview --port 5174",
+    "typecheck:management": "tsc --noEmit -p tsconfig.management.json",
+    "test:management": "node scripts/test-management.mjs",
+    "test:portal-build": "node scripts/test-portal-build.mjs",
+    "test:release": "node scripts/check-release.mjs",
+    "test:contact": "node scripts/test-contact-delivery.mjs",
+    "audit:publish": "node scripts/audit-publish.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

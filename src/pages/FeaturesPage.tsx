@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { FeatureExplorer } from '@/components/features/FeatureExplorer';
@@ -14,7 +14,7 @@ export function FeaturesPage() {
   return (
     <div className="pt-28 pb-16 min-h-screen bg-slate-50" id="page-features">
       <Seo
-        title="Funzionalità — Flexius Industries"
+        title="Funzionalità — RE: Flaxel"
         description="Esplora ogni funzionalità con stato reale: disponibile oggi, Early Access o in sviluppo. Gestionale per retail e materiali edili."
         path="/features"
       />

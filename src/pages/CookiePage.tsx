@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { useContent } from '@/hooks/useContent';
@@ -10,7 +10,7 @@ export function CookiePage() {
   return (
     <div className="pt-28 pb-16 min-h-screen section-muted" id="page-cookie">
       <Seo
-        title="Cookie Policy — Flexius Industries"
+        title="Cookie Policy — RE: Flaxel"
         description="Informazioni su cookie tecnici e tecnologie simili utilizzate dal sito."
         path="/cookie"
       />

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { useContent } from '@/hooks/useContent';
@@ -10,7 +10,7 @@ export function NotFoundPage() {
   return (
     <div className="pt-32 pb-20 text-center min-h-screen flex items-center section-muted" id="page-not-found">
       <Seo
-        title="Pagina non trovata — Flexius Industries"
+        title="Pagina non trovata — RE: Flaxel"
         description="La pagina richiesta non esiste. Torna alla home o prova la demo guidata."
         path="/404"
         noIndex

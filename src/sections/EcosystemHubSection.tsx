@@ -1,47 +1,14 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import { SectionHeading } from '@/components/ui/SectionHeading';
-import { ScrollReveal } from '@/components/ui/ScrollReveal';
-import { Button } from '@/components/ui/Button';
-import { BentoGrid } from '@/components/ui/BentoGrid';
-import { ProgramCard } from '@/components/ui/ProgramCard';
-import { Section } from '@/components/ui/Section';
-import { useContent } from '@/hooks/useContent';
-import { partnerPrograms } from '@/data/partners';
-
-export function EcosystemHubSection() {
-  const t = useContent();
-
-  return (
-    <Section id="ecosistema" tone="white" size="md">
-      <ScrollReveal>
-        <SectionHeading
-          eyebrow={t.ecosystem.eyebrow}
-          title={t.ecosystem.title}
-          subtitle={t.ecosystem.subtitle}
-          align="center"
-        />
-      </ScrollReveal>
-
-      <ScrollReveal delay={0.06}>
-        <BentoGrid cols={2} className="max-w-5xl mx-auto">
-          {partnerPrograms.map((program) => (
-            <ProgramCard key={program.id} program={program} compact />
-          ))}
-        </BentoGrid>
-      </ScrollReveal>
-
-      <ScrollReveal delay={0.1}>
-        <div className="mt-10 max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-slate-200/80 bg-slate-50 px-5 py-4 sm:px-6">
-          <p className="text-sm text-slate-600 text-center sm:text-left">{t.ecosystem.noLogin}</p>
-          <Link to="/partners" className="shrink-0">
-            <Button size="md">
-              {t.ecosystem.cta}
-              <ArrowRight size={16} />
-            </Button>
-          </Link>
-        </div>
-      </ScrollReveal>
-    </Section>
-  );
+import { AnimatePresence, motion } from 'framer-motion';
+import { ArrowUpRight, ArrowRight } from 'lucide-react';
+import { partnerPrograms, programNames, programApplicationUrl } from '@/data/partners';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
+export function GrowthNetwork({active,onSelect}:{active:number;onSelect:(value:number)=>void}){
+ const reduced=useReducedMotion();
+ return <div className="rf-growth-network"><div className="rf-network-coordinate">RE: FLAXEL / GROWTH NETWORK</div><svg viewBox="0 0 600 500" preserveAspectRatio="none" className="rf-network-lines" aria-hidden="true">{['M300 250 Q120 260 110 110','M300 250 Q470 240 490 110','M300 250 Q130 240 110 390','M300 250 Q470 260 490 390'].map((d,i)=><g key={d}><path d={d} className="rf-network-path"/><path d={d} className={`rf-network-current ${active===i?'is-active':''}`} style={{animationPlayState:reduced?'paused':'running'}}/></g>)}</svg><div className="rf-network-orbit" aria-hidden="true"/><div className="rf-network-core"><div className="rf-network-identity"><img className="rf-network-brand" src="/brand/reflaxel-full-dark-web.webp" alt="RE: Flaxel | EDO Industries" width={900} height={246}/><small>IDEE. PERSONE. OPPORTUNITÀ.</small></div><span className="rf-network-signal" aria-hidden="true"/></div>{partnerPrograms.map((program,i)=><button type="button" key={program.id} className={`rf-network-node rf-network-node-${i} ${active===i?'is-active':''}`} aria-pressed={active===i} onClick={()=>onSelect(i)}><program.icon size={23} strokeWidth={1.4}/><strong>{programNames[program.id]}</strong><span>{program.metric}</span></button>)}<span className="rf-network-bottom">IL VALORE CRESCE QUANDO SI CONDIVIDE. <ArrowRight size={13}/></span></div>;
+}
+export function EcosystemHubSection(){
+ const [active,setActive]=useState(0);const program=partnerPrograms[active];const reduced=useReducedMotion();
+ return <section className="rf-growth-section" id="ecosistema"><div className="rf-wrap"><div className="rf-growth-layout"><div className="rf-growth-copy"><p className="rf-eyebrow"><span className="rf-status-dot"/> IL GROWTH HUB DI RE: FLAXEL</p><h2>Il tuo prossimo<br/>progetto può partire<br/><em>da una connessione.</em></h2><p className="rf-growth-intro">Hai una rete di contatti, una competenza o un catalogo? C’è un modo per farli entrare nel nostro ecosistema. E creare valore, insieme.</p><div className="rf-growth-active" aria-live="polite"><AnimatePresence mode="wait" initial={false}><motion.div key={program.id} initial={reduced?false:{opacity:0,y:12}} animate={{opacity:1,y:0}} exit={reduced?{}:{opacity:0,y:-8}} transition={{duration:reduced?0:.25}}><span>{program.label}</span><h3>{program.title}</h3><p>{program.lead}</p><Link to={program.href}>Come funziona {programNames[program.id].toLowerCase()} <ArrowUpRight size={17}/></Link></motion.div></AnimatePresence></div><div className="rf-hero-actions"><Link className="rf-button rf-button-cream" to="/partners">Entra nel Growth Hub <ArrowUpRight size={19}/></Link><Link className="rf-growth-apply-link" to={programApplicationUrl(program.id)}>Candidati <ArrowUpRight size={15}/></Link></div></div><GrowthNetwork active={active} onSelect={setActive}/></div><div className="rf-growth-bottom"><span>QUATTRO MODI DI CRESCERE.</span><span>Condizioni pubbliche. Percorsi distinti. Collaborazioni vere.</span><Link to="/partners#programmi">Trova il tuo <ArrowUpRight size={16}/></Link></div></div></section>;
 }

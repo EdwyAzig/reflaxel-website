@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/management/**/*.ts",
+    "src/management/**/*.tsx",
+    "src/portal/**/*.ts",
+    "src/portal/**/*.tsx",
+    "src/vite-env.d.ts"
+  ],
+  "exclude": []
+}

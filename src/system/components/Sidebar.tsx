@@ -20,7 +20,7 @@ import {
   DEMO_APP_TAGLINE,
   DEMO_BRAND_NAME,
   DEMO_COMPANY,
-  DEMO_LOGO,
+  DEMO_LOGO_MARK,
   DEMO_LOGO_LIGHT,
 } from '../demo/demoBranding';
 
@@ -197,7 +197,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <>
             <div className="flexius-sidebar-logo-plate shrink-0">
               <img
-                src={DEMO_LOGO}
+                src={DEMO_LOGO_MARK}
                 alt={DEMO_APP_NAME}
                 className="flexius-sidebar-logo-img"
               />
@@ -332,6 +332,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           </>
         )}
 
+        {IS_WEBSITE_DEMO && <a href="/software" className="block px-4 pt-3 pb-1 text-xs text-slate-400 hover:text-white">← Torna al sito</a>}
         <p className="text-[10px] text-slate-700 text-center pt-2 font-medium">
           {IS_WEBSITE_DEMO ? `© ${new Date().getFullYear()} ${DEMO_COMPANY}` : <>© 2026 AldemCMS &middot; v2.2</>}
         </p>

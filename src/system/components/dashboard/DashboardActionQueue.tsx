@@ -29,7 +29,7 @@ export function DashboardActionQueue({ items, onItemClick }: Props) {
           {items.length}
         </span>
       </h3>
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
         {items.map((item) => {
           const Icon = item.icon;
           return (
@@ -37,15 +37,15 @@ export function DashboardActionQueue({ items, onItemClick }: Props) {
               key={item.label}
               type="button"
               onClick={() => onItemClick(item)}
-              className={`flex flex-col items-center justify-center p-4 rounded-xl border border-slate-100 hover:border-slate-300 transition-all group ${item.bg}`}
+              className={`flex items-center gap-3 p-3 rounded-xl border border-slate-100 hover:border-slate-300 transition-all group ${item.bg}`}
             >
               <div
-                className={`p-2 rounded-full bg-white shadow-sm mb-2 group-hover:scale-110 transition-transform ${item.color}`}
+                className={`order-1 shrink-0 p-2 rounded-lg bg-white shadow-sm group-hover:scale-110 transition-transform ${item.color}`}
               >
                 <Icon size={20} />
               </div>
-              <span className="text-xl font-black text-slate-900">{item.count}</span>
-              <span className="text-xs font-semibold text-slate-600 text-center mt-1 leading-tight">
+              <span className="order-3 shrink-0 text-lg font-semibold text-slate-900">{item.count}</span>
+              <span className="order-2 flex-1 text-xs font-medium text-slate-600 text-left leading-tight">
                 {item.label}
               </span>
             </button>

@@ -8,7 +8,7 @@ import { OptimizedImage } from '@/components/ui/OptimizedImage';
 
 const SYSTEM_IMAGE = {
   src: '/Ordini.png',
-  alt: 'Schermata ordine Flexius',
+  alt: 'Schermata ordine RE: Flaxel',
   label: 'Sistema ordini',
 } as const;
 

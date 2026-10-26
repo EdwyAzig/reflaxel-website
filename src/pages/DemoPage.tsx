@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+﻿import { useCallback, useEffect, useState } from 'react';
 import CmsApp from '@cms/App';
 import '@cms/cms-boot.css';
 import '@cms/flexius-demo.css';
@@ -32,7 +32,7 @@ export function DemoPage() {
 
   useEffect(() => {
     const prevTitle = document.title;
-    document.title = 'Flexius Showroom Manager — Demo';
+    document.title = 'RE: Flaxel Software — Demo';
     return () => {
       document.title = prevTitle;
     };

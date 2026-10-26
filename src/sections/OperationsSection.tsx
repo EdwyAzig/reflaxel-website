@@ -14,7 +14,7 @@ export function OperationsSection() {
   const t = useContent();
 
   return (
-    <Section id="operazioni" tone="white" size="lg">
+    <Section id="operazioni" tone="white" size="lg" className="sx-operations">
       <ScrollReveal>
         <SectionHeading
           eyebrow={t.operations.eyebrow}
@@ -35,7 +35,7 @@ export function OperationsSection() {
 
           return (
             <ScrollReveal key={item.title} delay={i * 0.05}>
-              <article className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 lg:p-10 shadow-[0_4px_24px_rgba(15,23,42,0.04)]">
+              <article className="sx-operation rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 lg:p-10 shadow-[0_4px_24px_rgba(15,23,42,0.04)]">
                 <div
                   className={`grid gap-8 lg:gap-12 items-center lg:grid-cols-2 ${
                     reversed ? 'lg:[&>*:first-child]:order-2' : ''

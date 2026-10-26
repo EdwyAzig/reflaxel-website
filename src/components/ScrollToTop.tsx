@@ -1,34 +1,22 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-
-const HEADER_OFFSET = 88;
-
-function scrollToHash(hash: string) {
-  const id = hash.replace('#', '');
-  if (!id) {
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-    return;
-  }
-
-  const el = document.getElementById(id);
-  if (!el) return;
-
-  const top = el.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET;
-  window.scrollTo({ top: Math.max(0, top), left: 0, behavior: 'smooth' });
-}
-
-/** Scroll to top on route change; honor hash anchors with header offset. */
+/** Wait for a lazy route before resolving its anchor. */
 export function ScrollToTop() {
   const { pathname, hash } = useLocation();
-
   useEffect(() => {
-    if (hash) {
-      // Wait for layout after navigation.
-      const t = window.setTimeout(() => scrollToHash(hash), 0);
-      return () => window.clearTimeout(t);
-    }
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    if (!hash) { window.scrollTo({ top:0, left:0, behavior:'instant' }); return; }
+    const id = decodeURIComponent(hash.slice(1));
+    const scroll = () => {
+      const target = document.getElementById(id);
+      if (!target) return false;
+      const header = document.querySelector('header')?.getBoundingClientRect().height ?? 88;
+      window.scrollTo({ top:Math.max(0, target.getBoundingClientRect().top + window.scrollY - header - 16), behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      return true;
+    };
+    const observer = new MutationObserver(() => { if (scroll()) observer.disconnect(); });
+    const frame = requestAnimationFrame(() => { if (!scroll()) observer.observe(document.getElementById('main-content') ?? document.body, { childList:true, subtree:true }); });
+    const timeout = window.setTimeout(() => observer.disconnect(), 10000);
+    return () => { cancelAnimationFrame(frame); observer.disconnect(); window.clearTimeout(timeout); };
   }, [pathname, hash]);
-
   return null;
 }

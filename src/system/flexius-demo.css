@@ -1,39 +1,39 @@
 /**
- * Flexius Showroom Manager — tema demo (blu elettrico + indigo del logo, sobrio).
+ * RE: Flaxel Software — tema demo (lavender + charcoal del logo).
  * Attivo solo con html.cms-demo-active.
  */
 html.cms-demo-active {
-  --brand-primary: #3b82f6;
-  --brand-primary-dark: #2563eb;
-  --brand-primary-soft: rgba(59, 130, 246, 0.1);
-  --brand-primary-ring: rgba(99, 102, 241, 0.25);
-  --brand-primary-shadow: rgba(37, 99, 235, 0.22);
-  --brand-secondary: #6366f1;
-  --brand-teal: #22d3ee;
-  --sidebar-bg: #0c0f14;
+  --brand-primary: #928bc9;
+  --brand-primary-dark: #6d5da8;
+  --brand-primary-soft: rgba(146, 139, 201, 0.12);
+  --brand-primary-ring: rgba(146, 139, 201, 0.28);
+  --brand-primary-shadow: rgba(109, 93, 168, 0.22);
+  --brand-secondary: #8b7cc4;
+  --brand-teal: #b2abea;
+  --sidebar-bg: #2c2e33;
   --sidebar-hover: rgba(255, 255, 255, 0.05);
-  --sidebar-active: rgba(99, 102, 241, 0.14);
-  --surface-bg: #f4f6f8;
-  --flexius-charcoal: #0c0f14;
+  --sidebar-active: rgba(146, 139, 201, 0.16);
+  --surface-bg: #f8f6f0;
+  --flexius-charcoal: #2c2e33;
   --flexius-accent-line: linear-gradient(
     90deg,
-    rgba(34, 211, 238, 0.45) 0%,
-    rgba(59, 130, 246, 0.5) 45%,
-    rgba(139, 92, 246, 0.42) 100%
+    rgba(109, 93, 168, 0.55) 0%,
+    rgba(146, 139, 201, 0.6) 45%,
+    rgba(178, 171, 234, 0.5) 100%
   );
 }
 
-/* Bottoni: blu → indigo, leggero, niente glow eccessivo */
+/* Bottoni: lavender brand */
 html.cms-demo-active .btn-primary {
-  background: linear-gradient(135deg, #3b82f6 0%, #4f46e5 100%);
+  background: linear-gradient(135deg, #6d5da8 0%, #928bc9 100%);
   border: 1px solid rgba(255, 255, 255, 0.06);
-  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.18);
+  box-shadow: 0 1px 2px rgba(109, 93, 168, 0.18);
   filter: none;
 }
 
 html.cms-demo-active .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, #2563eb 0%, #4338ca 100%);
-  box-shadow: 0 2px 6px rgba(67, 56, 202, 0.22);
+  background: linear-gradient(135deg, #5a4c96 0%, #7d75b8 100%);
+  box-shadow: 0 2px 6px rgba(109, 93, 168, 0.25);
   filter: none;
 }
 
@@ -521,3 +521,42 @@ html.cms-demo-active .demo-plan-panel__foot {
   line-height: 1.4;
   color: #94a3b8;
 }
+
+/* RE: Flaxel workspace: scoped so the embedded CMS keeps its original behavior. */
+html.cms-demo-active[data-theme-resolved="light"] {
+  --surface-bg:#f3f0f7;
+  --card-bg:#fffefa;
+  --elevated-bg:#fffefa;
+  --input-bg:#fffefa;
+  --muted-bg:#f5f2f8;
+  --border-color:#e5dfec;
+  --text-primary:#302d38;
+  --text-secondary:#80758b;
+  --radius-card:14px;
+  --shadow-sm:0 2px 8px rgba(62,42,85,.035);
+  --shadow-md:0 7px 22px rgba(62,42,85,.055);
+}
+html.cms-demo-active .flexius-demo-sidebar { background:#2e2b36!important; border-right-color:#51485f!important; }
+html.cms-demo-active .flexius-sidebar-logo-wrap { padding:25px 22px; gap:12px; min-height:99px; }
+html.cms-demo-active .flexius-sidebar-logo-plate { background:#393340; width:39px; height:39px; padding:4px; border-color:#615269; }
+html.cms-demo-active .flexius-sidebar-logo-img { object-fit:contain; object-position:center; border-radius:5px; }
+html.cms-demo-active .flexius-sidebar-title { background:none; -webkit-text-fill-color:#eee6f7; color:#eee6f7; font-weight:600; }
+html.cms-demo-active .flexius-nav-active { background:#9e8abc28!important; border-color:#a18cbb30; box-shadow:inset 3px 0 #b3a1d0; }
+html.cms-demo-active .flexius-demo-sidebar nav { padding-top:25px; }
+html.cms-demo-active .flexius-demo-sidebar nav button { font-weight:500; }
+html.cms-demo-active .flexius-demo-sidebar nav button span[style*="brand-primary"] { background:#b5a1d1!important; }
+html.cms-demo-active .flexius-demo-banner { color:#77608e; border-color:#d4c7e4; background:#eee8f5; border-radius:10px; }
+html.cms-demo-active .card, html.cms-demo-active .card-static, html.cms-demo-active .kpi-card { border-color:var(--border-color); box-shadow:var(--shadow-sm); }
+html.cms-demo-active .kpi-card { border-radius:14px; }
+html.cms-demo-active .kpi-card.kpi-blue::before { background:#9f8bbf; }
+html.cms-demo-active .kpi-card.kpi-teal::before { background:#9aaa81; }
+html.cms-demo-active .kpi-card.kpi-amber::before { background:#c4a37a; }
+html.cms-demo-active .kpi-card.kpi-red::before { background:#bf929c; }
+html.cms-demo-active .kpi-card.kpi-green::before { background:#9aaa81; }
+html.cms-demo-active .page-container { max-width:1600px; margin-inline:auto; }
+html.cms-demo-active .btn-primary { border-radius:9px; background:#81709e; box-shadow:0 3px 8px #81709e20; }
+html.cms-demo-active .btn-primary:hover:not(:disabled) { background:#6d5a89; }
+html.cms-demo-active .flexius-login-panel { background:#302c39; }
+html.cms-demo-active .demo-plan-trigger--nav .demo-plan-trigger__eyebrow { color:#bca9d3; }
+
+html.cms-demo-active[data-theme-resolved="light"]{--surface-bg:#f3f0f7!important;--card-bg:#fffefa!important;--border-color:#e5dfec!important;}

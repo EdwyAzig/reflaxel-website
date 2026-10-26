@@ -1,9 +1,30 @@
+import { saveWebsiteContact } from '@/management/storage';
+import { deliverContact } from './contactDelivery';
 export interface ContactFormData {
   name: string;
   company: string;
   email: string;
   phone: string;
   operators: string;
+  service?: string;
+  program?: string;
+  websitePlan?: string;
+  websiteGoal?: string;
+  websiteStyle?: string;
+  websiteSetup?: number;
+  websiteMonthly?: number;
+  websiteMinimumMonths?: number;
+  websiteSummary?: string;
+  marketingBundle?: string;
+  marketingGoal?: string;
+  marketingSector?: string;
+  marketingSpending?: string;
+  marketingPlan?: string;
+  marketingDuration?: number;
+  adDuration?: number;
+  adChannel?: string;
+  adBudget?: number;
+  marketingSummary?: string;
   message: string;
   package: string;
   privacy: boolean;
@@ -20,38 +41,13 @@ export interface ContactFormData {
   website?: string;
 }
 
-const API_URL = import.meta.env.VITE_CONTACT_API_URL as string | undefined;
-
-/** Submit contact form — demo mode logs to console; wire VITE_CONTACT_API_URL for production */
-export async function submitContact(data: ContactFormData): Promise<void> {
-  if (API_URL) {
-    const res = await fetch(API_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    });
-    if (!res.ok) {
-      const details = await safeReadText(res);
-      throw new Error(`Submit failed (${res.status})${details ? `: ${details}` : ''}`);
-    }
-    return;
-  }
-
-  // Dev-only demo mode: never pretend success in production.
-  if (import.meta.env.DEV) {
-    console.info('[ContactForm Demo]', data);
-    await new Promise((r) => setTimeout(r, 800));
-    return;
-  }
-
-  throw new Error('Contact endpoint is not configured (VITE_CONTACT_API_URL missing).');
-}
-
-async function safeReadText(res: Response): Promise<string> {
-  try {
-    const text = await res.text();
-    return text.trim().slice(0, 400);
-  } catch {
-    return '';
-  }
+/** Local development uses IndexedDB; publication uses the configured remote transport. */
+export async function submitContact(data: ContactFormData): Promise<{mode:'local'|'sent'}> {
+ return deliverContact({...data},{
+  production:import.meta.env.PROD,
+  apiUrl:import.meta.env.VITE_CONTACT_API_URL?.trim(),
+  delivery:import.meta.env.VITE_CONTACT_DELIVERY,
+  fetcher:fetch,
+  saveLocal:saveWebsiteContact,
+ });
 }

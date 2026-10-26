@@ -1,97 +1,25 @@
-import { lazy, Suspense } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { Seo } from '@/components/Seo';
-import { HeroSection } from '@/sections/HeroSection';
-import { SocialProofSection } from '@/sections/SocialProofSection';
-import { OperationsSection } from '@/sections/OperationsSection';
-import { faqItems } from '@/data/faq';
-
-const WorkflowSection = lazy(() =>
-  import('@/sections/WorkflowSection').then((m) => ({ default: m.WorkflowSection })),
-);
-const EcosystemHubSection = lazy(() =>
-  import('@/sections/EcosystemHubSection').then((m) => ({ default: m.EcosystemHubSection })),
-);
-const IntegrationsSection = lazy(() =>
-  import('@/sections/IntegrationsSection').then((m) => ({ default: m.IntegrationsSection })),
-);
-const GuidedDemoSection = lazy(() =>
-  import('@/sections/GuidedDemoSection').then((m) => ({ default: m.GuidedDemoSection })),
-);
-const RolesSection = lazy(() =>
-  import('@/sections/RolesSection').then((m) => ({ default: m.RolesSection })),
-);
-const GetStartedSection = lazy(() =>
-  import('@/sections/GetStartedSection').then((m) => ({ default: m.GetStartedSection })),
-);
-const PricingPreviewSection = lazy(() =>
-  import('@/sections/PricingPreviewSection').then((m) => ({ default: m.PricingPreviewSection })),
-);
-const TrustSection = lazy(() =>
-  import('@/sections/TrustSection').then((m) => ({ default: m.TrustSection })),
-);
-const FaqSection = lazy(() =>
-  import('@/sections/FaqSection').then((m) => ({ default: m.FaqSection })),
-);
-const CtaSection = lazy(() =>
-  import('@/sections/CtaSection').then((m) => ({ default: m.CtaSection })),
-);
-const ContactSection = lazy(() =>
-  import('@/sections/ContactSection').then((m) => ({ default: m.ContactSection })),
-);
-
-function SectionFallback() {
-  return <div className="min-h-[12rem]" aria-hidden />;
-}
-
+import { Journey } from '@/components/marketing/Journey';
+import { WorkShowcase } from '@/components/marketing/WorkShowcase';
+import { ClientMarquee } from '@/components/marketing/ClientMarquee';
+import { ServicesIndex } from '@/components/marketing/ServicesIndex';
+import { EcosystemHubSection } from '@/sections/EcosystemHubSection';
+import { ContactSection } from '@/sections/ContactSection';
+import { PortfolioSection } from '@/components/marketing/PortfolioSection';
+import { AfterLaunchSection } from '@/components/marketing/AfterLaunchSection';
+import { company } from '@/data/company';
 export function LandingPage() {
-  return (
-    <>
-      <Seo
-        title="Flexius Industries — Gestionale per retail e materiali edili"
-        description="Ordini, magazzino, consegne e catalogo fornitori per showroom e rivenditori di piastrelle, parquet, sanitari e materiali edili. Demo interattiva senza registrazione."
-        path="/"
-        jsonLd={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'SoftwareApplication',
-            name: 'Flexius',
-            applicationCategory: 'BusinessApplication',
-            operatingSystem: 'Web',
-            offers: { '@type': 'Offer', price: '199', priceCurrency: 'EUR' },
-          },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'Organization',
-            name: 'Flexius Industries',
-            url: 'https://flexius.it',
-          },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: faqItems.map((item) => ({
-              '@type': 'Question',
-              name: item.question,
-              acceptedAnswer: { '@type': 'Answer', text: item.answer },
-            })),
-          },
-        ]}
-      />
-      <HeroSection />
-      <SocialProofSection />
-      <OperationsSection />
-      <Suspense fallback={<SectionFallback />}>
-        <WorkflowSection />
-        <EcosystemHubSection />
-        <IntegrationsSection />
-        <GuidedDemoSection />
-        <RolesSection />
-        <GetStartedSection />
-        <PricingPreviewSection />
-        <TrustSection />
-        <FaqSection />
-        <CtaSection />
-        <ContactSection />
-      </Suspense>
-    </>
-  );
+  return <div className="rf-site">
+    <Seo title="RE: Flaxel | EDO Industries — Dall’idea a un sistema che cresce" description="Strategia, siti web, marketing, software e Growth Hub in un unico percorso. RE: Flaxel trasforma idee e attività in sistemi pronti a crescere." path="/" jsonLd={{ '@context': 'https://schema.org', '@type': 'Organization', name: company.name, alternateName: company.legalName, url: company.contact.website, email: company.contact.email, sameAs: Object.values(company.social) }} />
+    <section className="rf-home-hero"><div className="rf-wrap rf-home-hero-grid"><div className="rf-home-hero-copy"><p className="rf-eyebrow"><span className="rf-status-dot" /> DALL’IDEA ALL’IMPRESA / EDO INDUSTRIES</p><h1>Un’idea è solo<br />l’inizio. Noi costruiamo<br /><em>tutto il resto.</em></h1><p className="rf-hero-description">Strategia, identità, sito, marketing e software: colleghiamo ciò che serve per partire, lavorare meglio e continuare a crescere.</p><div className="rf-hero-actions"><Link className="rf-button rf-button-dark" to="/#contatti">Raccontaci cosa vuoi costruire <ArrowUpRight size={19} /></Link><a className="rf-text-link" href="#servizi">Guarda come lo facciamo <ArrowDown size={16} /></a></div><div className="rf-hero-footnote"><p>Non cinque fornitori diversi.<br /><strong>Un solo filo, dall’intuizione al lavoro di ogni giorno.</strong></p></div></div><WorkShowcase /></div><div className="rf-wrap rf-hero-bottom"><span>STRATEGIA. DESIGN. MARKETING. TECNOLOGIA.</span><span>PROGETTIAMO IL PRIMA, IL DURANTE E IL DOPO <ArrowDown size={13} /></span></div></section>
+    <ClientMarquee />
+    <ServicesIndex />
+    <Journey />
+    <PortfolioSection compact />
+    <AfterLaunchSection />
+    <EcosystemHubSection />
+    <ContactSection />
+  </div>;
 }

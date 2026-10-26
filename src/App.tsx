@@ -1,20 +1,28 @@
 import { lazy, Suspense } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Layout, DemoLayout } from '@/components/layout/Layout';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { LandingPage } from '@/pages/LandingPage';
 import { ContentProvider } from '@/hooks/useContent';
 import { ReducedMotionProvider } from '@/hooks/useReducedMotion';
 
+const SoftwarePage = lazy(() => import('@/pages/SoftwarePage').then((m) => ({ default: m.SoftwarePage })));
 const FeaturesPage = lazy(() => import('@/pages/FeaturesPage').then((m) => ({ default: m.FeaturesPage })));
 const DemoPage = lazy(() => import('@/pages/DemoPage').then((m) => ({ default: m.DemoPage })));
 const PricingPage = lazy(() => import('@/pages/PricingPage').then((m) => ({ default: m.PricingPage })));
 const PartnersPage = lazy(() => import('@/pages/PartnersPage').then((m) => ({ default: m.PartnersPage })));
+const SitesPage = lazy(() => import('@/pages/SitesPage').then((m) => ({ default: m.SitesPage })));
+const MarketingPage = lazy(() => import('@/pages/MarketingPage').then((m) => ({ default: m.MarketingPage })));
+const IdeasJourneyPage = lazy(() => import('@/pages/IdeasJourneyPage').then((m) => ({ default: m.IdeasJourneyPage })));
 const PrivacyPage = lazy(() => import('@/pages/PrivacyPage').then((m) => ({ default: m.PrivacyPage })));
 const CookiePage = lazy(() => import('@/pages/CookiePage').then((m) => ({ default: m.CookiePage })));
 const TermsPage = lazy(() => import('@/pages/TermsPage').then((m) => ({ default: m.TermsPage })));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })));
 const LoginRedirectPage = lazy(() => import('@/pages/LoginRedirectPage').then((m) => ({ default: m.LoginRedirectPage })));
+// The local archive and its preview are development tools, excluded from public builds.
+const ManagementPage = import.meta.env.DEV ? lazy(() => import('@/management/ManagementPage')) : null;
+const ClientAccessPage = lazy(() => import('@/portal/ClientAccessPage'));
+const StudioPage = lazy(() => import('@/studio/StudioPage'));
 
 function PageLoader() {
   return (
@@ -31,8 +39,12 @@ export function App() {
         <ContentProvider locale="it">
           <BrowserRouter>
             <Routes>
+              <Route path="gestionale/*" element={ManagementPage ? <Suspense fallback={<PageLoader />}><ManagementPage /></Suspense> : <Navigate to="/area-clienti" replace />} />
+              <Route path="area-clienti/*" element={<Suspense fallback={<PageLoader />}><ClientAccessPage /></Suspense>} />
+              <Route path="studio/*" element={<Suspense fallback={<PageLoader />}><StudioPage /></Suspense>} />
               <Route element={<Layout />}>
                 <Route index element={<LandingPage />} />
+                <Route path="software" element={<Suspense fallback={<PageLoader />}><SoftwarePage /></Suspense>} />
                 <Route
                   path="features"
                   element={<Suspense fallback={<PageLoader />}><FeaturesPage /></Suspense>}
@@ -44,6 +56,18 @@ export function App() {
                 <Route
                   path="partners"
                   element={<Suspense fallback={<PageLoader />}><PartnersPage /></Suspense>}
+                />
+                <Route
+                  path="siti-web"
+                  element={<Suspense fallback={<PageLoader />}><SitesPage /></Suspense>}
+                />
+                <Route
+                  path="marketing"
+                  element={<Suspense fallback={<PageLoader />}><MarketingPage /></Suspense>}
+                />
+                <Route
+                  path="idee-realta"
+                  element={<Suspense fallback={<PageLoader />}><IdeasJourneyPage /></Suspense>}
                 />
                 <Route
                   path="login"

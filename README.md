@@ -1,122 +1,51 @@
-# Aldem CMS — Sito commerciale
+# RE: Flaxel | EDO Industries
 
-Sito marketing ufficiale di **Flexius Industries** per presentare e vendere **Aldem CMS**.
+Siti web, marketing, idee e software. Repository del sito RE: Flaxel, con anteprima social originale dedicata a Lexy, simulazioni commerciali e ingresso all’area clienti.
 
-Applicazione React + Vite + TypeScript completamente separata dal gestionale Aldem CMS nella root del repository.
+![RE: Flaxel — Lexy e i servizi dello studio](public/social/reflaxel-lexy-1200x630.png)
 
-## Avvio rapido
+## Pubblicazione su Netlify
 
-```bash
-cd website
-npm install
+Importa questa repository dal tuo account Netlify. Branch `main`, cartella base vuota, build `npm run build`, output `dist`, Node 22. `netlify.toml` contiene la configurazione.
+
+**Abilita Forms → Enable form detection e ridistribuisci** per ricevere le richieste nel form `reflaxel-projects`. Le notifiche email si configurano nel pannello Netlify. Supabase non è necessario per questo primo rilascio.
+
+Indirizzo iniziale: `reflaxel.netlify.app`, se disponibile nel tuo account. Dominio definitivo: `reflaxel.it`. La build usa l’URL attivo di Netlify; dopo il collegamento del dominio puoi impostare `VITE_SITE_URL=https://reflaxel.it` e ricostruire.
+
+Guida completa: [pubblicazione, domini e moduli](docs/netlify-launch.md).
+
+## Sviluppo
+
+```sh
+npm ci
 npm run dev
 ```
 
-Il sito è disponibile su [http://localhost:5174](http://localhost:5174).
+Apri `http://127.0.0.1:5174/`. Il gestionale locale è su `/gestionale`; la sua anteprima cliente su `/gestionale/anteprima-cliente`. Entrambi sono strumenti di sviluppo esclusi dalla build pubblica. L’area pubblica `/area-clienti` presenta il portale e mostra gli accessi in preparazione.
 
-Dalla root del monorepo:
+## Verifiche
 
-```bash
-npm run website:dev
-npm run website:build
-```
-
-## Pagine
-
-| Route | Descrizione |
-|-------|-------------|
-| `/` | Landing page completa |
-| `/features` | Feature Explorer con filtri |
-| `/demo` | Demo interattiva (mock data) |
-| `/pricing` | Pacchetti e confronto |
-| `/privacy` | Privacy policy (placeholder) |
-
-## Modificare i prezzi
-
-Edita [`src/data/pricing.ts`](src/data/pricing.ts):
-
-- `priceMonthly`, `activationFee` per ogni pacchetto
-- `highlights`, `cta`, `badge`, `disabled`
-
-I prezzi sono indicativi e centralizzati in un unico file.
-
-## Modificare le funzionalità
-
-Edita [`src/data/features.ts`](src/data/features.ts). Ogni feature ha:
-
-- `name`, `description`, `benefit`
-- `category`, `package`, `status`, `module`
-
-Le etichette categorie/pacchetti/stati sono in [`src/data/pricing.ts`](src/data/pricing.ts).
-
-## Aggiungere mock data demo
-
-I dati dimostrativi sono in [`src/demo/mock-data/`](src/demo/mock-data/):
-
-- `clients.ts`, `products.ts`, `orders.ts`, `pallets.ts`, `emails.ts`, `suppliers.ts`
-
-Ogni file inizia con il commento `DEMO DATA ONLY`. La demo non contatta API reali.
-
-Per resettare lo stato demo usa il pulsante **Ripristina demo** o la action `RESET` in `DemoProvider.tsx`.
-
-## Collegare il form contatti
-
-### Frontend (Vite)
-
-1. Imposta la variabile d'ambiente `VITE_CONTACT_API_URL` (es. in `website/.env`).
-2. Il servizio in [`src/services/contact.ts`](src/services/contact.ts) invierà un POST JSON all'endpoint.
-3. In **sviluppo** (dev) senza URL configurato, il form può funzionare in modalità demo (log console).
-4. In **produzione** il form **non** deve mai mostrare successo se l'endpoint manca: fallisce chiaramente.
-
-### Netlify Functions (email reale)
-
-Se pubblichi il sito su Netlify, puoi usare la function inclusa:
-
-- Endpoint: `/.netlify/functions/contact`
-- Function: [`netlify/functions/contact.ts`](netlify/functions/contact.ts)
-
-Variabili d'ambiente richieste su Netlify:
-
-- `RESEND_API_KEY`
-- `CONTACT_TO_EMAIL` (la tua email, destinatario notifiche)
-- `CONTACT_FROM_EMAIL` (mittente verificato su Resend)
-
-E nel frontend:
-
-- `VITE_CONTACT_API_URL=/.netlify/functions/contact`
-
-## Logo e contatti
-
-- **Flexius logo:** [`public/flexius-logo.png`](public/flexius-logo.png)
-- **Aldem product logo:** [`public/aldem-logo-white.png`](public/aldem-logo-white.png)
-- **Dati azienda:** [`src/data/company.ts`](src/data/company.ts)
-
-## Testi e i18n
-
-- Italiano: [`src/data/content/it.ts`](src/data/content/it.ts)
-- Inglese (stub): [`src/data/content/en.ts`](src/data/content/en.ts)
-
-Per attivare l'inglese, passa `locale="en"` a `ContentProvider` in `App.tsx`.
-
-## Build produzione
-
-```bash
+```sh
+npm run typecheck:management
+npm run test:management
+npm run test:contact
 npm run build
-npm run preview
+npm run test:portal-build
+npm run test:release
+npm run audit:publish
 ```
 
-Output in `website/dist/`.
+La CI verifica il nuovo modulo, le regole economiche, i moduli contatto e il pacchetto di pubblicazione. Gli errori TypeScript preesistenti nel vecchio sistema demo non sono dichiarati risolti.
 
-## Struttura
+## Contenuti e riferimenti
 
-```
-website/
-  src/
-    components/   # UI, layout, marketing
-    sections/     # Sezioni landing
-    demo/         # Demo interattiva isolata
-    data/         # Configurazione contenuti
-    pages/        # Route pages
-    hooks/        # useContent, useReducedMotion
-    services/     # Contact form API
-```
+- [Copy per il lancio e la pubblicità](docs/launch-copy.md)
+- [Immagine social: asset, riferimenti e prompt](docs/social-image.md)
+- [Gestionale locale e salvataggio nel browser](docs/management/README.md)
+- [Area clienti e futuro adapter Supabase](docs/management/supabase-portal.md)
+- [Creative Studio](docs/creative-studio.md)
+- [Riferimento storico dello sviluppo](docs/development-reference.md)
+
+Prezzi e offerte: `src/data/websiteOffers.ts`, `marketing.ts`, `marketingInvestment.ts`, `pricing.ts`. Portfolio: `src/data/projects.ts`, senza compensi dei clienti. Metadati: `src/data/seo.ts`.
+
+Lexy resta sospesa come assistente nel sito; è utilizzata nell’anteprima social. File di lavoro, cache, backup browser, `.env` e credenziali non fanno parte della pubblicazione.

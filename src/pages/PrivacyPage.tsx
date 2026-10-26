@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { useContent } from '@/hooks/useContent';
@@ -10,7 +10,7 @@ export function PrivacyPage() {
   return (
     <div className="pt-28 pb-16 min-h-screen section-muted" id="page-privacy">
       <Seo
-        title="Privacy Policy — Flexius Industries"
+        title="Privacy Policy — RE: Flaxel"
         description="Informativa sul trattamento dei dati personali (GDPR) per richieste demo e contatti."
         path="/privacy"
       />

@@ -1,0 +1,108 @@
+import { useRef, useState, type ReactNode } from 'react';
+import { ArrowDown, ArrowUp, Check, ChevronLeft, Copy, Download, Eye, EyeOff, ImagePlus, Layers, LockKeyhole, Plus, Redo2, RotateCcw, ShieldCheck, Shuffle, SlidersHorizontal, Trash2, Type, Undo2, UnlockKeyhole } from 'lucide-react';
+import { StudioCanvas, exportArtboard } from './StudioCanvas';
+import { cards, colourMatches, compose, fixIssue, guardian, layouts, readableInk, styles, uid } from './engine';
+import { formats, type Asset, type Brand, type Layer, type Project } from './types';
+
+export function Field({ label, children }: { label: string; children: ReactNode }) { return <label className="cs-field"><span>{label}</span>{children}</label>; }
+export function StudioEditor({ project, brand, assets, update, checkpoint, undo, redo, canUndo, canRedo, close, notify, upload, duplicate }: {
+  project: Project; brand: Brand; assets: Asset[]; update: (p: Project, record?: boolean) => void; checkpoint: () => void;
+  undo: () => void; redo: () => void; canUndo: boolean; canRedo: boolean; close: () => void; notify: (s: string) => void;
+  upload: () => void; duplicate: () => void;
+}) {
+  const [tab, setTab] = useState<'content' | 'style' | 'layers' | 'guardian'>('content');
+  const [selected, setSelected] = useState('title'), [guides, setGuides] = useState(false);
+  const [exporting, setExporting] = useState(false), [fileType, setFileType] = useState<'png' | 'jpeg'>('png'), [transparent, setTransparent] = useState(false);
+  const [guardianMode, setGuardianMode] = useState('standard');
+  const svg = useRef<SVGSVGElement>(null);
+  const layer = project.layers.find(l => l.id === selected);
+  const issues = guardian(project), warnings = issues.filter(i => i.level === 'warning');
+  const dimensions = formats[project.format];
+  const patch = (changes: Partial<Project>) => update({ ...project, ...changes });
+  const changeLayer = (changes: Partial<Layer>) => {
+    if (!layer || layer.locked) return;
+    const roleFields: Record<string, keyof Project> = { title: 'title', description: 'description', cta: 'cta', price: 'price' };
+    const synced: Partial<Project> = {};
+    if (changes.text !== undefined && roleFields[layer.role]) (synced as Record<string, unknown>)[roleFields[layer.role]] = layer.role === 'cta' ? changes.text.replace(/ ↗$/, '') : changes.text;
+    if (changes.src !== undefined && layer.role === 'image') synced.image = changes.src;
+    update({ ...project, ...synced, layers: project.layers.map(l => l.id === selected ? { ...l, ...changes } : l) });
+  };
+  const content = (role: string, text: string) => {
+    if (project.layers.some(l => l.role === role && l.locked)) { notify('Questo livello è bloccato. Sbloccalo dal pannello Livelli.'); return; }
+    const fields: Record<string, keyof Project> = { title: 'title', description: 'description', cta: 'cta', price: 'price' };
+    patch({ [fields[role]]: text, layers: project.layers.map(l => l.role === role ? { ...l, text: role === 'cta' ? text + ' ↗' : text } : l) });
+  };
+  const recompose = (changes: Partial<Project>) => { const next = { ...project, ...changes }; update({ ...next, layers: compose(next, brand) }); notify('Composizione aggiornata. Puoi annullare per recuperare le posizioni precedenti.'); };
+  const applyProduct = (a: Asset) => {
+    const next = { ...project, image: a.src, title: a.name, description: a.description, price: a.price };
+    update({ ...next, layers: compose(next, brand) }); notify('Prodotto applicato alla composizione.');
+  };
+  const addLayer = (type: 'text' | 'rect') => {
+    if (project.layers.length >= 100) return notify('Limite di 100 livelli raggiunto.');
+    const id = uid();
+    const l: Layer = { id, role: 'custom', name: type === 'text' ? 'Nuovo testo' : 'Nuova forma', type, x: 100, y: 220, width: type === 'text' ? 600 : 300, height: type === 'text' ? 100 : 180, fill: type === 'text' ? project.ink : project.accent, rotation: 0, opacity: 1, locked: false, hidden: false, text: type === 'text' ? 'Il tuo messaggio' : undefined, fontSize: 60, fontFamily: brand.font, radius: 24 };
+    patch({ layers: [...project.layers, l] }); setSelected(id); setTab('layers');
+  };
+  const reorder = (delta: number) => { const i = project.layers.findIndex(l => l.id === selected), next = i + delta; if (next < 0 || next >= project.layers.length || layer?.locked) return; const ls = [...project.layers]; [ls[i], ls[next]] = [ls[next], ls[i]]; patch({ layers: ls }); };
+  const doExport = async () => {
+    if (!svg.current) return;
+    setExporting(true);
+    try { await exportArtboard(svg.current, project, fileType, transparent && fileType === 'png'); notify(`Esportazione ${fileType === 'png' ? 'PNG' : 'JPG'} pronta · ${dimensions.width} × ${dimensions.height} px.`); }
+    catch (e) { notify(e instanceof Error ? e.message : 'Esportazione non riuscita. Riprova.'); }
+    finally { setExporting(false); }
+  };
+  return <div className="cs-editor">
+    <div className="cs-editor-header"><button className="cs-button cs-quiet" onClick={close}><ChevronLeft size={17}/>Progetti</button><input className="cs-project-name" aria-label="Nome progetto" maxLength={100} value={project.name} onChange={e => patch({ name: e.target.value })}/><div className="cs-editor-history"><button className="cs-icon-button" title="Annulla (Ctrl+Z)" aria-label="Annulla" disabled={!canUndo} onClick={undo}><Undo2 size={17}/></button><button className="cs-icon-button" title="Ripeti (Ctrl+Shift+Z)" aria-label="Ripeti" disabled={!canRedo} onClick={redo}><Redo2 size={17}/></button><button className="cs-icon-button" title="Remix: cambia stile mantenendo i contenuti" aria-label="Remix composizione" onClick={() => { const next = styles[(styles.findIndex(s => s.id === project.style) + 1) % styles.length]; recompose({ style: next.id, background: next.background, ink: next.ink, accent: next.accent }); }}><Shuffle size={17}/></button><button className="cs-icon-button" aria-label="Duplica progetto" onClick={duplicate}><Copy size={17}/></button></div><button className="cs-button cs-primary" disabled={exporting} onClick={doExport}><Download size={16}/>{exporting ? 'Esporto…' : 'Esporta'}</button></div>
+    <div className="cs-editor-body">
+      <section className="cs-editor-controls" aria-label="Personalizzazione">
+        <div className="cs-editor-tabs" role="group" aria-label="Pannelli editor">{([{ id: 'content', label: 'Contenuto', icon: Type }, { id: 'style', label: 'Stile', icon: SlidersHorizontal }, { id: 'layers', label: 'Livelli', icon: Layers }, { id: 'guardian', label: 'Design', icon: ShieldCheck }] as const).map(t => <button key={t.id} aria-pressed={tab === t.id} onClick={() => setTab(t.id)}><t.icon size={17}/><span>{t.label}</span>{t.id === 'guardian' && warnings.length > 0 && <i>{warnings.length}</i>}</button>)}</div>
+        <div className="cs-control-scroll">
+          {tab === 'content' && <><p className="cs-panel-kicker">LE PAROLE E LE IMMAGINI, TUE.</p><h2>Di cosa parliamo?</h2>
+            <Field label="Titolo"><textarea rows={3} maxLength={180} value={project.title} onChange={e => content('title', e.target.value)}/></Field>
+            <Field label="Descrizione"><textarea rows={3} maxLength={500} value={project.description} onChange={e => content('description', e.target.value)}/></Field>
+            <div className="cs-fields-pair"><Field label="Invito all’azione"><input maxLength={80} value={project.cta} onChange={e => content('cta', e.target.value)}/></Field><Field label="Prezzo / dettaglio"><input maxLength={60} value={project.price} onChange={e => {
+              if (project.layers.some(l => l.role === 'price')) content('price', e.target.value);
+              else { const next = { ...project, price: e.target.value }; const priceLayer = compose(next, brand).find(l => l.role === 'price'); patch({ price: e.target.value, layers: priceLayer ? [...project.layers, priceLayer] : project.layers }); }
+            }}/></Field></div>
+            <div className="cs-panel-divider"/><div className="cs-inline-heading"><h3>La tua libreria</h3><button className="cs-icon-button" aria-label="Carica una fotografia" onClick={upload}><ImagePlus size={17}/></button></div>
+            <div className="cs-photo-options">{assets.filter(a => a.kind !== 'background').map(a => <button key={a.id} title={a.name} aria-label={`Usa immagine ${a.name}`} aria-pressed={project.image === a.src} onClick={() => patch({ image: a.src, layers: project.layers.map(l => l.role === 'image' ? { ...l, src: a.src } : l) })}><img src={a.src} alt={a.name}/></button>)}</div>
+            {assets.some(a => a.kind === 'product') && <Field label="Product-to-Ad"><select value="" onChange={e => { const a = assets.find(a => a.id === e.target.value); if (a) applyProduct(a); }}><option value="">Scegli un prodotto…</option>{assets.filter(a => a.kind === 'product').map(a => <option key={a.id} value={a.id}>{a.name}{a.price ? ` · ${a.price}` : ''}</option>)}</select></Field>}
+            <p className="cs-help">Product-to-Ad carica fotografia, nome, descrizione e prezzo salvati nel prodotto.</p>
+          </>}
+          {tab === 'style' && <><p className="cs-panel-kicker">UN CARATTERE TUTTO TUO.</p><h2>Trova la direzione.</h2><Field label="Formato"><select value={project.format} onChange={e => recompose({ format: e.target.value as Project['format'] })}>{Object.entries(formats).map(([id, f]) => <option key={id} value={id}>{f.label} · {f.width} × {f.height}</option>)}</select></Field>
+            <p className="cs-help">Stile, layout e formato ricompongono i livelli. Le modifiche sono annullabili.</p>
+            <div className="cs-style-options">{styles.map(s => <button key={s.id} aria-pressed={project.style === s.id} onClick={() => recompose({ style: s.id, background: s.background, ink: s.ink, accent: s.accent })}><i style={{ background: s.background, color: s.ink, fontFamily: s.id === 'royal' || s.id === 'editorial' ? 'Georgia' : 'sans-serif' }}>Aa<span style={{ background: s.accent }}/></i>{s.label}</button>)}</div>
+            <Field label="Composizione"><select value={project.layout} onChange={e => recompose({ layout: e.target.value as Project['layout'] })}>{layouts.map(l => <option key={l.id} value={l.id}>{l.label}</option>)}</select></Field><Field label="Trattamento card"><select value={project.card} onChange={e => recompose({ card: e.target.value as Project['card'] })}>{cards.map(c => <option key={c.id} value={c.id}>{c.label}</option>)}</select></Field>
+            <div className="cs-color-fields">{([{ key: 'background', label: 'Sfondo' }, { key: 'ink', label: 'Testo' }, { key: 'accent', label: 'Accento' }] as const).map(c => <Field key={c.key} label={c.label}><input type="color" value={project[c.key]} onChange={e => {
+              const color = e.target.value; patch({ [c.key]: color, layers: project.layers.map(l => c.key === 'ink' && l.type === 'text' ? { ...l, fill: color } : c.key === 'accent' && ['halo', 'pedestal'].includes(l.role) ? { ...l, fill: color } : c.key === 'background' && l.role === 'veil' ? { ...l, fill: color } : l) });
+            }}/></Field>)}</div>
+            <button className="cs-button cs-full" onClick={() => recompose({ background: brand.background, ink: brand.ink, accent: brand.accent })}><RotateCcw size={15}/>Applica il Brand Kit</button>
+            {assets.some(a => a.kind === 'background') && <><div className="cs-panel-divider"/><h3>Fondali dalla libreria</h3><p className="cs-help">Applica un fondale come livello separato. Regola opacità e ritaglio dal pannello Livelli.</p><div className="cs-photo-options">{assets.filter(a => a.kind === 'background').map(a => <button key={a.id} aria-label={`Applica fondale ${a.name}`} onClick={() => { const backdrop: Layer = { id: 'backdrop', role: 'backdrop', name: 'Fondale fotografico', type: 'image', x: 0, y: 0, width: dimensions.width, height: dimensions.height, rotation: 0, opacity: .2, hidden: false, locked: false, src: a.src, fit: 'cover', fill: project.background }; patch({ layers: [backdrop, ...project.layers.filter(l => l.role !== 'backdrop')] }); }}><img src={a.src} alt={a.name}/></button>)}</div>{project.layers.some(l => l.role === 'backdrop') && <button className="cs-text-button" onClick={() => patch({ layers: project.layers.filter(l => l.role !== 'backdrop') })}>Torna al fondale uniforme</button>}</>}
+            <div className="cs-panel-divider"/><h3>Smart Colour Match</h3><p className="cs-help">Armonie dal colore dominante dell’immagine. Su foto ambientate il colore può appartenere allo sfondo.</p><div className="cs-match-options">{colourMatches(assets.find(a => a.src === project.image)?.color ?? project.accent).map(c => <button key={c.label} onClick={() => { const ink = readableInk(c.color); patch({ background: c.color, ink, layers: project.layers.map(l => l.type === 'text' ? { ...l, fill: ink } : l.role === 'veil' ? { ...l, fill: c.color } : l) }); }}><i style={{ background: c.color }}/>{c.label}</button>)}</div>
+          </>}
+          {tab === 'layers' && <><div className="cs-inline-heading"><div><p className="cs-panel-kicker">TUTTO AL SUO POSTO.</p><h2>I tuoi livelli.</h2></div><div className="cs-inline"><button className="cs-icon-button" aria-label="Aggiungi testo" onClick={() => addLayer('text')}><Type size={17}/></button><button className="cs-icon-button" aria-label="Aggiungi forma" onClick={() => addLayer('rect')}><Plus size={17}/></button></div></div>
+            <div className="cs-layer-list">{[...project.layers].reverse().map(l => <div key={l.id} className={selected === l.id ? 'is-selected' : ''}><button className="cs-layer-name" onClick={() => setSelected(l.id)}>{l.type === 'text' ? <Type size={14}/> : l.type === 'image' ? <ImagePlus size={14}/> : <Layers size={14}/>}<span>{l.name}</span></button><button className="cs-icon-button" aria-label={`${l.hidden ? 'Mostra' : 'Nascondi'} ${l.name}`} onClick={() => patch({ layers: project.layers.map(a => a.id === l.id ? { ...a, hidden: !a.hidden } : a) })}>{l.hidden ? <EyeOff size={14}/> : <Eye size={14}/>}</button><button className="cs-icon-button" aria-label={`${l.locked ? 'Sblocca' : 'Blocca'} ${l.name}`} onClick={() => patch({ layers: project.layers.map(a => a.id === l.id ? { ...a, locked: !a.locked } : a) })}>{l.locked ? <LockKeyhole size={14}/> : <UnlockKeyhole size={14}/>}</button></div>)}</div>
+            {layer && <><div className="cs-panel-divider"/><div className="cs-inline-heading"><h3>{layer.name}</h3><div className="cs-inline"><button className="cs-icon-button" aria-label="Porta avanti" disabled={layer.locked || project.layers.at(-1)?.id === selected} onClick={() => reorder(1)}><ArrowUp size={15}/></button><button className="cs-icon-button" aria-label="Porta indietro" disabled={layer.locked || project.layers[0]?.id === selected} onClick={() => reorder(-1)}><ArrowDown size={15}/></button><button className="cs-icon-button" aria-label="Elimina livello" disabled={layer.locked} onClick={() => { patch({ layers: project.layers.filter(l => l.id !== selected) }); setSelected(''); }}><Trash2 size={15}/></button></div></div>
+              {layer.locked ? <p className="cs-help">Questo livello è bloccato. Sbloccalo per modificarlo.</p> : <>
+                {layer.type === 'text' && <><Field label="Testo del livello"><textarea rows={3} value={layer.text ?? ''} maxLength={1000} onChange={e => changeLayer({ text: e.target.value })}/></Field><div className="cs-fields-pair"><Field label="Carattere"><input type="number" min="8" max="400" value={layer.fontSize ?? 28} onChange={e => changeLayer({ fontSize: Math.max(8, Math.min(400, Number(e.target.value))) })}/></Field><Field label="Font"><select value={layer.fontFamily ?? 'sans-serif'} onChange={e => changeLayer({ fontFamily: e.target.value as Brand['font'] })}><option value="sans-serif">Sans</option><option value="Georgia">Editorial serif</option><option value="monospace">Mono</option></select></Field></div></>}
+                <div className="cs-fields-pair">{(['x', 'y', 'width', 'height'] as const).map(key => <Field key={key} label={{ x: 'Posizione X', y: 'Posizione Y', width: 'Larghezza', height: 'Altezza' }[key]}><input type="number" min={key === 'width' || key === 'height' ? 10 : -4000} max="6000" value={Math.round(layer[key])} onChange={e => changeLayer({ [key]: Math.max(key === 'width' || key === 'height' ? 10 : -4000, Math.min(6000, Number(e.target.value))) })}/></Field>)}</div>
+                <div className="cs-fields-pair"><Field label="Rotazione"><input type="number" min="-180" max="180" value={layer.rotation} onChange={e => changeLayer({ rotation: Math.max(-180, Math.min(180, Number(e.target.value))) })}/></Field><Field label="Colore"><input type="color" value={layer.fill} onChange={e => changeLayer({ fill: e.target.value })}/></Field></div>
+                <Field label={`Opacità · ${Math.round(layer.opacity * 100)}%`}><input type="range" min="0" max="1" step=".01" value={layer.opacity} onChange={e => changeLayer({ opacity: Number(e.target.value) })}/></Field>
+                {layer.type === 'image' && <><Field label="Ritaglio"><select value={layer.fit ?? 'cover'} onChange={e => changeLayer({ fit: e.target.value as 'cover' | 'contain' })}><option value="cover">Riempi e ritaglia</option><option value="contain">Mostra tutta l’immagine</option></select></Field>{(['brightness', 'contrast', 'saturation'] as const).map(key => <Field key={key} label={{ brightness: 'Luminosità', contrast: 'Contrasto', saturation: 'Saturazione' }[key]}><input type="range" min="0" max="2" step=".05" value={layer[key] ?? 1} onChange={e => changeLayer({ [key]: Number(e.target.value) })}/></Field>)}<label className="cs-check"><input type="checkbox" checked={!!layer.shadow} onChange={e => changeLayer({ shadow: e.target.checked })}/>Ombra / glow</label></>}
+              </>}
+            </>}
+          </>}
+          {tab === 'guardian' && <><div className="cs-guardian-mark"><ShieldCheck size={26}/></div><p className="cs-panel-kicker">UN OCCHIO IN PIÙ.</p><h2>Design Guardian.</h2><p className="cs-help">Controlli misurabili e consigli di composizione. La scelta creativa resta tua.</p><Field label="Assistenza"><select value={guardianMode} onChange={e => setGuardianMode(e.target.value)}><option value="beginner">Guidata · tutti i suggerimenti</option><option value="standard">Standard · problemi e consigli</option><option value="professional">Pro · solo problemi</option></select></Field>
+            <div className="cs-guardian-score"><strong>{warnings.length === 0 ? <><Check size={18}/>Controlli superati</> : `${warnings.length} ${warnings.length === 1 ? 'punto da rivedere' : 'punti da rivedere'}`}</strong><span>Contrasto, ingombri, testo e margini</span></div>
+            {issues.filter(i => guardianMode !== 'professional' || i.level === 'warning').map(issue => <div className={`cs-issue cs-issue-${issue.level}`} key={issue.id}><span>{issue.level === 'warning' ? 'DA RIVEDERE' : 'UN CONSIGLIO'}</span><h3>{issue.title}</h3><p>{issue.detail}</p><div className="cs-inline">{issue.layerId && <button onClick={() => { setSelected(issue.layerId!); setTab('layers'); }}>Seleziona livello</button>}{issue.fix && <button onClick={() => update(fixIssue(project, issue))}>Correggi <Check size={13}/></button>}</div></div>)}
+            <p className="cs-help">I controlli di contrasto numerici valgono sui fondi uniformi. Il risultato su fotografie, trasparenze e rotazioni va controllato visivamente.</p>
+          </>}
+          <div className="cs-panel-divider"/><h3>File pronto da usare</h3><div className="cs-fields-pair"><Field label="Esporta come"><select value={fileType} onChange={e => setFileType(e.target.value as 'png' | 'jpeg')}><option value="png">PNG</option><option value="jpeg">JPG</option></select></Field><Field label="Stato progetto"><select value={project.status} onChange={e => patch({ status: e.target.value as Project['status'] })}><option value="draft">Bozza</option><option value="review">Da rivedere</option><option value="ready">Pronto</option></select></Field></div>
+          <label className="cs-check"><input type="checkbox" disabled={fileType !== 'png'} checked={transparent && fileType === 'png'} onChange={e => setTransparent(e.target.checked)}/>Sfondo trasparente (PNG)</label><p className="cs-help">Rimuove il fondale della composizione; lo sfondo delle fotografie rimane.</p>
+          <label className="cs-check"><input type="checkbox" checked={project.template} onChange={e => patch({ template: e.target.checked })}/>Salva anche come template aziendale</label>
+        </div>
+      </section>
+      <section className="cs-editor-stage" aria-label="Area di lavoro"><div className="cs-stage-bar"><span>{formats[project.format].label} <i>·</i> {dimensions.width} × {dimensions.height} px</span><button className={guides ? 'is-active' : ''} aria-pressed={guides} onClick={() => setGuides(!guides)}>Margini sicuri</button></div><div className={`cs-canvas-stage cs-canvas-${project.format}`}><StudioCanvas ref={svg} project={project} selected={selected} guides={guides} onSelect={id => { setSelected(id); setTab('layers'); }} onStartMove={checkpoint} onMove={(id, x, y) => update({ ...project, layers: project.layers.map(l => l.id === id ? { ...l, x, y } : l) }, false)}/></div><p className="cs-stage-help">Seleziona e trascina un elemento · griglia magnetica 8 px · Alt per spostare liberamente</p><button className="cs-stage-design" onClick={() => setTab('guardian')}><ShieldCheck size={15}/>{warnings.length ? `${warnings.length} suggerimenti da controllare` : 'Il design è in buone mani'}<span>Apri Guardian ↗</span></button></section>
+    </div>
+  </div>;
+}

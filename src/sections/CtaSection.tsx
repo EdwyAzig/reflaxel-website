@@ -15,16 +15,16 @@ export function CtaSection() {
     <section className="landing-section-lazy section-cta-gradient py-20 lg:py-28 overflow-hidden relative">
       <div className="absolute inset-0 grid-pattern opacity-20" aria-hidden="true" />
       <div
-        className="absolute inset-0 opacity-30 pointer-events-none"
+        className="absolute inset-0 opacity-40 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(34,211,238,0.25) 0%, transparent 70%)',
+            'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(146,139,201,0.35) 0%, transparent 70%)',
         }}
         aria-hidden="true"
       />
       <Container className="relative text-center max-w-3xl">
         <ScrollReveal>
-          <p className="text-xs font-semibold uppercase tracking-widest text-cyan-200/80 mb-4">Prossimo passo</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#b2abea] mb-4">Prossimo passo</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-balance">{t.cta.title}</h2>
           <p className="text-lg text-white/80 mb-8 leading-relaxed">{t.cta.subtitle}</p>
           <div className="flex flex-wrap justify-center gap-3">

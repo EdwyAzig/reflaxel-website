@@ -3,7 +3,7 @@ import type { FaqItem } from './types';
 export const faqItems: FaqItem[] = [
   {
     id: 'availability',
-    question: 'Il sistema Flexius è già disponibile?',
+    question: 'Il sistema RE: Flaxel è già disponibile?',
     answer:
       'Il nucleo operativo — ordini, clienti, inventario, pallet, logistica — è utilizzabile. Catalogo vetrina, mappa magazzino e showroom cliente sono ancora in sviluppo. Essential e Professional sono attivabili su richiesta; Innovation su candidatura.',
   },
@@ -23,7 +23,7 @@ export const faqItems: FaqItem[] = [
     id: 'install',
     question: 'È necessario installare qualcosa?',
     answer:
-      'No. Flexius è una piattaforma web accessibile da browser. Per funzioni specifiche come la stampa termica Phomemo è sufficiente il Bluetooth del dispositivo.',
+      'No. RE: Flaxel è una piattaforma web accessibile da browser. Per funzioni specifiche come la stampa termica Phomemo è sufficiente il Bluetooth del dispositivo.',
   },
   {
     id: 'users',
@@ -41,7 +41,7 @@ export const faqItems: FaqItem[] = [
     id: 'invoicing',
     question: 'Sostituisce il gestionale di fatturazione?',
     answer:
-      'Flexius gestisce ordini, documenti di vendita e fatturazione elettronica XML per SDI/Aruba. Per esigenze contabili complesse valutiamo l\'integrazione con il tuo commercialista o gestionale esistente.',
+      'RE: Flaxel gestisce ordini, documenti di vendita e fatturazione elettronica XML per SDI/Aruba. Per esigenze contabili complesse valutiamo l\'integrazione con il tuo commercialista o gestionale esistente.',
   },
   {
     id: 'ai-required',

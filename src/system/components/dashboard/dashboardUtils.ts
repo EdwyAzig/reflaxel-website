@@ -53,7 +53,10 @@ export function formatStockSqm(sqm: number, compact = false) {
 }
 
 export function formatMonthLabel(monthKey: string) {
+  // Demo datasets can already contain localized month names.
+  if (!/^\d{4}-\d{2}$/.test(monthKey)) return monthKey;
   const [year, month] = monthKey.split('-').map(Number);
+  if (month < 1 || month > 12) return monthKey;
   const d = new Date(year, month - 1, 1);
   return d.toLocaleDateString('it-IT', { month: 'short', year: '2-digit' });
 }

@@ -1,43 +1,52 @@
 :root {
-  /* Flexius brand — green → cyan → purple */
-  --flexius-green: #22c55e;
-  --flexius-cyan: #06b6d4;
-  --flexius-blue: #3b82f6;
-  --flexius-purple: #7c3aed;
-  --flexius-gradient: linear-gradient(135deg, #22c55e 0%, #06b6d4 40%, #3b82f6 70%, #7c3aed 100%);
-  --flexius-gradient-text: linear-gradient(90deg, #16a34a, #0891b2, #7c3aed);
+  /* RE: Flaxel brand — lavender · charcoal · cream (from logo) */
+  --flexius-lavender: #928bc9;
+  --flexius-lavender-light: #b2abea;
+  --flexius-lavender-mid: #8b7cc4;
+  --flexius-lavender-dark: #6d5da8;
+  --flexius-charcoal: #2c2e33;
+  --flexius-cream: #f8f6f0;
+  --flexius-cream-soft: #f2f0e6;
 
-  /* Marketing site — light premium (matches logo on white) */
-  --flexius-bg: #ffffff;
-  --flexius-surface: #f8fafc;
+  /* Legacy aliases → brand palette (class names unchanged) */
+  --flexius-green: #928bc9;
+  --flexius-cyan: #8b7cc4;
+  --flexius-blue: #6d5da8;
+  --flexius-purple: #928bc9;
+  --flexius-gradient: linear-gradient(135deg, #6d5da8 0%, #8b7cc4 45%, #928bc9 75%, #b2abea 100%);
+  --flexius-gradient-text: linear-gradient(90deg, #6d5da8, #928bc9, #b2abea);
+
+  /* Marketing site — cream premium (matches logo on light) */
+  --flexius-bg: #f8f6f0;
+  --flexius-surface: #f2f0e6;
   --flexius-elevated: #ffffff;
-  --flexius-text: #0f172a;
-  --flexius-text-muted: #64748b;
-  --flexius-border: #e2e8f0;
+  --flexius-text: #2c2e33;
+  --flexius-text-muted: #6b6a72;
+  --flexius-border: #e5e1d8;
 
-  /* Product demo shell (real CMS look) */
-  --brand-primary: #3b82f6;
-  --brand-primary-dark: #2563eb;
-  --brand-secondary: #6366f1;
-  --brand-teal: #14b8a6;
-  --brand-emerald: #10b981;
-  --sidebar-bg: #0f1523;
-  --sidebar-gradient: linear-gradient(180deg, #0d1424 0%, #0f1a2e 50%, #0d1424 100%);
-  --surface-light: #f1f5f9;
-  --surface-dark: #030712;
-  --surface-elevated: #0f172a;
+  /* Product demo shell */
+  --brand-primary: #928bc9;
+  --brand-primary-dark: #6d5da8;
+  --brand-secondary: #8b7cc4;
+  --brand-teal: #928bc9;
+  --brand-emerald: #8b7cc4;
+  --sidebar-bg: #2c2e33;
+  --sidebar-gradient: linear-gradient(180deg, #2c2e33 0%, #3a3b42 50%, #2c2e33 100%);
+  --surface-light: #f2f0e6;
+  --surface-dark: #1a1b1f;
+  --surface-elevated: #2c2e33;
   --card-bg: #ffffff;
-  --text-primary: #0f172a;
-  --text-secondary: #64748b;
-  --text-muted: #94a3b8;
-  --text-dark: #0f172a;
-  --border-color: #e2e8f0;
-  --border-light: #e2e8f0;
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 4px 24px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 10px 40px rgba(15, 23, 42, 0.12);
-  --shadow-glow-green: 0 0 30px rgba(34, 197, 94, 0.2);
-  --shadow-glow-purple: 0 0 30px rgba(124, 58, 237, 0.15);
+  --text-primary: #2c2e33;
+  --text-secondary: #6b6a72;
+  --text-muted: #8a8992;
+  --text-dark: #2c2e33;
+  --border-color: #e5e1d8;
+  --border-light: #e5e1d8;
+  --shadow-sm: 0 1px 3px rgba(44, 46, 51, 0.06);
+  --shadow-md: 0 4px 24px rgba(44, 46, 51, 0.08);
+  --shadow-lg: 0 10px 40px rgba(44, 46, 51, 0.12);
+  --shadow-glow-green: 0 0 30px rgba(146, 139, 201, 0.25);
+  --shadow-glow-purple: 0 0 30px rgba(146, 139, 201, 0.2);
   --radius-card: 16px;
   --radius-btn: 10px;
 }

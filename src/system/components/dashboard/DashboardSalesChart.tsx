@@ -82,7 +82,7 @@ export function DashboardSalesChart({ sales }: Props) {
                   fontWeight: 600,
                 }}
               />
-              <Bar dataKey="fatturato" fill="#3b82f6" radius={[6, 6, 0, 0]} maxBarSize={48} />
+              <Bar dataKey="fatturato" fill="var(--brand-primary)" radius={[6, 6, 0, 0]} maxBarSize={48} />
             </BarChart>
           </ResponsiveContainer>
         ) : (

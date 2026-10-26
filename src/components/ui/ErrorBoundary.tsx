@@ -23,7 +23,7 @@ export class ErrorBoundary extends Component<Props, State> {
     if (this.state.error) {
       return (
         <div className="min-h-screen bg-white text-slate-900 p-8 font-sans">
-          <h1 className="text-2xl font-bold mb-2">Flexius Industries</h1>
+          <h1 className="text-2xl font-bold mb-2">RE: Flaxel</h1>
           <p className="text-slate-600 mb-4">
             Si è verificato un errore nel caricamento del sito.
           </p>

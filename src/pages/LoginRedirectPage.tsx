@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { getAppUrl } from '@/config/appUrl';
 
-/** Redirects to the production gestionale (app.flexius.it). */
+/** Opens the configured RE: Flaxel client workspace. */
 export function LoginRedirectPage() {
   useEffect(() => {
     window.location.replace(getAppUrl());

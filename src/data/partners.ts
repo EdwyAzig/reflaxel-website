@@ -1,113 +1,20 @@
 import type { LucideIcon } from 'lucide-react';
 import { Gift, Handshake, Award, Package } from 'lucide-react';
-
-export type PartnerProgramId = 'referral' | 'affiliate' | 'solution' | 'supplier';
-
-export interface PartnerProgram {
-  id: PartnerProgramId;
-  icon: LucideIcon;
-  label: string;
-  title: string;
-  lead: string;
-  points: readonly string[];
-  accent: string;
-  metric?: string;
-  metricLabel?: string;
-  href: string;
-}
-
-export const partnerPrograms: readonly PartnerProgram[] = [
-  {
-    id: 'referral',
-    icon: Gift,
-    label: 'A · Customer Referral',
-    title: 'Presenta uno showroom, guadagni entrambi',
-    lead:
-      'Per clienti Flexius già attivi. Quando il collega diventa cliente e completa i primi 60 giorni, ricevete entrambi €250 di credito Flexius.',
-    points: [
-      'Credito commerciale (non denaro): resta nel rapporto e riduce il churn',
-      'Link personale, stato segnalazioni e saldo credito nel portale',
-      'Documentato in fattura secondo la procedura concordata',
-    ],
-    accent: 'from-emerald-600 to-teal-600',
-    metric: '€250',
-    metricLabel: 'credito per referral',
-    href: '/partners#referral',
-  },
-  {
-    id: 'affiliate',
-    icon: Handshake,
-    label: 'B · Affiliate Program',
-    title: 'Invia lead. Guadagni sul ricavo incassato',
-    lead:
-      'Per consulenti, creator di settore, newsletter e software complementari. Solo su invito. 15% dei canoni netti incassati nei primi 12 mesi.',
-    points: [
-      'Calcolo sul ricavo effettivamente incassato (IVA, sconti e insoluti esclusi)',
-      'Finestra di attribuzione 90 giorni · niente auto-referral · niente clienti già in CRM',
-      'Pagamento 30–45 giorni dopo l’incasso · eventuali storni su annullamenti',
-    ],
-    accent: 'from-sky-600 to-cyan-600',
-    metric: '15%',
-    metricLabel: 'sui canoni incassati',
-    href: '/partners#affiliate',
-  },
-  {
-    id: 'solution',
-    icon: Award,
-    label: 'C · Solution Partner',
-    title: 'Chi aiuta davvero il cliente a partire',
-    lead:
-      'Consulenti gestionali, tecnici, agenzie verticali e professionisti del retail materiali. Tre livelli: Registered, Certified, Strategic.',
-    points: [
-      'Registered: opportunità qualificate → commissione referral',
-      'Certified: formazione Flexius → fino al 20% del primo anno, lead condivisi, co-marketing',
-      'Strategic: onboarding e supporto locale → margine servizi e partnership commerciale',
-    ],
-    accent: 'from-slate-800 to-slate-600',
-    metric: '3',
-    metricLabel: 'livelli partner',
-    href: '/partners#solution',
-  },
-  {
-    id: 'supplier',
-    icon: Package,
-    label: 'D · Supplier Partner',
-    title: 'Il catalogo del fornitore, vivo in ogni showroom',
-    lead:
-      'Digitalizziamo e manteniamo il tuo catalogo in Flexius. I rivenditori lo usano subito: meno file, aggiornamenti centralizzati, pagina marchio e statistiche aggregate.',
-    points: [
-      'Catalogo verificato e distribuzione ai dealer',
-      'Meno richieste di listini e PDF sparsi',
-      'Flywheel: più fornitori → catalogo migliore → più showroom → più valore per te',
-    ],
-    accent: 'from-amber-700 to-orange-600',
-    metric: '12+',
-    metricLabel: 'fornitori in catalogo',
-    href: '/partners#supplier',
-  },
+export type PartnerProgramId='referral'|'affiliate'|'solution'|'supplier';
+export interface PartnerProgram { id:PartnerProgramId;icon:LucideIcon;label:string;title:string;lead:string;points:readonly string[];accent:string;metric?:string;metricLabel?:string;href:string; }
+/** Commercial conditions confirmed by the owner. */
+export const partnerTerms={referralCredit:250,referralDays:60,affiliateRate:.15,affiliateMonths:12,attributionDays:90,certifiedMaxRate:.2} as const;
+export const programNames:Record<PartnerProgramId,string>={referral:'Referral',affiliate:'Affiliati',solution:'Partner',supplier:'Fornitori'};
+export const programApplicationUrl=(id:PartnerProgramId)=>`/partners?program=${id}#candidatura`;
+export const partnerPrograms:readonly PartnerProgram[]=[
+ {id:'referral',icon:Gift,label:'01 / REFERRAL CLIENTI',title:'Una buona parola. Un vantaggio per due.',lead:'Se sei già cliente, presenta uno showroom a RE: Flaxel. Quando diventa cliente e completa i primi 60 giorni, ricevete entrambi €250 di credito commerciale.',points:['€250 di credito per te e €250 per il cliente che presenti.','Il credito è commerciale: si usa nel rapporto con RE: Flaxel, non è un pagamento in denaro.','Maturazione dopo i primi 60 giorni del nuovo cliente; documentazione in fattura secondo la procedura concordata.'],accent:'from-emerald-600 to-teal-600',metric:'€250',metricLabel:'di credito a testa',href:'/partners#referral'},
+ {id:'affiliate',icon:Handshake,label:'02 / AFFILIATI',title:'Tu crei la connessione. Il valore si condivide.',lead:'Consulenti, creator di settore, newsletter e software complementari: su invito, il 15% dei canoni netti effettivamente incassati nei primi 12 mesi del cliente acquisito.',points:['15% sui canoni netti incassati per i primi 12 mesi: IVA, sconti e insoluti esclusi.','Attribuzione entro 90 giorni; esclusi auto-referral e clienti già presenti nel CRM.','Liquidazione 30–45 giorni dopo l’incasso; eventuali storni su annullamenti.'],accent:'from-sky-600 to-cyan-600',metric:'15%',metricLabel:'per i primi 12 mesi',href:'/partners#affiliate'},
+ {id:'solution',icon:Award,label:'03 / SOLUTION PARTNER',title:'Entra nei progetti. Porta la tua competenza.',lead:'Per consulenti gestionali, tecnici, agenzie e professionisti del retail materiali. Una collaborazione che cresce con il contributo che porti: Registered, Certified, Strategic.',points:['Registered: opportunità qualificate e commissione referral secondo l’accordo.','Certified: formazione RE: Flaxel, fino al 20% del primo anno, lead condivisi e co-marketing.','Strategic: onboarding e supporto locale, margine sui servizi e partnership commerciale.'],accent:'from-slate-800 to-slate-600',metric:'Fino al 20%',metricLabel:'livello Certified',href:'/partners#solution'},
+ {id:'supplier',icon:Package,label:'04 / FORNITORI',title:'Il tuo catalogo, dove il lavoro succede.',lead:'Porta prodotti e listini nel flusso degli showroom. Digitalizzazione del catalogo, aggiornamenti centralizzati e distribuzione ai rivenditori attraverso il gestionale.',points:['Catalogo digitalizzato e verificato, con distribuzione ai dealer.','Aggiornamenti centralizzati per ridurre PDF e listini sparsi.','Un accordo dedicato al catalogo, alla distribuzione e alla collaborazione commerciale.'],accent:'from-amber-700 to-orange-600',metric:'B2B',metricLabel:'cataloghi & rivenditori',href:'/partners#supplier'},
+];
+export const partnerOnboardingSteps=[
+ {step:'1',title:'Ci conosciamo',text:'Scegli il percorso e raccontaci chi sei. La candidatura arriva al team con il programma che hai selezionato.'},
+ {step:'2',title:'Definiamo l’accordo',text:'Verifichiamo la collaborazione, le condizioni e gli strumenti adatti al tuo ruolo. Gli affiliati accedono su invito.'},
+ {step:'3',title:'Iniziamo a lavorare',text:'Segnalazioni, clienti e progetti diventano una collaborazione: crediti, commissioni o servizi secondo il programma.'},
 ] as const;
-
-export const partnerOnboardingSteps = [
-  {
-    step: '1',
-    title: 'Candidati',
-    text: 'Raccontaci chi sei e quale programma ti interessa. Referral, affiliato, solution o supplier: percorsi distinti, regole pubbliche.',
-  },
-  {
-    step: '2',
-    title: 'Onboarding',
-    text: 'Verifichiamo il fit, definiamo il livello e ti diamo accesso al portale con materiali, link tracciati e regole commissioni.',
-  },
-  {
-    step: '3',
-    title: 'Guadagna',
-    text: 'Crediti, commissioni o margine servizi — tracciati nel portale. Pagamenti e documenti fiscali secondo le regole del programma.',
-  },
-] as const;
-
-export const supplierFlywheel = [
-  { id: 'supplier', label: 'Fornitore', desc: 'Catalogo digitalizzato' },
-  { id: 'catalog', label: 'Catalogo', desc: 'Distribuito ai dealer' },
-  { id: 'showroom', label: 'Showroom', desc: 'Ordini e stock aggiornati' },
-  { id: 'orders', label: 'Ordini', desc: 'Dati aggregati per il fornitore' },
-] as const;
+export const supplierFlywheel=[{id:'supplier',label:'Fornitore',desc:'Catalogo digitalizzato'},{id:'catalog',label:'Catalogo',desc:'Distribuito ai dealer'},{id:'showroom',label:'Showroom',desc:'Prodotti nel flusso operativo'},{id:'orders',label:'Ordini',desc:'Nuove opportunità commerciali'}] as const;

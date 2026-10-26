@@ -22,3 +22,16 @@ Thumbs.db
 
 # Netlify
 .netlify/
+
+# Local dependency cache and preview artifacts
+.npm-cache/
+artifacts/
+
+# Local working exports and raw animation sources
+output/
+tmp/
+/lexy/
+.cursor/
+.env.*
+!.env.example
+.ssr/

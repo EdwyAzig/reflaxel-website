@@ -440,3 +440,11 @@
     min-height: 9.25rem !important;
   }
 }
+
+/* Brand accents on all public dashboard previews. Status colors retain their meaning. */
+.cms-hero-preview { --brand-primary:#8b7cc4; --brand-primary-dark:#7062a6; --brand-primary-shadow:rgba(139,124,196,.15); }
+.cms-hero-preview .hero-preview-sidebar { background:#302d3a; }
+.cms-hero-preview .kpi-card.kpi-blue::before { background:#9f8bbf; }
+.cms-hero-preview .kpi-card.kpi-teal::before { background:#9aaa81; }
+.cms-hero-preview .kpi-card.kpi-amber::before { background:#c4a37a; }
+.cms-hero-preview .kpi-card.kpi-red::before { background:#bf929c; }

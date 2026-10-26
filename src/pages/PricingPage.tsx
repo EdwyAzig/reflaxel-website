@@ -16,7 +16,7 @@ export function PricingPage() {
   return (
     <>
       <Seo
-        title="Prezzi e pacchetti — Flexius Industries"
+        title="Prezzi e pacchetti — RE: Flaxel"
         description="Da €199/mese. Confronta Essential, Professional e Innovation per showroom e rivenditori di materiali edili. TCO trasparente."
         path="/pricing"
       />

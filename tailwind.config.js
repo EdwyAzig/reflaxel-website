@@ -6,38 +6,46 @@ export default {
     extend: {
       colors: {
         flexius: {
-          green: '#22c55e',
-          cyan: '#06b6d4',
-          blue: '#3b82f6',
-          purple: '#7c3aed',
-          dark: '#030712',
-          surface: '#0f172a',
-          elevated: '#1e293b',
+          green: '#928bc9',
+          cyan: '#8b7cc4',
+          blue: '#6d5da8',
+          purple: '#928bc9',
+          lavender: '#928bc9',
+          'lavender-light': '#b2abea',
+          'lavender-dark': '#6d5da8',
+          charcoal: '#2c2e33',
+          cream: '#f8f6f0',
+          dark: '#2c2e33',
+          surface: '#f2f0e6',
+          elevated: '#ffffff',
         },
         brand: {
-          primary: '#3b82f6',
-          dark: '#2563eb',
-          secondary: '#6366f1',
-          teal: '#14b8a6',
-          sidebar: '#0f1523',
+          primary: '#928bc9',
+          dark: '#6d5da8',
+          secondary: '#8b7cc4',
+          teal: '#928bc9',
+          sidebar: '#2c2e33',
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['Outfit', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif'],
       },
       borderRadius: {
         card: '16px',
       },
       boxShadow: {
-        glow: '0 0 24px rgba(34,197,94,0.3)',
-        'glow-purple': '0 0 24px rgba(124,58,237,0.3)',
-        'glow-blue': '0 0 20px rgba(59,130,246,0.35)',
-        card: '0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.05)',
+        glow: '0 0 24px rgba(146,139,201,0.35)',
+        'glow-purple': '0 0 24px rgba(146,139,201,0.35)',
+        'glow-blue': '0 0 20px rgba(109,93,168,0.35)',
+        card: '0 4px 16px rgba(44,46,51,0.08), 0 2px 6px rgba(44,46,51,0.05)',
         'card-dark': '0 4px 24px rgba(0,0,0,0.4)',
       },
       backgroundImage: {
-        'flexius-gradient': 'linear-gradient(135deg, #22c55e 0%, #06b6d4 40%, #3b82f6 70%, #7c3aed 100%)',
-        'flexius-gradient-subtle': 'linear-gradient(135deg, rgba(34,197,94,0.15) 0%, rgba(6,182,212,0.1) 40%, rgba(124,58,237,0.15) 100%)',
+        'flexius-gradient':
+          'linear-gradient(135deg, #6d5da8 0%, #8b7cc4 45%, #928bc9 75%, #b2abea 100%)',
+        'flexius-gradient-subtle':
+          'linear-gradient(135deg, rgba(109,93,168,0.12) 0%, rgba(146,139,201,0.1) 50%, rgba(178,171,234,0.12) 100%)',
       },
       animation: {
         'mesh-drift': 'meshDrift 20s ease-in-out infinite alternate',
@@ -86,4 +94,5 @@ export default {
     },
   },
   plugins: [],
+  safelist: ['bg-flexius-gradient', 'bg-flexius-gradient-subtle', 'btn-flexius-primary'],
 };

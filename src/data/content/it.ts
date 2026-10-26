@@ -19,28 +19,28 @@ export const contentIt = {
     ecosystemGroup: 'Ecosistema',
   },
   hero: {
-    eyebrow: 'Gestionale per retail e materiali edili',
-    title: 'Ordini, magazzino e consegne. Un solo flusso.',
+    eyebrow: 'Software • Sistemi • Marketing',
+    title: 'Trasformiamo le idee in realtà',
     subtitle:
-      'Per showroom, rivenditori e punti vendita di piastrelle, parquet, sanitari e materiali edili. Dal DDT ricevuto via email alla consegna — senza Excel paralleli.',
-    ctaDemo: 'Prova il sistema',
-    ctaConsult: 'Richiedi una demo',
+      'Dall’idea al business operativo: costruiamo software, sistemi e marketing — e ti accompagniamo in sito, gestione, promozione e assistenza.',
+    ctaDemo: 'Prova il software',
+    ctaConsult: 'Parliamone',
     bullets: [
-      'DDT da email a stock aggiornato in pochi minuti',
-      'Ordine, cliente e consegna collegati in un flusso',
-      'QR e pallet per trovare la merce in magazzino',
+      'Software su misura e sistemi operativi',
+      'Marketing e crescita del tuo brand',
+      'Dal concetto al business: ti aiutiamo a realizzarlo',
     ],
     stats: [
-      { value: '<5', label: 'min per DDT in stock' },
-      { value: '0', label: 'ricopiature manuali' },
-      { value: '1', label: 'flusso ordine-consegna' },
+      { value: '3', label: 'pilastri operativi' },
+      { value: '1', label: 'team end-to-end' },
+      { value: '∞', label: 'idee da realizzare' },
     ],
-    trustNote: 'Demo interattiva — nessuna registrazione richiesta',
+    trustNote: 'Demo software disponibile — senza registrazione',
   },
   socialProof: {
-    eyebrow: 'Scelto da showroom e rivenditori',
-    title: 'Chi lavora con materiali edili ogni giorno',
-    subtitle: 'Partner fornitori, consulenti e rivenditori in crescita nell’ecosistema Flexius.',
+    eyebrow: 'Con chi lavoriamo',
+    title: 'Idee, brand e operazioni che crescono con noi',
+    subtitle: 'Partner, clienti e progetti nell’ecosistema RE: Flaxel | EDO Industries.',
     comingSoon: 'In arrivo',
   },
   ecosystem: {
@@ -59,7 +59,7 @@ export const contentIt = {
   operations: {
     eyebrow: 'Tre operazioni decisive',
     title: 'Quello che fai ogni giorno, senza saltare tra strumenti',
-    subtitle: 'Per showroom e rivendite materiali edili: tre momenti in cui Flexius ti fa risparmiare tempo e errori.',
+    subtitle: 'Nel nostro software operativo: tre momenti in cui RE: Flaxel ti fa risparmiare tempo e errori.',
     items: [
       {
         step: 'Operazione 01',
@@ -67,7 +67,7 @@ export const contentIt = {
         title: 'Ricevi i DDT dalle tue email e trasformali in inventario.',
         text: 'Apri l’email del fornitore, controlla il documento e aggiungi il DDT al sistema senza ricopiare manualmente ogni riga.',
         textExtra:
-          'Flexius collega il documento al fornitore, prepara i prodotti ricevuti e aggiorna lo stock quando confermi l’ingresso merce.',
+          'Il sistema collega il documento al fornitore, prepara i prodotti ricevuti e aggiorna lo stock quando confermi l’ingresso merce.',
         points: [
           'Centro Email: allegati, documenti e collegamenti a fornitori e ordini',
           'Inventario con vista DDT, archivio documenti e righe prodotto complete',
@@ -140,25 +140,59 @@ export const contentIt = {
   },
   what: {
     title: 'Cosa facciamo',
-    subtitle: 'In una frase: mettiamo ordine nel lavoro quotidiano del tuo showroom.',
+    subtitle: 'Tre pilastri — e un quarto reparto dedicato a far nascere le tue idee.',
     items: [
       {
-        title: 'Vendite e ordini',
-        text: 'Crei un ordine in pochi passaggi. Cliente, articoli, consegna, pagamento — tutto collegato.',
+        title: 'Software',
+        text: 'Applicazioni, gestionali e piattaforme web costruite sulle tue operazioni reali.',
       },
       {
-        title: 'Catalogo e vetrina',
-        text: 'Curatore catalogo e vetrina digitale in sviluppo. Oggi lavori su inventario, listini e ordini.',
+        title: 'Sistemi',
+        text: 'Flussi, automazioni e infrastrutture che tengono insieme lavoro quotidiano e dati.',
       },
       {
-        title: 'Magazzino e logistica',
-        text: 'Scanner QR, bancali e consegne operativi. Mappa magazzino in roadmap.',
+        title: 'Marketing',
+        text: 'Presenza, promozione e crescita del brand — allineati al prodotto che costruiamo.',
       },
       {
-        title: 'Documenti e e-mail',
-        text: 'DDT, fatture, e-mail fornitori. Meno copia-incolla, meno errori.',
+        title: 'Idee → realtà',
+        text: 'Ci dai un’idea: noi la trasformiamo in business, con sito, gestione e assistenza.',
       },
     ],
+  },
+  ideasReality: {
+    eyebrow: 'Reparto Idee → Realtà',
+    title: 'Hai un’idea. Noi la rendiamo operativa.',
+    subtitle:
+      'Non vendiamo solo software: prendiamo un concetto — ad esempio un sito per noleggiare motorini — e lo trasformiamo in un business reale, end-to-end.',
+    example:
+      'Voglio un sito dove posso noleggiare motorini…',
+    exampleFollow:
+      'Da lì partiamo: prodotto digitale, gestione, marketing e supporto — fino a quando il tuo business cammina.',
+    steps: [
+      {
+        title: 'Idea',
+        text: 'Ascoltiamo il concetto, il mercato e cosa deve funzionare il giorno uno.',
+      },
+      {
+        title: 'Sito & prodotto',
+        text: 'Progettiamo e costruiamo la piattaforma: prenotazioni, catalogo, pagamenti, account.',
+      },
+      {
+        title: 'Gestione',
+        text: 'Sistemi operativi per ordini, clienti, stock e il lavoro di ogni giorno.',
+      },
+      {
+        title: 'Marketing',
+        text: 'Posizionamento, comunicazione e canali per far arrivare i clienti giusti.',
+      },
+      {
+        title: 'Assistenza',
+        text: 'Ti affianchiamo nella nascita e nella crescita del business, non solo al go-live.',
+      },
+    ],
+    cta: 'Raccontaci la tua idea',
+    note: 'Una call basta per capire se e come possiamo realizzarla insieme.',
   },
   how: {
     title: 'Come lo facciamo',
@@ -191,7 +225,7 @@ export const contentIt = {
   },
   getStarted: {
     title: 'Onboarding',
-    subtitle: 'Dalla prima call all\'avvio operativo: cosa succede quando scegli Flexius.',
+    subtitle: 'Dalla prima call all\'avvio operativo: cosa succede quando scegli RE: Flaxel.',
     steps: [
       {
         title: '1. Importazione dati',
@@ -230,7 +264,7 @@ export const contentIt = {
     eyebrow: 'Demo interattiva',
     subtitle: 'Il gestionale operativo — ordini, stock, pallet e logistica — con dati di esempio. Moduli showroom e catalogo in sviluppo.',
     cta: 'Apri la demo',
-    caption: 'Dashboard operativa Flexius — componenti reali del prodotto',
+    caption: 'Dashboard software RE: Flaxel — componenti reali del prodotto',
     previewBadge: 'Anteprima live',
     points: [
       'Ordini, inventario e magazzino provabili subito',
@@ -323,7 +357,7 @@ export const contentIt = {
       },
       {
         title: 'Isolamento per organizzazione',
-        text: 'Ogni azienda opera in un ambiente separato. Nessuna commistione tra clienti Flexius.',
+        text: 'Ogni azienda opera in un ambiente separato. Nessuna commistione tra clienti RE: Flaxel.',
       },
       {
         title: 'Residenza e hosting',
@@ -335,10 +369,10 @@ export const contentIt = {
     title: 'Domande frequenti',
   },
   cta: {
-    title: 'Vuoi vedere come funziona nel tuo showroom?',
-    subtitle: 'Partiamo da come lavori oggi. Nella demo o in una call.',
-    ctaDemo: 'Richiedi una demo',
-    ctaExplore: 'Prova il sistema',
+    title: 'Hai un’idea — o un’operazione da mettere in ordine?',
+    subtitle: 'Partiamo da quello che vuoi realizzare. Call, demo software o progetto end-to-end.',
+    ctaDemo: 'Parliamone',
+    ctaExplore: 'Prova il software',
   },
   mascot: {
     name: 'Lexy',
@@ -346,7 +380,7 @@ export const contentIt = {
     dismiss: 'Ok Lexy, grazie! :3',
     resumeTour: 'Riprendi tour con Lexy',
     heroGreeting:
-      'Ciao! Sono Lexy — sto qui per farti sentire a tuo agio mentre esplori Flexius. Nessuna fretta, ok?',
+      'Ciao! Sono Lexy — sto qui per farti sentire a tuo agio mentre esplori RE: Flaxel. Nessuna fretta, ok?',
     tourInvite:
       'Hey! Clicca su di me per chiacchierare — doppio click o scroll per iniziare il tour insieme.',
     handoffStart:
@@ -366,7 +400,7 @@ export const contentIt = {
         'Resto qui sul lato. Se qualcosa non è chiaro, clicca su di me.',
       ],
       prodotto: [
-        'Benvenuto/a! Flexius è pensato per showroom come il tuo.',
+        'Benvenuto/a! RE: Flaxel è pensato per showroom come il tuo.',
         'Qui inizia il tour — io ti tengo compagnia mentre esplori.',
         'Nessuna fretta: scorri piano e ti racconto cosa trovi.',
       ],
@@ -407,7 +441,7 @@ export const contentIt = {
         'Compila il form con calma, ti ricontattiamo al più presto.',
       ],
       'demo-teaser': [
-        'La demo è il modo migliore per capire se Flexius fa per te.',
+        'La demo è il modo migliore per capire se RE: Flaxel fa per te.',
         'Ci entri quando vuoi, senza impegno e senza registrazione.',
       ],
     },
@@ -440,12 +474,12 @@ export const contentIt = {
     chatter: [
       'Tranquillo/a — non devi capire tutto subito. Scorri con calma, io resto qui.',
       'Se ti perdi, clicca su di me. Non mordo, giuro :3',
-      'Flexius sembra tanta roba? È normale. Ti guido io, pezzo per pezzo.',
+      'RE: Flaxel sembra tanta roba? È normale. Ti guido io, pezzo per pezzo.',
       'La demo è il posto giusto per provare senza stress — quando ti va.',
-      'Ogni showroom è diverso. Qui trovi come Flexius si adatta al tuo modo di lavorare.',
+      'Ogni showroom è diverso. Qui trovi come RE: Flaxel si adatta al tuo modo di lavorare.',
       'Hai domande? È il momento giusto — meglio chiedere ora che rimandare.',
       'Mi piace quando qualcuno esplora con curiosità. Continua così!',
-      'Non serve essere esperti di software. Flexius è fatto per chi vende piastrelle, non per programmatori.',
+      'Non serve essere esperti di software. RE: Flaxel è fatto per chi vende piastrelle, non per programmatori.',
     ],
     idleNudges: [
       'Ehi, ci sei ancora? Nessuna fretta — ma ho altre cose carine da farti vedere!',
@@ -463,8 +497,8 @@ export const contentIt = {
     ],
   },
   contact: {
-    title: 'Contattaci',
-    subtitle: 'Compila il form per una demo, una consulenza o informazioni sui pacchetti.',
+    title: 'Le idee partono da una conversazione.',
+    subtitle: 'Raccontaci cosa vuoi costruire. Mettiamo a fuoco il prossimo passo, insieme.',
     name: 'Nome',
     company: 'Azienda',
     email: 'E-mail',
@@ -475,7 +509,7 @@ export const contentIt = {
     privacy: 'Acconsento al trattamento dei dati personali secondo la',
     submit: 'Invia richiesta',
     success: 'Richiesta inviata! Ti contatteremo al più presto.',
-    error: 'Compila tutti i campi obbligatori.',
+    error: 'Inserisci il nome, un’e-mail valida e il consenso privacy.',
     packageOptions: {
       essential: 'Essential',
       professional: 'Professional',
@@ -485,17 +519,17 @@ export const contentIt = {
     },
   },
   footer: {
-    tagline: 'Gestionale operativo per retail e materiali edili.',
-    product: 'Prodotto',
+    tagline: 'Software • Sistemi • Marketing — trasformiamo le idee in realtà.',
+    product: 'Cosa facciamo',
     ecosystem: 'Ecosistema',
     company: 'Azienda',
     legal: 'Legale',
     privacy: 'Privacy Policy',
     cookie: 'Cookie Policy',
     terms: 'Condizioni commerciali',
-    copyright: 'Flexius Industries',
+    copyright: 'RE: Flaxel | EDO Industries',
     features: 'Funzionalità',
-    demo: 'Demo guidata',
+    demo: 'Demo software',
     partners: 'Partner & Growth',
     contacts: 'Contatti',
   },
@@ -521,7 +555,7 @@ export const contentIt = {
     title: 'Privacy Policy',
     subtitle: 'Informativa sul trattamento dei dati personali (GDPR).',
     placeholder:
-      'Di seguito trovi un\'informativa chiara e leggibile. Se hai dubbi o richieste, scrivici: info@flexius.it.',
+      'Di seguito trovi un\'informativa chiara e leggibile. Se hai dubbi o richieste, scrivici: info.reflaxel@gmail.com.',
     sectionsTitle: 'Contenuti principali',
     sections: [
       'Titolare del trattamento e contatti',
@@ -641,7 +675,7 @@ export const contentIt = {
     billingYearly: 'Annuale',
     activation: 'Attivazione',
     compare: 'Confronto funzionalità',
-    competitorTitle: 'Perché Flexius per il retail materiali edili?',
+    competitorTitle: 'Perché RE: Flaxel per il retail materiali edili?',
     competitorSubtitle: 'Confronto onesto con soluzioni generiche. Non siamo un ERP da ufficio — siamo operativi in magazzino.',
     tcoTitle: 'Calcola il TCO stimato',
     tcoSubtitle: 'Utenti × piano × mesi + attivazione. Stima indicativa, offerta personalizzata in call.',
@@ -663,7 +697,7 @@ export const contentIt = {
   },
   partnersPage: {
     stepsTitle: 'Come funziona',
-    stepsSubtitle: 'Tre passi per entrare nell’ecosistema Flexius.',
+    stepsSubtitle: 'Tre passi per entrare nell’ecosistema RE: Flaxel.',
     flywheelTitle: 'Il flywheel fornitore',
     flywheelSubtitle: 'Più catalogo digitale → più showroom attivi → più ordini → più valore per tutti.',
     portalTitle: 'Nel portale vedi tutto. Prima sul sito capisci perché.',
@@ -742,6 +776,16 @@ export interface Content {
     title: string;
     subtitle: string;
     items: readonly { title: string; text: string }[];
+  };
+  ideasReality: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    example: string;
+    exampleFollow: string;
+    steps: readonly { title: string; text: string }[];
+    cta: string;
+    note: string;
   };
   how: {
     title: string;

@@ -6,6 +6,25 @@ type ContactPayload = {
   email: string;
   phone?: string;
   operators?: string;
+  service?: string;
+  program?: string;
+  websitePlan?: string;
+  websiteGoal?: string;
+  websiteStyle?: string;
+  websiteSetup?: number;
+  websiteMonthly?: number;
+  websiteMinimumMonths?: number;
+  websiteSummary?: string;
+  marketingBundle?: string;
+  marketingGoal?: string;
+  marketingSector?: string;
+  marketingSpending?: string;
+  marketingPlan?: string;
+  marketingDuration?: number;
+  adDuration?: number;
+  adChannel?: string;
+  adBudget?: number;
+  marketingSummary?: string;
   message?: string;
   package?: string;
   privacy?: boolean;
@@ -71,6 +90,7 @@ export const handler: Handler = async (event) => {
   const fromEmail = requiredEnv('CONTACT_FROM_EMAIL');
 
   const plan = String(payload.package ?? 'undecided');
+  const growthProgram = payload.service === 'growth' ? payload.program : undefined;
 
   const leadLines = [
     `Nome: ${name}`,
@@ -78,7 +98,11 @@ export const handler: Handler = async (event) => {
     payload.company ? `Azienda: ${payload.company}` : null,
     payload.phone ? `Telefono: ${payload.phone}` : null,
     payload.operators ? `Operatori: ${payload.operators}` : null,
-    `Piano: ${plan}`,
+    `Servizio: ${String(payload.service ?? 'non specificato')}`,
+    growthProgram ? `Programma Growth Hub: ${growthProgram}` : null,
+    payload.service === 'software' ? `Piano software: ${plan}` : null,
+    payload.websiteSummary ? 'Progetto sito web (da confermare): '+payload.websiteSummary : null,
+    payload.marketingSummary ? `Proposta marketing (da confermare): ${payload.marketingSummary}` : null,
     payload.message ? `Messaggio:\n${payload.message}` : null,
     '',
     '--- Tracking ---',
@@ -92,7 +116,9 @@ export const handler: Handler = async (event) => {
     payload.utm_content ? `utm_content: ${payload.utm_content}` : null,
   ].filter(Boolean);
 
-  const subject = `Nuova richiesta demo — ${name} (${plan})`;
+  const programLabels: Record<string,string> = {referral:'Referral clienti',affiliate:'Affiliati',solution:'Solution partner',supplier:'Fornitori'};
+  const programLabel = programLabels[growthProgram ?? ''] ?? 'Programma da definire';
+  const subject = payload.service === 'growth' ? `Candidatura Growth Hub — ${programLabel} — ${name}` : payload.service === 'sites' ? 'Richiesta sito web — '+name : payload.service === 'marketing' ? `Richiesta piano marketing — ${name}` : `Nuovo progetto RE: Flaxel — ${name} (${plan})`;
 
   const notify = await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -128,8 +154,10 @@ export const handler: Handler = async (event) => {
       text:
         `Ciao ${name},\n\n` +
         `abbiamo ricevuto la tua richiesta. Ti ricontatteremo a breve.\n\n` +
-        `Piano selezionato: ${plan}\n\n` +
-        `— Flexius Industries`,
+        (payload.service === 'growth' ? `Growth Hub — ${programLabel}\n\n` : `Servizio: ${String(payload.service ?? 'da definire')}\n\n`) +
+        (payload.service === 'sites' && payload.websiteSummary ? 'Progetto da confermare: '+payload.websiteSummary+'\n\n' : '') +
+        (payload.service === 'marketing' && payload.marketingSummary ? `Proposta da confermare: ${payload.marketingSummary}\n\n` : '') +
+        `— RE: Flaxel | EDO Industries`,
     }),
   }).catch(() => {});
 
@@ -148,8 +176,25 @@ export const handler: Handler = async (event) => {
         company: payload.company,
         email,
         phone: payload.phone,
-        message: payload.message,
+        message: [payload.websiteSummary ? 'Sito web: '+payload.websiteSummary : null, growthProgram ? `Growth Hub: ${growthProgram}` : null, payload.marketingSummary ? `Marketing: ${payload.marketingSummary}` : null, payload.message].filter(Boolean).join('\n'),
         package: plan,
+        service: payload.service,
+        program: growthProgram,
+        websitePlan: payload.websitePlan,
+        websiteGoal: payload.websiteGoal,
+        websiteStyle: payload.websiteStyle,
+        websiteSetup: payload.websiteSetup,
+        websiteMonthly: payload.websiteMonthly,
+        websiteMinimumMonths: payload.websiteMinimumMonths,
+        marketingBundle: payload.marketingBundle,
+        marketingGoal: payload.marketingGoal,
+        marketingSector: payload.marketingSector,
+        marketingSpending: payload.marketingSpending,
+        marketingPlan: payload.marketingPlan,
+        marketingDuration: payload.marketingDuration,
+        adDuration: payload.adDuration,
+        adChannel: payload.adChannel,
+        adBudget: payload.adBudget,
         source: payload.source ?? 'website',
         operators: payload.operators,
         utm_source: payload.utm_source,

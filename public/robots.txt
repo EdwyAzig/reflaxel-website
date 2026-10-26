@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://flexius.it/sitemap.xml
+Sitemap: https://reflaxel.it/sitemap.xml

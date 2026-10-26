@@ -1,14 +1,18 @@
+import { parseWebsiteSelection } from '@/data/websiteOffers';
 import { Link, useSearchParams } from 'react-router-dom';
+import { Facebook, Instagram } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { useContent } from '@/hooks/useContent';
+import { parseMarketingSelection } from '@/data/marketing';
 import { company } from '@/data/company';
 
 export function ContactSection() {
   const t = useContent();
   const [params] = useSearchParams();
+  const defaultService = params.get('service') ?? (params.has('plan') ? 'software' : 'undecided');
   const defaultPackage = params.get('plan') ?? 'undecided';
 
   const leadContext = {
@@ -35,48 +39,88 @@ export function ContactSection() {
                 {company.contact.email && (
                   <a
                     href={`mailto:${company.contact.email}`}
-                    className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 hover:border-cyan-200 hover:shadow-sm transition-all"
+                    className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-50 text-cyan-600">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8]">
                       @
                     </span>
                     <span>
-                      <span className="block text-xs text-slate-500">E-mail</span>
+                      <span className="block text-xs text-[#8a8992]">E-mail</span>
                       <span className="font-medium">{company.contact.email}</span>
+                    </span>
+                  </a>
+                )}
+                {company.contact.phone && (
+                  <a
+                    href={`tel:+39${company.contact.phone}`}
+                    className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
+                  >
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
+                      Tel
+                    </span>
+                    <span>
+                      <span className="block text-xs text-[#8a8992]">Telefono</span>
+                      <span className="font-medium">{company.contact.phoneDisplay}</span>
                     </span>
                   </a>
                 )}
                 <Link
                   to="/demo"
-                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 hover:border-cyan-200 hover:shadow-sm transition-all"
+                  className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 text-xs font-bold">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
                     Demo
                   </span>
                   <span>
-                    <span className="block text-xs text-slate-500">Senza registrazione</span>
+                    <span className="block text-xs text-[#8a8992]">Senza registrazione</span>
                     <span className="font-medium">{t.nav.tryDemo}</span>
                   </span>
                 </Link>
-                <Link
-                  to="/pricing"
-                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 hover:border-cyan-200 hover:shadow-sm transition-all"
+                <a
+                  href="/idee-realta"
+                  className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-violet-50 text-violet-600 text-xs font-bold">
-                    €
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
+                    ↗
                   </span>
                   <span>
-                    <span className="block text-xs text-slate-500">Confronto completo</span>
-                    <span className="font-medium">{t.pricing.cta}</span>
+                    <span className="block text-xs text-[#8a8992]">Reparto dedicato</span>
+                    <span className="font-medium">Idee → Realtà</span>
                   </span>
-                </Link>
+                </a>
+                {(company.social.facebook || company.social.instagram) && (
+                  <div className="flex items-center gap-2 pt-1">
+                    {company.social.facebook && (
+                      <a
+                        href={company.social.facebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Facebook RE: Flaxel"
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#e5e1d8] bg-white text-[#6d5da8] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
+                      >
+                        <Facebook size={18} />
+                      </a>
+                    )}
+                    {company.social.instagram && (
+                      <a
+                        href={company.social.instagram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Instagram RE: Flaxel"
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#e5e1d8] bg-white text-[#6d5da8] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
+                      >
+                        <Instagram size={18} />
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </ScrollReveal>
           </div>
           <div className="lg:col-span-3">
             <ScrollReveal delay={0.1}>
               <div className="card-premium p-6 sm:p-8">
-                <ContactForm defaultPackage={defaultPackage} leadContext={leadContext} />
+                <ContactForm websiteSelection={parseWebsiteSelection(params)} marketingSelection={parseMarketingSelection(params)} defaultService={defaultService} defaultPackage={defaultPackage} leadContext={leadContext} />
               </div>
             </ScrollReveal>
           </div>

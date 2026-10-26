@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { company } from '@/data/company';
 import { getSiteUrl } from '@/utils/siteUrl';
+import { seoPages, socialImage, socialImageAlt } from '@/data/seo';
+import { pageStructuredData } from '@/data/structuredData';
 
 type SeoProps = {
   title: string;
@@ -58,7 +60,9 @@ function cssEscape(value: string) {
   return value.replace(/"/g, '\\"');
 }
 
-export function Seo({ title, description, path, imagePath = '/social-1200x630.svg', noIndex, jsonLd }: SeoProps) {
+export function Seo({ title:inputTitle, description:inputDescription, path, imagePath = socialImage, noIndex:inputNoIndex, jsonLd }: SeoProps) {
+  const page=seoPages[path];
+  const title=page?.title??inputTitle,description=page?.description??inputDescription,noIndex=page?.noIndex??inputNoIndex;
   useEffect(() => {
     document.title = title;
 
@@ -76,21 +80,27 @@ export function Seo({ title, description, path, imagePath = '/social-1200x630.sv
     upsertMeta('property', 'og:description', description);
     upsertMeta('property', 'og:url', url);
     upsertMeta('property', 'og:image', imageUrl);
+    upsertMeta('property', 'og:image:width', '1200');
+    upsertMeta('property', 'og:image:height', '630');
+    upsertMeta('property', 'og:image:type', 'image/png');
+    upsertMeta('property', 'og:image:alt', socialImageAlt);
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', title);
     upsertMeta('name', 'twitter:description', description);
     upsertMeta('name', 'twitter:image', imageUrl);
+    upsertMeta('name', 'twitter:image:alt', socialImageAlt);
 
     if (noIndex) {
       upsertMeta('name', 'robots', 'noindex,nofollow');
     } else {
-      removeMeta('robots');
+      upsertMeta('name', 'robots', 'index,follow,max-image-preview:large');
     }
 
     removeJsonLdScripts();
-    if (jsonLd) {
-      const items = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
+    const structured=page&&!noIndex?pageStructuredData(siteUrl,path,page,company):jsonLd;
+    if (structured) {
+      const items = Array.isArray(structured) ? structured : [structured];
       items.forEach((item, i) => upsertJsonLd(`seo-${i}`, item));
     }
 

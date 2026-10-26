@@ -1,0 +1,77 @@
+/** Blender motion assets. Import without loading any media until a character is mounted. */
+export const LEXY_MOTION_CLIPS = {
+  portal: {
+    label: "Portale",
+    duration: 2.6,
+    loop: false,
+    video: '/animations/lexy/portal.webm',
+    fallback: '/animations/lexy/portal.webp',
+    poster: '/animations/lexy/portal-poster.webp',
+  },
+  idle: {
+    label: "Respiro",
+    duration: 4.0,
+    loop: true,
+    video: '/animations/lexy/idle.webm',
+    fallback: '/animations/lexy/idle.webp',
+    poster: '/animations/lexy/idle-poster.webp',
+  },
+  peek: {
+    label: "Cucù",
+    duration: 2.8,
+    loop: false,
+    video: '/animations/lexy/peek.webm',
+    fallback: '/animations/lexy/peek.webp',
+    poster: '/animations/lexy/peek-poster.webp',
+  },
+  invite: {
+    label: "Da questa parte",
+    duration: 3.0,
+    loop: false,
+    video: '/animations/lexy/invite.webm',
+    fallback: '/animations/lexy/invite.webp',
+    poster: '/animations/lexy/invite-poster.webp',
+  },
+  celebrate: {
+    label: "Evvai!",
+    duration: 2.8,
+    loop: false,
+    video: '/animations/lexy/celebrate.webm',
+    fallback: '/animations/lexy/celebrate.webp',
+    poster: '/animations/lexy/celebrate-poster.webp',
+  },
+  think: {
+    label: "Ci penso io",
+    duration: 3.6,
+    loop: true,
+    video: '/animations/lexy/think.webm',
+    fallback: '/animations/lexy/think.webp',
+    poster: '/animations/lexy/think-poster.webp',
+  },
+  wink: {
+    label: "Intesa",
+    duration: 2.2,
+    loop: false,
+    video: '/animations/lexy/wink.webm',
+    fallback: '/animations/lexy/wink.webp',
+    poster: '/animations/lexy/wink-poster.webp',
+  },
+  success: {
+    label: "Fatto!",
+    duration: 2.6,
+    loop: false,
+    video: '/animations/lexy/success.webm',
+    fallback: '/animations/lexy/success.webp',
+    poster: '/animations/lexy/success-poster.webp',
+  },
+  exit: {
+    label: "A dopo",
+    duration: 2.4,
+    loop: false,
+    video: '/animations/lexy/exit.webm',
+    fallback: '/animations/lexy/exit.webp',
+    poster: '/animations/lexy/exit-poster.webp',
+  },
+} as const;
+
+export type LexyMotionId = keyof typeof LEXY_MOTION_CLIPS;

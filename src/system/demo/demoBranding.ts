@@ -1,17 +1,17 @@
-/** Flexius Showroom Manager — branding for the website demo copy only. */
-export const DEMO_APP_NAME = 'Flexius Showroom Manager';
-export const DEMO_BRAND_NAME = 'Flexius';
-export const DEMO_APP_SHORT = 'Showroom Manager';
-export const DEMO_APP_TAGLINE = 'Software solutions that drive business efficiency.';
-export const DEMO_COMPANY = 'Flexius Industries';
+/** RE: Flaxel — branding for the website demo copy only. */
+export const DEMO_APP_NAME = 'RE: Flaxel Software';
+export const DEMO_BRAND_NAME = 'RE: Flaxel';
+export const DEMO_APP_SHORT = 'Software';
+export const DEMO_APP_TAGLINE = 'Software • Sistemi • Marketing';
+export const DEMO_COMPANY = 'RE: Flaxel | EDO Industries';
 
-export const DEMO_LOGO_FULL = '/flexius-logo-full.png';
-/** Icona F — sidebar scura (trasparente) */
-export const DEMO_LOGO_MARK = '/flexius-logo-white.png';
+export const DEMO_LOGO_FULL = '/brand/reflaxel-full-light.png';
+/** Icona — sidebar scura */
+export const DEMO_LOGO_MARK = '/brand/reflaxel-icon-dark.png';
 /** Logo completo — pannello login */
 export const DEMO_LOGO = DEMO_LOGO_FULL;
-export const DEMO_LOGO_SIDEBAR = DEMO_LOGO_FULL;
-export const DEMO_LOGO_LIGHT = '/flexius-logo-light.png';
+export const DEMO_LOGO_SIDEBAR = '/brand/reflaxel-logo-dark.png';
+export const DEMO_LOGO_LIGHT = '/brand/reflaxel-logo-light.png';
 
 /** Intestazione documenti ordine (PDF) — file in website/public */
 export const DEMO_DOC_HEADER_IMG = '/FLEXIUS%20HEADER.png';

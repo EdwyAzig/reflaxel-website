@@ -10,7 +10,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-flexius-gradient text-white hover:opacity-90 shadow-md hover:shadow-lg active:scale-[0.98] transition-all duration-300',
+    'btn-flexius-primary shadow-md hover:shadow-lg active:scale-[0.98] transition-all duration-300',
   secondary: 'bg-slate-900 text-white hover:bg-slate-800 active:scale-[0.98] transition-all duration-200',
   ghost: 'text-slate-600 hover:text-slate-900 hover:bg-slate-100 active:scale-[0.98] transition-all duration-200',
   outline: 'border border-slate-300 text-slate-700 hover:border-cyan-500/50 hover:text-cyan-700 bg-white active:scale-[0.98] transition-all duration-200',
