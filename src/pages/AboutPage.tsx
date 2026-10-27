@@ -14,7 +14,7 @@ const description = 'Siamo Rachel e Flavio, cugini e cofondatori di RE: Flaxel. 
 
 const founders = [
   {
-    name: 'Rachel', width: 236, height: 236, image: '/images/team/rachel-anime.webp', theme: 'rachel', icon: Megaphone,
+    name: 'Rachel', width: 1254, height: 1254, image: '/images/team/rachel-anime-hd.webp', theme: 'rachel', icon: Megaphone,
     role: tr('Cofondatrice · Marketing e strategia'),
     line: tr('Prima le persone. Poi il messaggio giusto.'),
     experience: tr('Dall’Inghilterra al tuo prossimo cliente.'),
