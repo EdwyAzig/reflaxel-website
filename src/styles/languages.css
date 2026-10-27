@@ -2,3 +2,6 @@
 
 @media(max-width:900px){.rf-header .rf-header-actions{display:flex}.rf-header .rf-header-actions>.rf-area,.rf-header .rf-header-cta{display:none!important}}
 .cs-topbar .rf-language-toggle{background:#ffffffb3}.cs-topbar .rf-language-options{z-index:90}
+
+/* Six public navigation links */
+@media(min-width:901px){.rf-header .rf-desktop-nav{gap:18px}.rf-header .rf-desktop-nav a{white-space:nowrap}}@media(min-width:901px) and (max-width:1150px){.rf-header .rf-header-cta{display:none}.rf-header .rf-desktop-nav{gap:13px}.rf-header .rf-desktop-nav a{font-size:11px}}

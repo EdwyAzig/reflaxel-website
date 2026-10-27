@@ -3,6 +3,7 @@ export const socialImage='/social/reflaxel-lexy-1200x630.png';
 export const socialImageAlt='RE: Flaxel | EDO Industries e Lexy: idee, siti web, marketing e software. Tu immagina, noi lo rendiamo reale.';
 export const siteDomains={initial:'https://reflaxel.netlify.app',custom:'https://reflaxel.it'} as const;
 export const seoPages:Record<string,SeoPage>={
+ '/chi-siamo':{title:'Il nostro scopo e le persone — RE: Flaxel',description:'Siamo Rachel e Flavio, cugini e cofondatori di RE: Flaxel. Marketing, siti web e software, con una visione di crescita che mette al centro le persone.'},
  '/':{title:'RE: Flaxel — Siti web, marketing e software su misura',description:'Dalla prima idea al lavoro fatto. RE: Flaxel crea siti web, contenuti, campagne e software per dare forma alla tua attività e accompagnarla nella crescita.'},
  '/idee-realta':{title:'Dalla tua idea a un progetto concreto — RE: Flaxel',description:'Strategia, brand, sito, marketing e strumenti di lavoro: costruiamo un percorso concreto per trasformare la tua idea in un’attività.',service:'Strategia e sviluppo di progetti digitali'},
  '/siti-web':{title:'Siti web, blog ed e-commerce su misura — RE: Flaxel',description:'Siti portfolio, siti aziendali, blog ed e-commerce: design curato, sviluppo e gestione tecnica. Scopri i piani e personalizza il tuo progetto.',service:'Progettazione e sviluppo di siti web'},

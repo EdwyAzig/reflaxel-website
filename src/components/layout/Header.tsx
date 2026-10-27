@@ -10,6 +10,7 @@ const links = [
   { href: '/idee-realta', label: tr("Idee → realtà") }, { href: '/siti-web', label: tr("Siti web") },
   { href: '/marketing', label: 'Marketing' }, { href: '/software', label: 'Software' },
   { href: '/partners', label: 'Growth Hub ↗' },
+  { href: '/chi-siamo', label: tr('Chi siamo') },
 ];
 export function Header() {
   const [open, setOpen] = useState(false);

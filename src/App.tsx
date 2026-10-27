@@ -15,6 +15,7 @@ const PartnersPage = lazy(() => import('@/pages/PartnersPage').then((m) => ({ de
 const SitesPage = lazy(() => import('@/pages/SitesPage').then((m) => ({ default: m.SitesPage })));
 const MarketingPage = lazy(() => import('@/pages/MarketingPage').then((m) => ({ default: m.MarketingPage })));
 const IdeasJourneyPage = lazy(() => import('@/pages/IdeasJourneyPage').then((m) => ({ default: m.IdeasJourneyPage })));
+const AboutPage = lazy(() => import('@/pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const PrivacyPage = lazy(() => import('@/pages/PrivacyPage').then((m) => ({ default: m.PrivacyPage })));
 const CookiePage = lazy(() => import('@/pages/CookiePage').then((m) => ({ default: m.CookiePage })));
 const TermsPage = lazy(() => import('@/pages/TermsPage').then((m) => ({ default: m.TermsPage })));
@@ -45,6 +46,7 @@ export function App() {
               <Route path="studio/*" element={<Suspense fallback={<PageLoader />}><StudioPage /></Suspense>} />
               <Route element={<Layout />}>
                 <Route index element={<LandingPage />} />
+                <Route path="chi-siamo" element={<Suspense fallback={<PageLoader />}><AboutPage /></Suspense>} />
                 <Route path="software" element={<Suspense fallback={<PageLoader />}><SoftwarePage /></Suspense>} />
                 <Route
                   path="features"
