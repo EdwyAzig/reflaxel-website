@@ -6,23 +6,10 @@ Rachel and Flavio are introduced immediately as cousins and co-founders. Biograp
 
 The vision has a short animated three-step story and a native, initially collapsed `details` section for the full text. The story advances only while in view, has pause/resume controls, stops advancing when a step is selected, and respects reduced-motion preferences. The roadmap explicitly describes future ambitions: no current social projects or fixed donation share is claimed.
 
-## Voxel avatars and privacy
+## Illustrated avatars and privacy
 
-Final project assets:
+Current public assets are `public/images/team/rachel-anime.webp` and `public/images/team/flavio-anime.webp`.
 
-- `public/images/team/rachel-voxel.webp`
-- `public/images/team/flavio-voxel.webp`
+The user selected two supplied illustrations: the dark-haired girl for Rachel and Loid for Flavio. They replace the earlier voxel avatars. The selected images are encoded as WebP without inventing details or upscaling the source. Framing is implemented in CSS: Loid is enlarged and centered on the character, with excess café background cropped away; Rachel's illustration is lightly zoomed. The same framing applies to the opening cards and the biographies.
 
-At the user's request, both founders are represented by fictional voxel avatars. These retain broad style cues such as hair and glasses, not photographic faces. Neither clothing logos nor forehead blemishes are included. Actual photographic portraits have been removed from the public directory and build output, and were never committed to this repository. Intermediate local work stays under the ignored `artifacts` directory or the image tool's local output directory.
-
-The built-in **imagegen** tool generated the selected avatars from user-supplied references. Sharp only resizes and encodes the selected results as WebP, preserving alpha.
-
-Final selected prompt set:
-
-**Rachel:**
-
-> Use case: style-transfer, PRIVACY FIRST. Transform this reference portrait into a deliberately anonymous charming 3D VOXEL studio avatar, a clearly fictional low-resolution cube-built character, NOT a realistic likeness. This is Rachel, marketing cofounder. Retain only broad style cues: long dark-brown blocky hair with straight fringe, oversized light amber square glasses, black sweater with a white pointed collar. Generic friendly face with only tiny square pixel eyes, very simple block nose and subtle pixel smile. NO realistic skin, NO precise facial anatomy, NO facial texture, NO attempt at exact identity. Entire head and upper torso built from chunky visible cubic voxels, 24-to-32-voxel-wide head, polished isometric indie-game collectible render, matte material, soft studio light, view slight three-quarter angle facing toward viewer, centered chest-up composition with generous margin above and sides, full hair outline and shoulders inside frame. Actual transparent background. No text, no logos, no watermark, no photo backdrop. Warm muted brown, cream and black palette, soft lilac reflected light. This is one of a matching pair of founder avatars for a cream/lilac editorial website.
-
-**Flavio:**
-
-> Use case: style-transfer, PRIVACY FIRST. Transform this reference portrait into a deliberately anonymous charming 3D VOXEL studio avatar, a clearly fictional low-resolution cube-built character, NOT a realistic likeness. This is Flavio, software/websites cofounder. Retain only broad style cues: tousled wavy sandy-blond blocky hair, black roundish square-framed glasses, plain black crew-neck shirt with absolutely NO clothing text or logos. Generic friendly face with only tiny square pixel eyes, very simple block nose and subtle pixel smile, no forehead marks. NO realistic skin, NO precise facial anatomy, NO facial texture, NO attempt at exact identity. Entire head and upper torso built from chunky visible cubic voxels, 24-to-32-voxel-wide head, polished isometric indie-game collectible render, matte material, soft studio light, view slight three-quarter angle facing toward viewer, centered chest-up composition with generous margin above and sides, full hair outline and shoulders inside frame. Actual transparent background. No text, no logos, no watermark, no photo backdrop. Warm muted blond, cream and black palette, soft lilac reflected light. This is one of a matching pair of founder avatars for a cream/lilac editorial website.
+No real photographic founder portraits are shipped. The release check allows only the two selected illustrated assets in the team folder. Earlier local working images are kept under the ignored artifacts directory, outside the public build.

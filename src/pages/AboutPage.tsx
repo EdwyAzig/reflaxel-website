@@ -14,7 +14,7 @@ const description = 'Siamo Rachel e Flavio, cugini e cofondatori di RE: Flaxel. 
 
 const founders = [
   {
-    name: 'Rachel', image: '/images/team/rachel-voxel.webp', theme: 'rachel', icon: Megaphone,
+    name: 'Rachel', width: 236, height: 236, image: '/images/team/rachel-anime.webp', theme: 'rachel', icon: Megaphone,
     role: tr('Cofondatrice · Marketing e strategia'),
     line: tr('Prima le persone. Poi il messaggio giusto.'),
     experience: tr('Dall’Inghilterra al tuo prossimo cliente.'),
@@ -27,7 +27,7 @@ const founders = [
     href: '/marketing', cta: tr('Il marketing, a modo nostro'),
   },
   {
-    name: 'Flavio', image: '/images/team/flavio-voxel.webp', theme: 'flavio', icon: Code2,
+    name: 'Flavio', width: 736, height: 1057, image: '/images/team/flavio-anime.webp', theme: 'flavio', icon: Code2,
     role: tr('Cofondatore · Software e siti web'),
     line: tr('Capire il lavoro. Poi farlo funzionare meglio.'),
     experience: tr('Dalla produzione ai sistemi digitali.'),
@@ -55,7 +55,7 @@ function FounderPortrait({ founder, index }: { founder: typeof founders[number];
     animate={reduced ? undefined : { y: [0, index ? -8 : 8, 0] }}
     transition={{ duration: 6.5 + index, repeat: Infinity, ease: 'easeInOut' }}
     whileHover={reduced ? undefined : { rotate: 0, scale: 1.025 }}>
-    <div className="rf-founder-print-image"><img src={founder.image} alt={tr('Avatar voxel di')+' '+founder.name} width="720" height="900" fetchPriority="high" /></div>
+    <div className="rf-founder-print-image"><img src={founder.image} alt={tr('Avatar illustrato di')+' '+founder.name} width={founder.width} height={founder.height} fetchPriority="high" /></div>
     <figcaption><strong>{founder.name}</strong><founder.icon size={21} strokeWidth={1.4} /><span>{founder.role}</span></figcaption>
   </motion.figure>;
 }
@@ -131,9 +131,9 @@ export function AboutPage() {
 
     <section id="team" className="rf-about-team">
       <div className="rf-wrap">
-        <ScrollReveal><div className="rf-about-section-head"><div><span className="rf-eyebrow">{tr('DIETRO IL NOME, NOI.')}</span><h2>{tr('La fiducia comincia')}<br /><em>{tr('da chi c’è dall’altra parte.')}</em></h2></div><div className="rf-about-team-intro"><p>{tr('Siamo cugini, prima ancora che soci. Ci uniscono un legame di famiglia, competenze diverse e l’idea che un buon progetto cominci ascoltando davvero.')}</p><small>{tr('Persone vere. Avatar in versione voxel.')}</small></div></div></ScrollReveal>
+        <ScrollReveal><div className="rf-about-section-head"><div><span className="rf-eyebrow">{tr('DIETRO IL NOME, NOI.')}</span><h2>{tr('La fiducia comincia')}<br /><em>{tr('da chi c’è dall’altra parte.')}</em></h2></div><div className="rf-about-team-intro"><p>{tr('Siamo cugini, prima ancora che soci. Ci uniscono un legame di famiglia, competenze diverse e l’idea che un buon progetto cominci ascoltando davvero.')}</p><small>{tr('Persone vere. Avatar illustrati.')}</small></div></div></ScrollReveal>
         <div className="rf-founder-bios">{founders.map(founder=><ScrollReveal key={founder.name}><article className={`rf-founder-bio rf-founder-bio--${founder.theme}`}>
-          <div className="rf-founder-bio-visual"><span className="rf-founder-monogram" aria-hidden="true">{founder.name.charAt(0)}.</span><img src={founder.image} alt={tr('Avatar voxel di')+' '+founder.name} width="720" height="900" loading="lazy" /><div><founder.icon size={20}/><span>{founder.experience}</span></div></div>
+          <div className="rf-founder-bio-visual"><span className="rf-founder-monogram" aria-hidden="true">{founder.name.charAt(0)}.</span><img src={founder.image} alt={tr('Avatar illustrato di')+' '+founder.name} width={founder.width} height={founder.height} loading="lazy" /><div><founder.icon size={20}/><span>{founder.experience}</span></div></div>
           <div className="rf-founder-bio-copy"><span className="rf-eyebrow">{founder.role}</span><h3>{founder.name}<span>.</span></h3><p className="rf-founder-line">{founder.line}</p>{founder.paragraphs.map(p=><p key={p}>{p}</p>)}<ul className="rf-founder-skills">{founder.skills.map(skill=><li key={skill}>{skill}</li>)}</ul><Link to={founder.href} className="rf-text-link">{founder.cta}<ArrowUpRight size={16}/></Link></div>
         </article></ScrollReveal>)}</div>
         <p className="rf-about-case-note">{tr('Il risparmio di tempo descritto riguarda il progetto realizzato da Flavio in quella specifica azienda; i risultati dipendono dai processi di partenza e dalla soluzione adottata.')}</p>

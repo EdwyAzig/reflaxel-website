@@ -32,8 +32,8 @@ assert.match(html,/name="reflaxel-projects"[^>]+data-netlify="true"/);
 for(const field of ['locale','email','service','websiteSummary','marketingSummary','privacy','website'])assert.ok(html.includes('name="'+field+'"'),'Netlify form missing '+field);
 const image=await sharp(path.join(dist,'social/reflaxel-lexy-1200x630.png')).metadata();
 // The founders chose illustrated avatars: photographic portraits must not ship.
-assert.deepEqual((await fs.readdir(path.join(dist,'images/team'))).sort(),['flavio-voxel.webp','rachel-voxel.webp']);
-for(const avatar of ['flavio','rachel'])assert.ok((await sharp(path.join(dist,'images/team',avatar+'-voxel.webp')).metadata()).hasAlpha);
+assert.deepEqual((await fs.readdir(path.join(dist,'images/team'))).sort(),['flavio-anime.webp','rachel-anime.webp']);
+for(const avatar of ['flavio','rachel'])assert.equal((await sharp(path.join(dist,'images/team',avatar+'-anime.webp')).metadata()).format,'webp');
 assert.equal(image.width,1200);assert.equal(image.height,630);
 assert.match(await fs.readFile(path.join(dist,'_redirects'),'utf8'),/\/\* \/404.html 404/);
 console.log('PASS: static SEO for '+release.indexableRoutes.length+' indexable pages, correct canonical origin, no private/demo URLs in sitemap.');
