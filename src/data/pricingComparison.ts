@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 export interface CompetitorComparisonRow {
   feature: string;
   flexius: 'yes' | 'partial' | 'no';
@@ -8,51 +10,51 @@ export interface CompetitorComparisonRow {
 
 export const competitorComparison: readonly CompetitorComparisonRow[] = [
   {
-    feature: 'Magazzino fisico con pallet e QR',
+    feature: tr("Magazzino fisico con pallet e QR"),
     flexius: 'yes',
     fattureInCloud: 'no',
     danea: 'partial',
-    note: 'Flexius è nato per stock fisico e tracciabilità bancali.',
+    note: tr("Flexius è nato per stock fisico e tracciabilità bancali."),
   },
   {
-    feature: 'DDT da email → inventario',
+    feature: tr("DDT da email → inventario"),
     flexius: 'yes',
     fattureInCloud: 'no',
     danea: 'partial',
   },
   {
-    feature: 'Catalogo fornitori distribuito',
+    feature: tr("Catalogo fornitori distribuito"),
     flexius: 'partial',
     fattureInCloud: 'no',
     danea: 'no',
-    note: 'Programma Supplier Partner in crescita.',
+    note: tr("Programma Supplier Partner in crescita."),
   },
   {
-    feature: 'Fatturazione elettronica / SdI',
+    feature: tr("Fatturazione elettronica / SdI"),
     flexius: 'yes',
     fattureInCloud: 'yes',
     danea: 'yes',
   },
   {
-    feature: 'Demo interattiva senza registrazione',
+    feature: tr("Demo interattiva senza registrazione"),
     flexius: 'yes',
     fattureInCloud: 'partial',
     danea: 'no',
   },
   {
-    feature: 'Trasparenza roadmap funzioni',
+    feature: tr("Trasparenza roadmap funzioni"),
     flexius: 'yes',
     fattureInCloud: 'no',
     danea: 'no',
   },
   {
-    feature: 'Verticalità retail materiali edili',
+    feature: tr("Verticalità retail materiali edili"),
     flexius: 'yes',
     fattureInCloud: 'no',
     danea: 'partial',
   },
   {
-    feature: 'Programma partner multi-livello',
+    feature: tr("Programma partner multi-livello"),
     flexius: 'yes',
     fattureInCloud: 'no',
     danea: 'no',
@@ -60,7 +62,7 @@ export const competitorComparison: readonly CompetitorComparisonRow[] = [
 ] as const;
 
 export const comparisonLegend = {
-  yes: 'Sì',
-  partial: 'Parziale',
-  no: 'No',
+  yes: tr("Sì"),
+  partial: tr("Parziale"),
+  no: tr("No"),
 } as const;

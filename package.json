@@ -13,10 +13,13 @@
     "typecheck": "tsc --noEmit",
     "preview": "vite preview --port 5174",
     "typecheck:management": "tsc --noEmit -p tsconfig.management.json",
+    "typecheck:studio": "tsc --noEmit -p tsconfig.studio.json",
+    "test:studio": "node scripts/test-creative-studio.mjs",
     "test:management": "node scripts/test-management.mjs",
     "test:portal-build": "node scripts/test-portal-build.mjs",
     "test:release": "node scripts/check-release.mjs",
     "test:contact": "node scripts/test-contact-delivery.mjs",
+    "test:i18n": "node scripts/check-translations.mjs && node scripts/test-i18n.mjs",
     "audit:publish": "node scripts/audit-publish.mjs"
   },
   "dependencies": {

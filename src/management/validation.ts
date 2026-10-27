@@ -1,6 +1,8 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import type { Workspace } from './types';
 const keys=['clients','leads','sales','projects','partners','referrals','receipts','commissions','settlements','credits','tickets','materials'] as const;
-function fail():never{throw new Error('Backup non valido o incompatibile. Nessun dato è stato sostituito.');}
+function fail():never{throw new Error(tr("Backup non valido o incompatibile. Nessun dato è stato sostituito."));}
 function text(v:unknown,max=50000){return typeof v==='string'&&v.length<=max;}
 function date(v:unknown){return text(v,10)&&/^\d{4}-\d{2}-\d{2}$/.test(v as string)&&Number.isFinite(Date.parse(v as string))&&new Date((v as string)+'T12:00:00Z').toISOString().slice(0,10)===v;}
 function cents(v:unknown){return Number.isSafeInteger(v)&&Math.abs(v as number)<=10000000000;}
@@ -32,7 +34,7 @@ export function validateWorkspace(input:unknown):Workspace{
  return JSON.parse(JSON.stringify(d)) as Workspace;
 }
 export function clientSnapshot(d:Workspace,clientId:string){
- const client=d.clients.find(c=>c.id===clientId);if(!client)throw new Error('Cliente non trovato.');
+ const client=d.clients.find(c=>c.id===clientId);if(!client)throw new Error(tr("Cliente non trovato."));
  const partnerIds=new Set(d.partners.filter(p=>p.clientId===clientId).map(p=>p.id));
  return {format:'reflaxel-client',version:1,exportedAt:new Date().toISOString(),client:{...client,notes:undefined},sales:d.sales.filter(s=>s.clientId===clientId),projects:d.projects.filter(p=>p.clientId===clientId).map(p=>({...p,internalNote:undefined})),materials:d.materials.filter(a=>a.clientId===clientId),tickets:d.tickets.filter(t=>t.clientId===clientId),credits:d.credits.filter(c=>c.clientId===clientId),partners:d.partners.filter(p=>p.clientId===clientId),referrals:d.referrals.filter(r=>partnerIds.has(r.partnerId)).map(r=>({id:r.id,date:r.date,validated:r.validated,reference:r.clientId.slice(0,8)})),commissions:d.commissions.filter(c=>partnerIds.has(c.partnerId)),settlements:d.settlements.filter(s=>partnerIds.has(s.partnerId))};
 }

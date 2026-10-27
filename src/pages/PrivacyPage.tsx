@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 ﻿import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
@@ -10,8 +12,8 @@ export function PrivacyPage() {
   return (
     <div className="pt-28 pb-16 min-h-screen section-muted" id="page-privacy">
       <Seo
-        title="Privacy Policy — RE: Flaxel"
-        description="Informativa sul trattamento dei dati personali (GDPR) per richieste demo e contatti."
+        title={tr("Privacy Policy — RE: Flaxel")}
+        description={tr("Informativa sul trattamento dei dati personali (GDPR) per richieste demo e contatti.")}
         path="/privacy"
       />
       <Container className="max-w-3xl">

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, localizeHref } from '@/i18n/core';
 import { features } from '@/data/features';
 import { pricingPlans } from '@/data/pricing';
 import { Badge } from '@/components/ui/Badge';
@@ -33,13 +35,12 @@ export function PricingComparison() {
       <h2 className="text-2xl font-bold text-slate-900 mb-4">{t.pricingPage.compare}</h2>
       <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600 mb-3">
         <span className="inline-flex items-center gap-2">
-          <Check size={14} className="text-emerald-600" /> Inclusa e disponibile
+          <Check size={14} className="text-emerald-600" />  {tr("Inclusa e disponibile")} </span>
+        <span className="inline-flex items-center gap-2">
+          <Badge variant="warning">{tr("Early Access")}</Badge>
         </span>
         <span className="inline-flex items-center gap-2">
-          <Badge variant="warning">Early Access</Badge>
-        </span>
-        <span className="inline-flex items-center gap-2">
-          <Badge variant="outline">Roadmap</Badge>
+          <Badge variant="outline">{tr("Roadmap")}</Badge>
         </span>
       </div>
       <div className="overflow-x-auto card-light rounded-xl">
@@ -63,9 +64,9 @@ export function PricingComparison() {
                       {state === 'included_available' ? (
                         <Check size={16} className="inline text-emerald-600" aria-label={t.pricingPage.included} />
                       ) : state === 'included_early_access' ? (
-                        <Badge variant="warning" className="justify-center">Early Access</Badge>
+                        <Badge variant="warning" className="justify-center">{tr("Early Access")}</Badge>
                       ) : state === 'included_roadmap' ? (
-                        <Badge variant="outline" className="justify-center">Roadmap</Badge>
+                        <Badge variant="outline" className="justify-center">{tr("Roadmap")}</Badge>
                       ) : (
                         <X size={16} className="inline text-slate-300" aria-label={t.pricingPage.notIncluded} />
                       )}
@@ -79,7 +80,7 @@ export function PricingComparison() {
       </div>
       <p className="text-xs text-slate-500 mt-4">
         {t.pricingPage.compareNote}{' '}
-        <a href="/features" className="text-cyan-700 hover:underline">{t.pricingPage.compareLink}</a>{' '}
+        <a href={localizeHref("/features")} className="text-cyan-700 hover:underline">{t.pricingPage.compareLink}</a>{' '}
         ({features.length} {t.featuresPage.results}).
       </p>
     </ScrollReveal>

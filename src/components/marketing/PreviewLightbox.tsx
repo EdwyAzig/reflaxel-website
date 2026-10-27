@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useEffect, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 
@@ -40,7 +42,7 @@ export function PreviewLightbox({
         type="button"
         className="absolute inset-0 bg-slate-900/80 backdrop-blur-sm"
         onClick={onClose}
-        aria-label="Chiudi anteprima"
+        aria-label={tr("Chiudi anteprima")}
       />
 
       <div
@@ -55,7 +57,7 @@ export function PreviewLightbox({
             type="button"
             onClick={onClose}
             className="rounded-lg p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700"
-            aria-label="Chiudi"
+            aria-label={tr("Chiudi")}
           >
             <X size={18} />
           </button>

@@ -3,6 +3,7 @@ import { company } from '@/data/company';
 import { getSiteUrl } from '@/utils/siteUrl';
 import { seoPages, socialImage, socialImageAlt } from '@/data/seo';
 import { pageStructuredData } from '@/data/structuredData';
+import { getLocale, locales, localizedPath, intlLocales, translate as tr } from '@/i18n/core';
 
 type SeoProps = {
   title: string;
@@ -62,19 +63,23 @@ function cssEscape(value: string) {
 
 export function Seo({ title:inputTitle, description:inputDescription, path, imagePath = socialImage, noIndex:inputNoIndex, jsonLd }: SeoProps) {
   const page=seoPages[path];
-  const title=page?.title??inputTitle,description=page?.description??inputDescription,noIndex=page?.noIndex??inputNoIndex;
+  const locale=getLocale(),localizedRoute=localizedPath(path,locale);
+  const title=tr(page?.title??inputTitle),description=tr(page?.description??inputDescription),noIndex=(page?.noIndex??inputNoIndex)||!!import.meta.env.VITE_NOINDEX;
   useEffect(() => {
     document.title = title;
 
     const siteUrl = getSiteUrl();
-    const url = siteUrl ? new URL(path, siteUrl).toString() : path;
+    document.documentElement.lang=locale;
+    const url = siteUrl ? new URL(localizedRoute, siteUrl).toString() : localizedRoute;
     const imageUrl = siteUrl ? new URL(imagePath, siteUrl).toString() : imagePath;
 
     upsertMeta('name', 'description', description);
     upsertLink('canonical', url);
+    document.head.querySelectorAll('link[data-language-alternate]').forEach(node=>node.remove());
+    for(const language of [...locales,'x-default'] as const){const alternate=document.createElement('link');alternate.rel='alternate';alternate.hreflang=language;alternate.href=new URL(localizedPath(path,language==='x-default'?'it':language),siteUrl).href;alternate.dataset.languageAlternate='true';document.head.appendChild(alternate);}
 
     upsertMeta('property', 'og:type', 'website');
-    upsertMeta('property', 'og:locale', 'it_IT');
+    upsertMeta('property', 'og:locale', intlLocales[locale].replace('-','_'));
     upsertMeta('property', 'og:site_name', company.name);
     upsertMeta('property', 'og:title', title);
     upsertMeta('property', 'og:description', description);
@@ -83,13 +88,13 @@ export function Seo({ title:inputTitle, description:inputDescription, path, imag
     upsertMeta('property', 'og:image:width', '1200');
     upsertMeta('property', 'og:image:height', '630');
     upsertMeta('property', 'og:image:type', 'image/png');
-    upsertMeta('property', 'og:image:alt', socialImageAlt);
+    upsertMeta('property', 'og:image:alt', tr(socialImageAlt));
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', title);
     upsertMeta('name', 'twitter:description', description);
     upsertMeta('name', 'twitter:image', imageUrl);
-    upsertMeta('name', 'twitter:image:alt', socialImageAlt);
+    upsertMeta('name', 'twitter:image:alt', tr(socialImageAlt));
 
     if (noIndex) {
       upsertMeta('name', 'robots', 'noindex,nofollow');
@@ -98,7 +103,7 @@ export function Seo({ title:inputTitle, description:inputDescription, path, imag
     }
 
     removeJsonLdScripts();
-    const structured=page&&!noIndex?pageStructuredData(siteUrl,path,page,company):jsonLd;
+    const structured=page&&!noIndex?pageStructuredData(siteUrl,localizedRoute,{...page,title,description,service:page.service?tr(page.service):undefined},company,locale):jsonLd;
     if (structured) {
       const items = Array.isArray(structured) ? structured : [structured];
       items.forEach((item, i) => upsertJsonLd(`seo-${i}`, item));
@@ -107,7 +112,7 @@ export function Seo({ title:inputTitle, description:inputDescription, path, imag
     return () => {
       removeJsonLdScripts();
     };
-  }, [title, description, path, imagePath, noIndex, jsonLd]);
+  }, [title, description, path, localizedRoute, locale, imagePath, noIndex, jsonLd]);
 
   return null;
 }

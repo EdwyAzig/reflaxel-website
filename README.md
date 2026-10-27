@@ -39,6 +39,7 @@ La CI verifica il nuovo modulo, le regole economiche, i moduli contatto e il pac
 
 ## Contenuti e riferimenti
 
+- [Traduzioni IT / EN / RO e selettore con bandiere](docs/translations.md)
 - [Copy per il lancio e la pubblicità](docs/launch-copy.md)
 - [Immagine social: asset, riferimenti e prompt](docs/social-image.md)
 - [Gestionale locale e salvataggio nel browser](docs/management/README.md)

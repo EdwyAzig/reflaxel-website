@@ -5,6 +5,7 @@ import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { LandingPage } from '@/pages/LandingPage';
 import { ContentProvider } from '@/hooks/useContent';
 import { ReducedMotionProvider } from '@/hooks/useReducedMotion';
+import { getLocale } from '@/i18n/core';
 
 const SoftwarePage = lazy(() => import('@/pages/SoftwarePage').then((m) => ({ default: m.SoftwarePage })));
 const FeaturesPage = lazy(() => import('@/pages/FeaturesPage').then((m) => ({ default: m.FeaturesPage })));
@@ -36,8 +37,8 @@ export function App() {
   return (
     <ErrorBoundary>
       <ReducedMotionProvider>
-        <ContentProvider locale="it">
-          <BrowserRouter>
+        <ContentProvider locale={getLocale()}>
+          <BrowserRouter basename={'/'+getLocale()}>
             <Routes>
               <Route path="gestionale/*" element={ManagementPage ? <Suspense fallback={<PageLoader />}><ManagementPage /></Suspense> : <Navigate to="/area-clienti" replace />} />
               <Route path="area-clienti/*" element={<Suspense fallback={<PageLoader />}><ClientAccessPage /></Suspense>} />

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, getIntlLocale } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import {
   Clock,
@@ -20,15 +22,15 @@ import { formatUpdatedAt } from './hero-preview/heroPreviewUtils';
 import './hero-dashboard-preview.css';
 
 const PREVIEW_BRAND = 'RE: Flaxel';
-const PREVIEW_APP_SHORT = 'Gestionale showroom';
+const PREVIEW_APP_SHORT = tr("Gestionale showroom");
 
 const SIDEBAR_ITEMS = [
-  { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard, active: true },
-  { id: 'orders', label: 'Ordini', icon: ShoppingCart, active: false },
-  { id: 'clients', label: 'Clienti', icon: Users, active: false },
+  { id: 'dashboard', label: tr("Dashboard"), icon: LayoutDashboard, active: true },
+  { id: 'orders', label: tr("Ordini"), icon: ShoppingCart, active: false },
+  { id: 'clients', label: tr("Clienti"), icon: Users, active: false },
   { id: 'inbox', label: 'Email', icon: Mail, active: false },
-  { id: 'inventory', label: 'Inventario', icon: Package, active: false },
-  { id: 'logistics', label: 'Logistica', icon: Truck, active: false },
+  { id: 'inventory', label: tr("Inventario"), icon: Package, active: false },
+  { id: 'logistics', label: tr("Logistica"), icon: Truck, active: false },
 ] as const;
 
 function PreviewSidebarNav({ compact = false }: { compact?: boolean }) {
@@ -91,14 +93,14 @@ export function HeroDashboardPreview({
   const isTeaser = variant === 'teaser';
   const isProminent = isHero || isTeaser;
 
-  const todayLabel = new Date().toLocaleDateString('it-IT', {
+  const todayLabel = new Date().toLocaleDateString(getIntlLocale(), {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
     year: 'numeric',
   });
 
-  const shortDate = new Date().toLocaleDateString('it-IT', {
+  const shortDate = new Date().toLocaleDateString(getIntlLocale(), {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
@@ -110,7 +112,7 @@ export function HeroDashboardPreview({
       className={`cms-hero-preview group block rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200/80 shadow-lg sm:shadow-xl bg-white transition-all duration-300 hover:shadow-2xl sm:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500 ${
         isHero ? 'cms-hero-preview--hero md:rounded-[1.15rem] lg:rounded-[1.25rem]' : ''
       } ${isTeaser ? 'cms-hero-preview--teaser lg:rounded-[1.25rem]' : ''}`}
-      aria-label="Apri la demo interattiva del gestionale RE: Flaxel"
+      aria-label={tr("Apri la demo interattiva del gestionale RE: Flaxel")}
     >
       <div className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 bg-[#0c0f14] border-b border-white/5">
         <div className="flex gap-1 sm:gap-1.5 shrink-0">
@@ -120,8 +122,7 @@ export function HeroDashboardPreview({
         </div>
         <span className="text-[9px] sm:text-[10px] text-slate-400 ml-0.5 truncate min-w-0">
           <span className="hidden sm:inline">{PREVIEW_BRAND} {PREVIEW_APP_SHORT} — </span>
-          Panoramica
-        </span>
+           {tr("Panoramica")} </span>
       </div>
 
       <div className="sm:hidden bg-[#0c0f14] border-b border-white/5 px-3 py-2.5 space-y-2">
@@ -152,27 +153,26 @@ export function HeroDashboardPreview({
                 <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                   <div className="min-w-0">
                     <h2 className="text-sm sm:text-base md:text-lg font-extrabold text-slate-900 tracking-tight">
-                      Panoramica
-                    </h2>
+                       {tr("Panoramica")} </h2>
                     <p className="text-[9px] sm:text-[10px] text-slate-400 font-medium flex items-center gap-1 flex-wrap">
                       <span className="capitalize sm:hidden">{shortDate}</span>
                       <span className="capitalize hidden sm:inline">{todayLabel}</span>
                       <span className="inline-flex items-center gap-0.5 text-slate-300">
                         <Clock size={10} />
-                        agg. {formatUpdatedAt(stats.updatedAt)}
+                         {tr("agg.")} {formatUpdatedAt(stats.updatedAt)}
                       </span>
                     </p>
                   </div>
                   <div className="flex gap-1 sm:gap-1.5 shrink-0 flex-wrap">
                     <span className="btn-primary">
                       <PlusCircle size={12} />
-                      <span className="hidden min-[400px]:inline">Nuova Vendita</span>
-                      <span className="min-[400px]:hidden">Nuova</span>
+                      <span className="hidden min-[400px]:inline">{tr("Nuova Vendita")}</span>
+                      <span className="min-[400px]:hidden">{tr("Nuova")}</span>
                     </span>
                     <span className="btn-secondary">
                       <Truck size={12} />
-                      <span className="hidden md:inline">Carico DDT</span>
-                      <span className="md:hidden">DDT</span>
+                      <span className="hidden md:inline">{tr("Carico DDT")}</span>
+                      <span className="md:hidden">{tr("DDT")}</span>
                     </span>
                   </div>
                 </div>
@@ -206,8 +206,8 @@ export function HeroDashboardPreview({
           </div>
 
           <div className="px-2.5 sm:px-3 py-1.5 bg-slate-50 border-t border-slate-100 text-[9px] sm:text-[10px] text-slate-500 text-center group-hover:text-cyan-700 transition-colors">
-            <span className="hidden sm:inline">Clicca per provare la demo interattiva →</span>
-            <span className="sm:hidden">Tocca per aprire la demo →</span>
+            <span className="hidden sm:inline">{tr("Clicca per provare la demo interattiva →")}</span>
+            <span className="sm:hidden">{tr("Tocca per aprire la demo →")}</span>
           </div>
         </div>
       </div>

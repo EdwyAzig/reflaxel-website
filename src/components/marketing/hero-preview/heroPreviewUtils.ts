@@ -1,24 +1,26 @@
+// i18n: explicit source copy
+import { translate as tr, getIntlLocale } from '@/i18n/core';
 export function formatEuro(value: number, opts?: { decimals?: number; compact?: boolean }) {
   const decimals = opts?.decimals ?? 2;
   if (opts?.compact && value >= 1000) {
-    return `€ ${(value / 1000).toLocaleString('it-IT', { maximumFractionDigits: 1 })}k`;
+    return `€ ${(value / 1000).toLocaleString(getIntlLocale(), { maximumFractionDigits: 1 })}k`;
   }
-  return `€ ${value.toLocaleString('it-IT', {
+  return `€ ${value.toLocaleString(getIntlLocale(), {
     minimumFractionDigits: decimals,
     maximumFractionDigits: decimals,
   })}`;
 }
 
 export function formatStockBoxes(boxes: number) {
-  return `${boxes.toLocaleString('it-IT')} colli`;
+  return `${boxes.toLocaleString(getIntlLocale())} colli`;
 }
 
 export function formatStockSqm(sqm: number) {
-  return `${sqm.toLocaleString('it-IT', { maximumFractionDigits: 0 })} m²`;
+  return `${sqm.toLocaleString(getIntlLocale(), { maximumFractionDigits: 0 })} m²`;
 }
 
 export function formatUpdatedAt(iso: string) {
-  return new Date(iso).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+  return new Date(iso).toLocaleTimeString(getIntlLocale(), { hour: '2-digit', minute: '2-digit' });
 }
 
 export const PIPELINE_STATUSES = [
@@ -31,14 +33,14 @@ export const PIPELINE_STATUSES = [
 ] as const;
 
 export const ORDER_STATUS_LABELS: Record<string, string> = {
-  DRAFT: 'Bozza',
-  PENDING: 'In attesa',
-  CONFIRMED: 'Confermato',
-  READY: 'Pronto',
-  SCHEDULED: 'Programmato',
-  DELIVERED: 'Consegnato',
-  CLOSED: 'Chiuso',
-  CANCELLED: 'Annullato',
+  DRAFT: tr("Bozza"),
+  PENDING: tr("In attesa"),
+  CONFIRMED: tr("Confermato"),
+  READY: tr("Pronto"),
+  SCHEDULED: tr("Programmato"),
+  DELIVERED: tr("Consegnato"),
+  CLOSED: tr("Chiuso"),
+  CANCELLED: tr("Annullato"),
 };
 
 export const PIPELINE_COLORS: Record<string, string> = {

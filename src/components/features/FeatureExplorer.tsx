@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useMemo, useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X } from 'lucide-react';
@@ -173,15 +175,13 @@ export function FeatureExplorer({
               onClick={() => applyShortcut('none')}
               className="text-xs text-slate-500 hover:text-slate-900 underline underline-offset-2 ml-1"
             >
-              Reset
-            </button>
+               {tr("Reset")} </button>
           )}
         </div>
         <div className="flex flex-wrap gap-2 mb-3">
           <span className="text-xs font-medium text-slate-600 w-full sm:w-auto">{t.featuresPage.roleFilter}:</span>
           <ShortcutButton active={roleFilter === 'all'} onClick={() => setRoleFilter('all')}>
-            Tutti
-          </ShortcutButton>
+             {tr("Tutti")} </ShortcutButton>
           {roles.map((r) => (
             <ShortcutButton key={r.id} active={roleFilter === r.id} onClick={() => setRoleFilter(r.id)}>
               {r.label}
@@ -294,7 +294,7 @@ function FeatureDetailModal({ feature, onClose }: { feature: Feature; onClose: (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/40" onClick={onClose} aria-hidden="true" />
       <div className="relative bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[85vh] overflow-auto p-6 border border-slate-200">
-        <button type="button" onClick={onClose} className="absolute top-4 right-4 text-slate-400 hover:text-slate-600" aria-label="Chiudi">
+        <button type="button" onClick={onClose} className="absolute top-4 right-4 text-slate-400 hover:text-slate-600" aria-label={tr("Chiudi")}>
           <X size={20} />
         </button>
         <div className="flex flex-wrap gap-2 mb-4">

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -23,8 +25,7 @@ export function PricingPreviewSection() {
       <ScrollReveal delay={0.12}>
         <div className="mt-10 max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:px-6 text-center sm:text-left">
           <p className="text-sm text-slate-600">
-            Confronto funzionalità completo, FAQ sui pacchetti e dettagli di attivazione nella pagina dedicata.
-          </p>
+             {tr("Confronto funzionalità completo, FAQ sui pacchetti e dettagli di attivazione nella pagina dedicata.")} </p>
           <Link to="/pricing" className="shrink-0">
             <Button variant="outline" size="lg">
               {t.pricing.cta}

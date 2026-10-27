@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { getIntlLocale } from '@/i18n/core';
 import { useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 
@@ -51,7 +53,7 @@ export function AnimatedCounter({
   return (
     <span ref={ref} className={className}>
       {prefix}
-      {display.toLocaleString('it-IT')}
+      {display.toLocaleString(getIntlLocale())}
       {suffix}
     </span>
   );

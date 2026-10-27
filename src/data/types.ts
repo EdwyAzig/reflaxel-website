@@ -83,4 +83,4 @@ export interface RoleInfo {
   modules: string[];
 }
 
-export type Locale = 'it' | 'en';
+export type Locale = 'it' | 'en' | 'ro';

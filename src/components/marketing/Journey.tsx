@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
@@ -15,8 +17,8 @@ export function Journey({ full = false }: { full?: boolean }) {
     return () => window.clearTimeout(timer);
   }, [active, reduced]);
   return <section className={`rf-journey ${full ? 'rf-journey-full' : ''}`} id="percorso"><div className="rf-wrap">
-    <div className="rf-section-heading"><div><p className="rf-eyebrow">IL FILO CHE UNISCE TUTTO</p><h2>Dal primo «e se…»<br />al <em>lavoro fatto.</em></h2></div><p>Ogni pezzo prepara il successivo.<br />Possiamo partire dall’inizio, o dal punto in cui sei.</p></div>
-    <div className="rf-journey-tabs" role="tablist" aria-label="Le fasi del progetto">{journey.map((item, i) => <button type="button" key={item.title} id={`journey-tab-${i}`} role="tab" aria-selected={active === i} aria-controls="journey-panel" tabIndex={active === i ? 0 : -1} onClick={() => setActive(i)} onKeyDown={event => {
+    <div className="rf-section-heading"><div><p className="rf-eyebrow">{tr("IL FILO CHE UNISCE TUTTO")}</p><h2>{tr("Dal primo «e se…»")}<br />{tr("al")} <em>{tr("lavoro fatto.")}</em></h2></div><p>{tr("Ogni pezzo prepara il successivo.")}<br />{tr("Possiamo partire dall’inizio, o dal punto in cui sei.")}</p></div>
+    <div className="rf-journey-tabs" role="tablist" aria-label={tr("Le fasi del progetto")}>{journey.map((item, i) => <button type="button" key={item.title} id={`journey-tab-${i}`} role="tab" aria-selected={active === i} aria-controls="journey-panel" tabIndex={active === i ? 0 : -1} onClick={() => setActive(i)} onKeyDown={event => {
       let next = i;
       if (event.key === 'ArrowRight') next = (i + 1) % journey.length;
       else if (event.key === 'ArrowLeft') next = (i + journey.length - 1) % journey.length;
@@ -25,6 +27,6 @@ export function Journey({ full = false }: { full?: boolean }) {
       else return;
       event.preventDefault(); setActive(next); document.getElementById(`journey-tab-${next}`)?.focus();
     }}><span>0{i + 1}</span><item.icon size={22} /><strong>{item.title}</strong><ArrowRight className="rf-step-arrow" size={17} /></button>)}</div>
-    <div className="rf-journey-panel" id="journey-panel" role="tabpanel" aria-labelledby={`journey-tab-${active}`} tabIndex={0}><div className="rf-journey-icon"><Icon size={34} strokeWidth={1.3} /></div><div className="rf-journey-copy"><span className="rf-eyebrow">FASE 0{active + 1} / 06</span><h3>{step.title}</h3><p>{step.text}</p></div><div className="rf-journey-output"><span>COSA PORTI CON TE</span><strong>{step.output}</strong><Link to={step.href}>{step.link} <ArrowUpRight size={17} /></Link></div></div>
+    <div className="rf-journey-panel" id="journey-panel" role="tabpanel" aria-labelledby={`journey-tab-${active}`} tabIndex={0}><div className="rf-journey-icon"><Icon size={34} strokeWidth={1.3} /></div><div className="rf-journey-copy"><span className="rf-eyebrow">{tr("FASE 0")}{active + 1} / 06</span><h3>{step.title}</h3><p>{step.text}</p></div><div className="rf-journey-output"><span>{tr("COSA PORTI CON TE")}</span><strong>{step.output}</strong><Link to={step.href}>{step.link} <ArrowUpRight size={17} /></Link></div></div>
   </div></section>;
 }

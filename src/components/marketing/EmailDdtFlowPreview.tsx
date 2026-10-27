@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useCallback, useState } from 'react';
 import { ZoomIn } from 'lucide-react';
 import { MarketingDocumentThumb } from '@/components/marketing/MarketingDocumentThumb';
@@ -84,7 +86,7 @@ export function EmailDdtFlowPreview({
             type="button"
             onClick={() => setFocus({ type: 'screen', index: active })}
             className="relative block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-            aria-label={`Ingrandisci ${current.label}`}
+            aria-label={(tr("Ingrandisci ") + (current.label) + tr(""))}
           >
             <div className="relative overflow-hidden rounded-lg ring-1 ring-slate-200/70 shadow-[0_28px_70px_-20px_rgba(15,23,42,0.45)] transition-transform duration-500 ease-out group-hover:-translate-y-0.5">
               <OptimizedImage
@@ -97,8 +99,7 @@ export function EmailDdtFlowPreview({
             </div>
             <span className="pointer-events-none absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-slate-900/85 px-3 py-1.5 text-xs font-medium text-white opacity-80 backdrop-blur transition-opacity group-hover:opacity-100">
               <ZoomIn size={14} />
-              Vedi sistema
-            </span>
+               {tr("Vedi sistema")} </span>
           </button>
 
           {supplierDoc && (
@@ -106,7 +107,7 @@ export function EmailDdtFlowPreview({
               type="button"
               onClick={() => setFocus({ type: 'document' })}
               className="absolute left-0 bottom-0 w-[40%] max-w-[190px] sm:max-w-[220px] lg:max-w-[240px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-              aria-label={`Ingrandisci ${supplierDoc.label}`}
+              aria-label={(tr("Ingrandisci ") + (supplierDoc.label) + tr(""))}
             >
               <div className="relative aspect-[210/297]">
                 <MarketingDocumentThumb
@@ -117,15 +118,14 @@ export function EmailDdtFlowPreview({
               </div>
               <span className="pointer-events-none absolute -bottom-1 left-1/2 inline-flex -translate-x-1/2 translate-y-full items-center gap-1.5 whitespace-nowrap rounded-full bg-slate-900/85 px-3 py-1.5 text-[11px] font-medium text-white opacity-80 backdrop-blur transition-opacity group-hover:opacity-100 sm:text-xs">
                 <ZoomIn size={13} />
-                Vedi documento
-              </span>
+                 {tr("Vedi documento")} </span>
             </button>
           )}
         </div>
       </div>
 
       {focus?.type === 'screen' && (
-        <PreviewLightbox title={screens[focus.index]?.label ?? 'Sistema'} onClose={close}>
+        <PreviewLightbox title={screens[focus.index]?.label ?? tr("Sistema")} onClose={close}>
           <MarketingLightboxImage
             src={screens[focus.index]?.src ?? ''}
             alt={screens[focus.index]?.alt ?? ''}

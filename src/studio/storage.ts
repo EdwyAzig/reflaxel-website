@@ -1,14 +1,16 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { get, set } from 'idb-keyval';
 import { type StudioData, type Asset, type Brand } from './types';
 import { createProject, uid } from './engine';
 
 const KEY = 'reflaxel-creative-studio-v1';
 export function seedData(): StudioData {
-  const brands: Brand[] = [{ id: uid(), name: 'RE: Flaxel', industry: 'Studio creativo', accent: '#b8afe0', background: '#f5f2ed', ink: '#2c2e33', font: 'sans-serif', logo: '', description: 'Diamo forma alla tua prossima bella idea.', cta: 'Parliamone insieme', hashtags: '#reflaxel #design #marketing #creatività' }];
+  const brands: Brand[] = [{ id: uid(), name: 'RE: Flaxel', industry: tr("Studio creativo"), accent: '#b8afe0', background: '#f5f2ed', ink: '#2c2e33', font: 'sans-serif', logo: '', description: tr("Diamo forma alla tua prossima bella idea."), cta: tr("Parliamone insieme"), hashtags: '#reflaxel #design #marketing #creatività' }];
   const assets: Asset[] = [
-    { id: uid(), brandId: brands[0].id, name: 'Le idee si fanno sentire.', src: '/images/marketing/marketing-atelier.webp', kind: 'image', description: 'Strategia, contenuti e un carattere tutto tuo.', price: '', color: '#b6a4cf' },
-    { id: uid(), brandId: brands[0].id, name: 'La pausa più bella.', src: '/images/marketing/campaign-cafe.webp', kind: 'image', description: 'Il tuo piccolo rituale quotidiano.', price: '', color: '#d6a7b0' },
-    { id: uid(), brandId: brands[0].id, name: 'Piccoli, bei rituali.', src: '/images/marketing/campaign-beauty.webp', kind: 'image', description: 'Un momento da dedicare a te.', price: '', color: '#bea4d0' },
+    { id: uid(), brandId: brands[0].id, name: tr("Le idee si fanno sentire."), src: '/images/marketing/marketing-atelier.webp', kind: 'image', description: tr("Strategia, contenuti e un carattere tutto tuo."), price: '', color: '#b6a4cf' },
+    { id: uid(), brandId: brands[0].id, name: tr("La pausa più bella."), src: '/images/marketing/campaign-cafe.webp', kind: 'image', description: tr("Il tuo piccolo rituale quotidiano."), price: '', color: '#d6a7b0' },
+    { id: uid(), brandId: brands[0].id, name: tr("Piccoli, bei rituali."), src: '/images/marketing/campaign-beauty.webp', kind: 'image', description: tr("Un momento da dedicare a te."), price: '', color: '#bea4d0' },
   ];
   return { version: 1, brands, assets, projects: [], activeBrandId: brands[0].id };
 }
@@ -21,7 +23,7 @@ const finite = (v: unknown) => typeof v === 'number' && Number.isFinite(v) && Ma
 export function safeImage(v: unknown): v is string { return typeof v === 'string' && (v === '' || /^data:image\/(png|jpeg|webp);base64,[A-Za-z\d+/=]+$/.test(v) || /^\/images\/marketing\/[\w-]+\.webp$/.test(v)); }
 /** Reject incompatible or unsafe input before it can replace a saved workspace. */
 export function validateBackup(value: unknown): StudioData {
-  const fail = () => { throw new Error('Backup non valido o incompatibile. Il tuo studio non è stato modificato.'); };
+  const fail = () => { throw new Error(tr("Backup non valido o incompatibile. Il tuo studio non è stato modificato.")); };
   if (!value || typeof value !== 'object') return fail();
   const d = value as StudioData;
   if (d.version !== 1 || !Array.isArray(d.brands) || !d.brands.length || d.brands.length > 100 || !Array.isArray(d.assets) || d.assets.length > 5000 || !Array.isArray(d.projects) || d.projects.length > 5000) return fail();
@@ -50,7 +52,7 @@ export function validateBackup(value: unknown): StudioData {
 }
 
 export async function readImage(file: File): Promise<{ src: string; color: string }> {
-  if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 12 * 1024 * 1024) throw new Error('Scegli un file JPG, PNG o WebP fino a 12 MB.');
+  if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 12 * 1024 * 1024) throw new Error(tr("Scegli un file JPG, PNG o WebP fino a 12 MB."));
   const url = URL.createObjectURL(file);
   try {
     const image = new Image(); image.src = url; await image.decode();
@@ -69,7 +71,7 @@ export async function readImage(file: File): Promise<{ src: string; color: strin
     const dominant = [...bins.values()].sort((a, b) => b.count - a.count)[0];
     const color = dominant ? '#' + dominant.sum.map(c => Math.round(c / dominant.count).toString(16).padStart(2, '0')).join('') : '#999999';
     return { src: canvas.toDataURL(file.type === 'image/png' ? 'image/png' : 'image/webp', .9), color };
-  } catch { throw new Error('Non riesco a leggere questa immagine. Prova un altro file.'); }
+  } catch { throw new Error(tr("Non riesco a leggere questa immagine. Prova un altro file.")); }
   finally { URL.revokeObjectURL(url); }
 }
 

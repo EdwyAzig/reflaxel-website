@@ -6,6 +6,7 @@ export function SectionHeading({
   align = 'center',
   size = 'default',
   className = '',
+  as: Heading = 'h2',
 }: {
   title: string;
   subtitle?: string;
@@ -14,6 +15,7 @@ export function SectionHeading({
   align?: 'center' | 'left';
   size?: 'default' | 'compact' | 'hero';
   className?: string;
+  as?: 'h1' | 'h2';
 }) {
   const alignClass = align === 'center' ? 'text-center max-w-3xl mx-auto' : 'max-w-2xl';
 
@@ -39,7 +41,7 @@ export function SectionHeading({
           {eyebrow}
         </p>
       )}
-      <h2 className={`${titleClass} mb-3 ${dark ? 'text-white' : 'text-slate-900'}`}>{title}</h2>
+      <Heading className={`${titleClass} mb-3 ${dark ? 'text-white' : 'text-slate-900'}`}>{title}</Heading>
       {subtitle && (
         <p
           className={`text-base sm:text-lg leading-relaxed ${

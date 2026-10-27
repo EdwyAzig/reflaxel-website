@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { localizeHref, translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
@@ -14,7 +16,7 @@ export function GetStartedSection() {
       <Container>
         <ScrollReveal>
           <SectionHeading
-            eyebrow="Onboarding"
+            eyebrow={tr("Onboarding")}
             title={t.getStarted.title}
             subtitle={t.getStarted.subtitle}
           />
@@ -44,7 +46,7 @@ export function GetStartedSection() {
                           </Button>
                         </Link>
                       ) : (
-                        <a href={step.href} className="shrink-0">
+                        <a href={localizeHref(step.href)} className="shrink-0">
                           <Button variant="outline" size="sm">
                             {step.cta}
                             <ArrowRight size={14} />

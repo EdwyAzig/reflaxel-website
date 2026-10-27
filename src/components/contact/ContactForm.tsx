@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, getLocale } from '@/i18n/core';
 import { useLocalPromotion } from '@/management/useLocalPromotion';
 import { websiteSelectionSummary, websiteQuote, type WebsiteSelection } from '@/data/websiteOffers';
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
@@ -78,7 +80,7 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
     }
     setLoading(true);
     try {
-      const delivery=await submitContact({...form, ...baseContext, websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
+      const delivery=await submitContact({...form, ...baseContext, locale:getLocale(), websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
       setDeliveryMode(delivery.mode);
       setErrorKind(null);
       setStatus('success');
@@ -136,23 +138,23 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
         </FormField>
       </div>
       {defaultService !== 'growth' && <>
-      <FormField {...field('Di cosa hai bisogno?', 'service')} labelClass={labelClass}>
+      <FormField {...field(tr("Di cosa hai bisogno?"), 'service')} labelClass={labelClass}>
         <select id="service" value={form.service} onChange={(e) => setForm({ ...form, service: e.target.value })} className={inputClass}>
-          <option value="undecided">Ho un’idea, parliamone</option>
-          <option value="sites">Un sito web</option>
-          <option value="marketing">Marketing e comunicazione</option>
-          <option value="software">Software e gestionale</option>
-          <option value="custom">Una piattaforma su misura</option>
-          <option value="ecosystem">Un progetto completo</option>
-          <option value="growth">Growth Hub: referral, affiliati e partner</option>
+          <option value="undecided">{tr("Ho un’idea, parliamone")}</option>
+          <option value="sites">{tr("Un sito web")}</option>
+          <option value="marketing">{tr("Marketing e comunicazione")}</option>
+          <option value="software">{tr("Software e gestionale")}</option>
+          <option value="custom">{tr("Una piattaforma su misura")}</option>
+          <option value="ecosystem">{tr("Un progetto completo")}</option>
+          <option value="growth">{tr("Growth Hub: referral, affiliati e partner")}</option>
         </select>
       </FormField>
       </>}
-      {form.service === 'growth' && <FormField {...field('Il tuo percorso nel Growth Hub', 'program')} labelClass={labelClass}><select id="program" value={form.program} onChange={event=>setForm({...form,program:event.target.value})} className={inputClass}>{partnerPrograms.map(item=><option key={item.id} value={item.id}>{programNames[item.id]} — {item.metric}</option>)}</select></FormField>}
+      {form.service === 'growth' && <FormField {...field(tr("Il tuo percorso nel Growth Hub"), 'program')} labelClass={labelClass}><select id="program" value={form.program} onChange={event=>setForm({...form,program:event.target.value})} className={inputClass}>{partnerPrograms.map(item=><option key={item.id} value={item.id}>{programNames[item.id]} — {item.metric}</option>)}</select></FormField>}
       {form.service === 'software' && (
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <FormField {...field(t.contact.operators, 'operators')} labelClass={labelClass}>
-          <input id="operators" type="text" value={form.operators} onChange={(e) => setForm({ ...form, operators: e.target.value })} className={inputClass} placeholder="es. 5" />
+          <input id="operators" type="text" value={form.operators} onChange={(e) => setForm({ ...form, operators: e.target.value })} className={inputClass} placeholder={tr("es. 5")} />
         </FormField>
         <FormField {...field(t.contact.package, 'package')} labelClass={labelClass}>
           <select id="package" value={form.package} onChange={(e) => setForm({ ...form, package: e.target.value })} className={inputClass}>
@@ -163,31 +165,30 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
         </FormField>
       </div>
       )}
-      {selectedWebsite && <div className="rf-marketing-selection sw-contact-selection" role="status"><strong>Le scelte per il tuo sito</strong><p>{websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients)}</p><small>Confermiamo ambito, tempi, materiali e condizioni nella proposta. Nessun acquisto o pagamento da questo modulo.</small></div>}
-      {selectedMarketing && <div className="rf-marketing-selection" role="status"><strong>La proposta che hai scelto</strong><p>{marketingSelectionSummary(selectedMarketing)}</p><small>È una richiesta di contatto: confermiamo insieme materiali, obiettivi, durata e condizioni prima dell’avvio. Nessun pagamento da questo modulo.</small></div>}
+      {selectedWebsite && <div className="rf-marketing-selection sw-contact-selection" role="status"><strong>{tr("Le scelte per il tuo sito")}</strong><p>{websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients)}</p><small>{tr("Confermiamo ambito, tempi, materiali e condizioni nella proposta. Nessun acquisto o pagamento da questo modulo.")}</small></div>}
+      {selectedMarketing && <div className="rf-marketing-selection" role="status"><strong>{tr("La proposta che hai scelto")}</strong><p>{marketingSelectionSummary(selectedMarketing)}</p><small>{tr("È una richiesta di contatto: confermiamo insieme materiali, obiettivi, durata e condizioni prima dell’avvio. Nessun pagamento da questo modulo.")}</small></div>}
       <FormField {...field(t.contact.message, 'message')} labelClass={labelClass}>
-        <textarea id="message" rows={4} placeholder="Raccontaci cosa hai in mente, dove sei adesso e cosa vorresti migliorare." value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className={`${inputClass} resize-y`} />
+        <textarea id="message" rows={4} placeholder={tr("Raccontaci cosa hai in mente, dove sei adesso e cosa vorresti migliorare.")} value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className={`${inputClass} resize-y`} />
       </FormField>
       <label className="flex items-start gap-3 cursor-pointer">
         <input type="checkbox" id="privacy-consent" checked={form.privacy} onChange={(e) => setForm({ ...form, privacy: e.target.checked })} className="mt-1 rounded border-slate-500" required />
         <span className={`text-sm ${privacyClass}`}>
           {t.contact.privacy}{' '}
           <Link to="/privacy" className="underline underline-offset-2 hover:text-slate-900">
-            Privacy Policy
-          </Link>
+             {tr("Privacy Policy")} </Link>
           .
         </span>
       </label>
-      {status === 'success' && <p className="text-sm text-emerald-700 font-medium" role="status">{deliveryMode==='local'?'Richiesta salvata nel gestionale di questo browser. Non è ancora stata inviata allo studio.':t.contact.success}</p>}
+      {status === 'success' && <p className="text-sm text-emerald-700 font-medium" role="status">{deliveryMode==='local'?tr("Richiesta salvata nel gestionale di questo browser. Non è ancora stata inviata allo studio."):t.contact.success}</p>}
       {status === 'error' && (
         <p className="text-sm text-red-600 font-medium" role="alert">
           {errorKind === 'delivery'
-            ? 'Invio non riuscito. Riprova tra poco oppure scrivici via email.'
+            ? tr("Invio non riuscito. Riprova tra poco oppure scrivici via email.")
             : t.contact.error}
         </p>
       )}
       <Button type="submit" size="lg" disabled={loading} className="w-full sm:w-auto" data-lexy-watch="contact-submit">
-        {loading ? 'Invio...' : defaultService === 'growth' ? 'Invia la candidatura' : t.contact.submit}
+        {loading ? tr("Invio...") : defaultService === 'growth' ? tr("Invia la candidatura") : t.contact.submit}
       </Button>
     </form>
   );

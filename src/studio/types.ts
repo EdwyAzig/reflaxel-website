@@ -1,8 +1,10 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 export const formats = {
-  portrait: { label: 'Post Instagram', width: 1080, height: 1350, ratio: '4:5' },
-  square: { label: 'Post quadrato', width: 1080, height: 1080, ratio: '1:1' },
-  story: { label: 'Storia', width: 1080, height: 1920, ratio: '9:16' },
-  landscape: { label: 'Annuncio', width: 1920, height: 1080, ratio: '16:9' },
+  portrait: { label: tr("Post Instagram"), width: 1080, height: 1350, ratio: '4:5' },
+  square: { label: tr("Post quadrato"), width: 1080, height: 1080, ratio: '1:1' },
+  story: { label: tr("Storia"), width: 1080, height: 1920, ratio: '9:16' },
+  landscape: { label: tr("Annuncio"), width: 1920, height: 1080, ratio: '16:9' },
 } as const;
 export type Format = keyof typeof formats;
 export type Style = 'editorial' | 'soft' | 'royal' | 'neon' | 'bold' | 'minimal';

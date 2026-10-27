@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import type { PartnerProgram } from '@/data/partners';
@@ -43,8 +45,7 @@ export function ProgramCard({ program, compact = false }: ProgramCardProps) {
         </p>
 
         <span className="mt-4 pt-4 border-t border-slate-100 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-700 group-hover:text-cyan-600">
-          Scopri il programma
-          <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+           {tr("Scopri il programma")} <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
         </span>
       </div>
     </Link>

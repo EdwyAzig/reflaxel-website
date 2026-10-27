@@ -9,7 +9,7 @@ export default defineConfig(({mode})=>{
 const env=loadEnv(mode,projectDirectory,'VITE_');
 const siteUrl=process.env.VITE_SITE_URL||env.VITE_SITE_URL||process.env.URL||'https://reflaxel.netlify.app';
 return {
-  define:{'import.meta.env.VITE_SITE_URL':JSON.stringify(siteUrl)},
+  define:{'import.meta.env.VITE_SITE_URL':JSON.stringify(siteUrl),'import.meta.env.VITE_NOINDEX':JSON.stringify(['deploy-preview','branch-deploy'].includes(process.env.CONTEXT??''))},
   plugins: [react()],
   resolve: {
     alias: {

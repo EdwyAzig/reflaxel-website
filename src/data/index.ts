@@ -1,15 +1,11 @@
 import { contentIt } from './content/it';
 import { contentEn } from './content/en';
+import { contentRo } from './content/ro';
 import type { Locale } from './types';
 import type { Content } from './content/it';
 
-const locales: Record<Locale, Content> = {
-  it: contentIt,
-  en: contentEn,
-};
-
 export function getContent(locale: Locale = 'it'): Content {
-  return locales[locale] ?? contentIt;
+  return {it:contentIt,en:contentEn,ro:contentRo}[locale];
 }
 
-export { contentIt, contentEn };
+export { contentIt, contentEn, contentRo };

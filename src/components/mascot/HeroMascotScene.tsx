@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Package, ShoppingCart } from 'lucide-react';
@@ -124,7 +126,7 @@ export function HeroMascotScene({ children }: HeroMascotSceneProps) {
             <ShoppingCart size={15} />
           </div>
           <div className="min-w-0 pr-0.5">
-            <p className="text-[10px] font-bold text-slate-900 leading-tight">Nuovo ordine</p>
+            <p className="text-[10px] font-bold text-slate-900 leading-tight">{tr("Nuovo ordine")}</p>
             <p className="text-[9px] text-slate-500 leading-tight">Rossi — € 2.340</p>
           </div>
         </div>
@@ -141,8 +143,8 @@ export function HeroMascotScene({ children }: HeroMascotSceneProps) {
             <Package size={15} />
           </div>
           <div className="min-w-0 pr-0.5">
-            <p className="text-[10px] font-bold text-slate-900 leading-tight">Scorta bassa</p>
-            <p className="text-[9px] text-slate-500 leading-tight">3 prodotti da riordino</p>
+            <p className="text-[10px] font-bold text-slate-900 leading-tight">{tr("Scorta bassa")}</p>
+            <p className="text-[9px] text-slate-500 leading-tight">{tr("3 prodotti da riordino")}</p>
           </div>
         </div>
       </motion.div>

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import type { LexyAnchor } from './lexySectionConfig';
 import { getSectionConfig } from './lexySectionConfig';
 import { LEXY_BASE_ASPECT, getLexySpriteDimensions } from './lexySprites';
@@ -165,12 +167,12 @@ export function gutterInsetCss(): string {
 
 export function gutterRightCss(tourGuide: boolean): string {
   if (tourGuide) return gutterInsetCss();
-  return `${marginInsetPercent('right')}%`;
+  return (tr("") + (marginInsetPercent('right')) + tr("%"));
 }
 
 export function gutterLeftCss(tourGuide: boolean): string {
   if (tourGuide) return gutterInsetCss();
-  return `${marginInsetPercent('left')}%`;
+  return (tr("") + (marginInsetPercent('left')) + tr("%"));
 }
 
 /** Always position from the left edge — avoids Framer stretching when switching L/R gutters */
@@ -191,7 +193,7 @@ export function companionAnchorLeftCss(
   }
   if (anchor === 'center-bottom') return '50%';
   if (anchor === 'left') {
-    return options.tourGuide ? gutterInsetCss() : `${options.insetPercent}%`;
+    return options.tourGuide ? gutterInsetCss() : (tr("") + (options.insetPercent) + tr("%"));
   }
   const { width } = getLexySpriteDimensions('idle' as LexyMood, size);
   const w = Math.round(width);

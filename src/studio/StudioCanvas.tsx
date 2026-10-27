@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, localizeHref } from '@/i18n/core';
 import { forwardRef, useId, useRef, type PointerEvent } from 'react';
 import { formats, type Layer, type Project } from './types';
 import { wrapText } from './engine';
@@ -32,7 +34,7 @@ export const StudioCanvas = forwardRef<SVGSVGElement, {
     if (!event.altKey) { x = Math.round(x / 8) * 8; y = Math.round(y / 8) * 8; }
     onMove(d.id, Math.round(x), Math.round(y));
   };
-  return <svg ref={ref} viewBox={`0 0 ${width} ${height}`} width={width} height={height} xmlns="http://www.w3.org/2000/svg" role="img" aria-label={`Composizione: ${project.name}`} className="cs-artboard" style={{ touchAction: onMove ? 'none' : 'auto' }}>
+  return <svg ref={ref} viewBox={`0 0 ${width} ${height}`} width={width} height={height} xmlns="http://www.w3.org/2000/svg" role="img" aria-label={(tr("Composizione: ") + (project.name) + tr(""))} className="cs-artboard" style={{ touchAction: onMove ? 'none' : 'auto' }}>
     <title>{project.name}</title>
     <defs>
       <pattern id={`${prefix}-paper`} width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill={project.ink} opacity=".07"/></pattern>
@@ -54,7 +56,7 @@ export const StudioCanvas = forwardRef<SVGSVGElement, {
         onPointerDown={e => start(e, l)} onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} style={{ cursor: onSelect ? l.locked ? 'pointer' : 'move' : undefined }}>
         {l.type === 'rect' && <rect width={l.width} height={l.height} rx={l.radius ?? 0} fill={l.fill} filter={l.shadow ? `url(#${prefix}-filter-${index})` : undefined}/>}
         {l.type === 'ellipse' && <ellipse cx={l.width / 2} cy={l.height / 2} rx={l.width / 2} ry={l.height / 2} fill={l.fill}/>}
-        {l.type === 'image' && l.src && <g filter={`url(#${prefix}-filter-${index})`}><image href={l.src} width={l.width} height={l.height} preserveAspectRatio={l.fit === 'contain' ? 'xMidYMid meet' : 'xMidYMid slice'} clipPath={`url(#${prefix}-clip-${index})`}/></g>}
+        {l.type === 'image' && l.src && <g filter={`url(#${prefix}-filter-${index})`}><image href={localizeHref(l.src)} width={l.width} height={l.height} preserveAspectRatio={l.fit === 'contain' ? 'xMidYMid meet' : 'xMidYMid slice'} clipPath={`url(#${prefix}-clip-${index})`}/></g>}
         {l.type === 'text' && <g clipPath={`url(#${prefix}-text-${index})`}><text fill={l.fill} fontFamily={l.fontFamily ?? 'sans-serif'} fontSize={l.fontSize ?? 28} fontWeight={l.fontWeight ?? 400}>{lines.map((line, i) => <tspan key={i} x="0" y={(l.fontSize ?? 28) * (.88 + i * 1.12)}>{line}</tspan>)}</text></g>}
         {onSelect && selected === l.id && <g data-editor-only="true" pointerEvents="none"><rect x="-7" y="-7" width={l.width + 14} height={l.height + 14} fill="none" stroke="#7660c3" strokeWidth="3" strokeDasharray={l.locked ? '12 8' : undefined}/>{[[0, 0], [l.width, 0], [0, l.height], [l.width, l.height]].map(([x, y], i) => <rect key={i} x={x - 6} y={y - 6} width="12" height="12" fill="white" stroke="#7660c3" strokeWidth="2"/>)}</g>}
       </g>;
@@ -71,7 +73,7 @@ export async function exportArtboard(svg: SVGSVGElement, project: Project, type:
   // Embed assets so the downloaded bitmap is independent of the website and object URLs.
   await Promise.all([...copy.querySelectorAll('image')].map(async img => {
     const src = img.getAttribute('href'); if (!src || src.startsWith('data:')) return;
-    const response = await fetch(src); if (!response.ok) throw new Error('Una fotografia non è disponibile. Ricaricala prima di esportare.');
+    const response = await fetch(src); if (!response.ok) throw new Error(tr("Una fotografia non è disponibile. Ricaricala prima di esportare."));
     const blob = await response.blob();
     const data = await new Promise<string>((resolve, reject) => { const reader = new FileReader(); reader.onload = () => resolve(String(reader.result)); reader.onerror = reject; reader.readAsDataURL(blob); });
     img.setAttribute('href', data);
@@ -84,6 +86,6 @@ export async function exportArtboard(svg: SVGSVGElement, project: Project, type:
   const ctx = canvas.getContext('2d')!;
   if (type === 'jpeg') { ctx.fillStyle = project.background; ctx.fillRect(0, 0, width, height); }
   ctx.drawImage(img, 0, 0);
-  const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob(b => b ? resolve(b) : reject(new Error('Esportazione non riuscita.')), `image/${type}`, .95));
+  const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob(b => b ? resolve(b) : reject(new Error(tr("Esportazione non riuscita."))), `image/${type}`, .95));
   downloadFile(blob, `${project.name.replace(/[^\p{L}\p{N}_-]+/gu, '-').slice(0, 70) || 'creazione'}.${type === 'jpeg' ? 'jpg' : 'png'}`);
 }

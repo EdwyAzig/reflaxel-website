@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, getIntlLocale } from '@/i18n/core';
 import { useMemo, useState } from 'react';
 import { pricingPlans } from '@/data/pricing';
 import { useContent } from '@/hooks/useContent';
@@ -26,8 +28,8 @@ export function PricingTcoCalculator() {
       <h3 className="text-xl font-bold text-slate-900">{t.pricingPage.tcoTitle}</h3>
       <p className="text-sm text-slate-600 mt-2">{t.pricingPage.tcoSubtitle}</p>
 
-      <div className="mt-6 grid sm:grid-cols-2 gap-4">
-        <label className="block">
+      <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <label className="block min-w-0">
           <span className="text-xs font-medium text-slate-600">{t.pricingPage.tcoPlan}</span>
           <select
             value={planId}
@@ -38,8 +40,7 @@ export function PricingTcoCalculator() {
               const p = pricingPlans.find((x) => x.id === id)!;
               return (
                 <option key={id} value={id}>
-                  {p.name} — €{p.priceMonthly}/mese
-                </option>
+                  {p.name} — €{p.priceMonthly}{tr("/mese")} </option>
               );
             })}
           </select>
@@ -84,11 +85,11 @@ export function PricingTcoCalculator() {
       <div className="mt-6 pt-6 border-t border-slate-100 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs text-slate-500">{t.pricingPage.tcoActivation}</p>
-          <p className="text-sm font-medium text-slate-700">€{activation.toLocaleString('it-IT')}</p>
+          <p className="text-sm font-medium text-slate-700">€{activation.toLocaleString(getIntlLocale())}</p>
         </div>
         <div className="text-right">
           <p className="text-xs text-slate-500">{t.pricingPage.tcoTotal}</p>
-          <p className="text-3xl font-black text-slate-900">€{total.toLocaleString('it-IT')}</p>
+          <p className="text-3xl font-black text-slate-900">€{total.toLocaleString(getIntlLocale())}</p>
         </div>
       </div>
       <p className="text-[11px] text-slate-400 mt-4">{t.pricingPage.tcoDisclaimer}</p>

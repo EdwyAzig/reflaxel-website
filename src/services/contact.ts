@@ -1,6 +1,7 @@
 import { saveWebsiteContact } from '@/management/storage';
 import { deliverContact } from './contactDelivery';
 export interface ContactFormData {
+  locale?: 'it'|'en'|'ro';
   name: string;
   company: string;
   email: string;

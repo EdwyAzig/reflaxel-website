@@ -1,3 +1,6 @@
+import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher';
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 ﻿import { useCallback, useEffect, useState } from 'react';
 import CmsApp from '@cms/App';
 import '@cms/cms-boot.css';
@@ -32,7 +35,7 @@ export function DemoPage() {
 
   useEffect(() => {
     const prevTitle = document.title;
-    document.title = 'RE: Flaxel Software — Demo';
+    document.title = tr("RE: Flaxel Software — Demo");
     return () => {
       document.title = prevTitle;
     };
@@ -64,12 +67,12 @@ export function DemoPage() {
   }, []);
 
   if (phase === 'login') {
-    return <DemoLoginGate key={appKey} onEnter={handleEnter} />;
+    return <><div className="demo-language"><LanguageSwitcher/></div><DemoLoginGate key={appKey} onEnter={handleEnter} /></>;
   }
 
   return (
     <div className="h-[100dvh] min-h-0 overflow-hidden cms-demo-root">
-      <CmsApp key={appKey} />
+      <div className="demo-language"><LanguageSwitcher/></div><CmsApp key={appKey} />
     </div>
   );
 }

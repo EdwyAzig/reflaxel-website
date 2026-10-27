@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, localizeHref } from '@/i18n/core';
 import { parseWebsiteSelection } from '@/data/websiteOffers';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Facebook, Instagram } from 'lucide-react';
@@ -38,28 +40,27 @@ export function ContactSection() {
               <div className="mt-8 space-y-4">
                 {company.contact.email && (
                   <a
-                    href={`mailto:${company.contact.email}`}
+                    href={localizeHref(`mailto:${company.contact.email}`)}
                     className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                   >
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8]">
                       @
                     </span>
                     <span>
-                      <span className="block text-xs text-[#8a8992]">E-mail</span>
+                      <span className="block text-xs text-[#8a8992]">{tr("E-mail")}</span>
                       <span className="font-medium">{company.contact.email}</span>
                     </span>
                   </a>
                 )}
                 {company.contact.phone && (
                   <a
-                    href={`tel:+39${company.contact.phone}`}
+                    href={localizeHref(`tel:+39${company.contact.phone}`)}
                     className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                   >
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
-                      Tel
-                    </span>
+                       {tr("Tel")} </span>
                     <span>
-                      <span className="block text-xs text-[#8a8992]">Telefono</span>
+                      <span className="block text-xs text-[#8a8992]">{tr("Telefono")}</span>
                       <span className="font-medium">{company.contact.phoneDisplay}</span>
                     </span>
                   </a>
@@ -69,30 +70,29 @@ export function ContactSection() {
                   className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                 >
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
-                    Demo
-                  </span>
+                     {tr("Demo")} </span>
                   <span>
-                    <span className="block text-xs text-[#8a8992]">Senza registrazione</span>
+                    <span className="block text-xs text-[#8a8992]">{tr("Senza registrazione")}</span>
                     <span className="font-medium">{t.nav.tryDemo}</span>
                   </span>
                 </Link>
                 <a
-                  href="/idee-realta"
+                  href={localizeHref("/idee-realta")}
                   className="flex items-center gap-3 rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-[#2c2e33] hover:border-[#928bc9]/50 hover:shadow-sm transition-all"
                 >
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
                     ↗
                   </span>
                   <span>
-                    <span className="block text-xs text-[#8a8992]">Reparto dedicato</span>
-                    <span className="font-medium">Idee → Realtà</span>
+                    <span className="block text-xs text-[#8a8992]">{tr("Reparto dedicato")}</span>
+                    <span className="font-medium">{tr("Idee → Realtà")}</span>
                   </span>
                 </a>
                 {(company.social.facebook || company.social.instagram) && (
                   <div className="flex items-center gap-2 pt-1">
                     {company.social.facebook && (
                       <a
-                        href={company.social.facebook}
+                        href={localizeHref(company.social.facebook)}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Facebook RE: Flaxel"
@@ -103,7 +103,7 @@ export function ContactSection() {
                     )}
                     {company.social.instagram && (
                       <a
-                        href={company.social.instagram}
+                        href={localizeHref(company.social.instagram)}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Instagram RE: Flaxel"

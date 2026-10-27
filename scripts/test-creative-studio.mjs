@@ -3,20 +3,15 @@ import ts from 'typescript';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { loadSource } from './load-source.mjs';
 
-// Transpile the actual engine, without a browser, server, test framework or extra dependencies.
+// Load the actual engine and its translated copy without a browser.
 const root = path.resolve(import.meta.dirname, '..');
 const directory = path.join(root, 'artifacts', 'studio-check');
 await mkdir(directory, { recursive: true });
-for (const name of ['types', 'engine', 'storage']) {
-  const source = await readFile(path.join(root, 'src', 'studio', name + '.ts'), 'utf8');
-  const compiled = ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText
-    .replaceAll("'./types'", "'./types.mjs'").replaceAll("'./engine'", "'./engine.mjs'");
-  await writeFile(path.join(directory, name + '.mjs'), compiled);
-}
-const engine = await import(pathToFileURL(path.join(directory, 'engine.mjs')));
-const storage = await import(pathToFileURL(path.join(directory, 'storage.mjs')));
-const { formats } = await import(pathToFileURL(path.join(directory, 'types.mjs')));
+const engine = await loadSource('src/studio/engine.ts');
+const storage = await loadSource('src/studio/storage.ts');
+const { formats } = await loadSource('src/studio/types.ts');
 const data = storage.seedData(), brand = data.brands[0];
 assert.deepEqual(storage.validateBackup(JSON.parse(JSON.stringify(data))), data);
 let count = 0;

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 ﻿import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
@@ -10,8 +12,8 @@ export function CookiePage() {
   return (
     <div className="pt-28 pb-16 min-h-screen section-muted" id="page-cookie">
       <Seo
-        title="Cookie Policy — RE: Flaxel"
-        description="Informazioni su cookie tecnici e tecnologie simili utilizzate dal sito."
+        title={tr("Cookie Policy — RE: Flaxel")}
+        description={tr("Informazioni su cookie tecnici e tecnologie simili utilizzate dal sito.")}
         path="/cookie"
       />
       <Container className="max-w-3xl">
@@ -34,7 +36,7 @@ export function CookiePage() {
             <Button variant="outline">{t.cookie.backHome}</Button>
           </Link>
           <Link to="/privacy">
-            <Button variant="outline">Privacy Policy</Button>
+            <Button variant="outline">{tr("Privacy Policy")}</Button>
           </Link>
         </div>
       </Container>

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 
 interface Props {
@@ -25,8 +27,7 @@ export class ErrorBoundary extends Component<Props, State> {
         <div className="min-h-screen bg-white text-slate-900 p-8 font-sans">
           <h1 className="text-2xl font-bold mb-2">RE: Flaxel</h1>
           <p className="text-slate-600 mb-4">
-            Si è verificato un errore nel caricamento del sito.
-          </p>
+             {tr("Si è verificato un errore nel caricamento del sito.")} </p>
           <pre className="bg-slate-50 border border-slate-200 p-4 rounded-lg overflow-auto text-sm text-red-700">
             {this.state.error.message}
           </pre>
@@ -35,8 +36,7 @@ export class ErrorBoundary extends Component<Props, State> {
             onClick={() => window.location.reload()}
             className="mt-4 px-4 py-2 bg-flexius-gradient text-white rounded-lg hover:opacity-90 transition-opacity"
           >
-            Ricarica pagina
-          </button>
+             {tr("Ricarica pagina")} </button>
         </div>
       );
     }

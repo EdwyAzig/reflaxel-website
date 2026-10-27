@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from 'react';
 import { motion, useInView, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -15,7 +17,7 @@ export function SoftwarePreviewMotion({children,motionEnabled}:{children:ReactNo
  const rotateY=useSpring(pointerY,{stiffness:105,damping:23,mass:.8});
  const lightX=useTransform(rotateY,[-5,5],[18,82]);
  const lightY=useTransform(rotateX,[-3.5,3.5],[82,18]);
- const reflection=useTransform([lightX,lightY],([x,y])=>'radial-gradient(ellipse at '+x+'% '+y+'%, rgba(255,255,255,.12), transparent 65%)');
+ const reflection=useTransform([lightX,lightY],([x,y])=>'radial-gradient(ellipse at '+x+tr("% ")+y+'%, rgba(255,255,255,.12), transparent 65%)');
  const enabled=motionEnabled&&!reduced&&inView&&visible;
  const reset=()=>{pointerX.set(0);pointerY.set(0);setEngaged(false);};
  useEffect(()=>{

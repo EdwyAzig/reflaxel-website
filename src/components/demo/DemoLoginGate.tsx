@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Mail, Lock, Eye, EyeOff, Loader2, LogIn, Sparkles } from 'lucide-react';
 import { FormField, FieldInput } from '@cms/components/FormField';
@@ -137,14 +139,14 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
 
   const statusText =
     step === 'intro'
-      ? 'Preparazione accesso…'
+      ? tr("Preparazione accesso…")
       : step === 'email'
-        ? 'Inserimento email…'
+        ? tr("Inserimento email…")
         : step === 'password'
-          ? 'Inserimento password…'
+          ? tr("Inserimento password…")
           : loading
-            ? 'Accesso in corso…'
-            : 'Accesso automatico…';
+            ? tr("Accesso in corso…")
+            : tr("Accesso automatico…");
 
   return (
     <div
@@ -163,8 +165,7 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
             {DEMO_APP_SHORT}
           </p>
           <p className="text-slate-400 text-base leading-relaxed">
-            Ambiente demo — gestione ordini, clienti e magazzino per il tuo showroom.
-          </p>
+             {tr("Ambiente demo — gestione ordini, clienti e magazzino per il tuo showroom.")} </p>
           <p className="text-slate-600 text-xs mt-8 tracking-wide">{DEMO_APP_TAGLINE}</p>
         </div>
         <p className="absolute bottom-6 left-0 right-0 text-center text-slate-600 text-xs z-10">
@@ -186,13 +187,13 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
           {step === 'intro' && (
             <div className="mb-6 flex items-center gap-2 rounded-xl px-4 py-3 text-sm flexius-demo-banner">
               <Sparkles className="w-4 h-4 shrink-0" />
-              <span>Accesso demo — credenziali inserite automaticamente</span>
+              <span>{tr("Accesso demo — credenziali inserite automaticamente")}</span>
             </div>
           )}
 
           <div className="card-static p-8 sm:p-10 shadow-lg">
             <div className="mb-8">
-              <h2 className="text-2xl font-bold text-slate-900">Bentornato</h2>
+              <h2 className="text-2xl font-bold text-slate-900">{tr("Bentornato")}</h2>
               <p className="text-slate-500 text-sm mt-1 transition-opacity duration-200">{statusText}</p>
             </div>
 
@@ -211,7 +212,7 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
                   hasIconLeft
                   readOnly
                   value={displayEmail}
-                  placeholder="nome@azienda.it"
+                  placeholder={tr("nome@azienda.it")}
                   className={`transition-shadow duration-200 ${
                     step === 'email' ? 'ring-2 ring-indigo-400/50 shadow-sm' : ''
                   }`}
@@ -219,7 +220,7 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
               </FormField>
 
               <FormField
-                label="Password"
+                label={tr("Password")}
                 htmlFor="demo-password"
                 icon={Lock}
                 iconRight={
@@ -228,7 +229,7 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
                     onClick={() => setShowPassword((v) => !v)}
                     className="field-action"
                     tabIndex={-1}
-                    aria-label={showPassword ? 'Nascondi password' : 'Mostra password'}
+                    aria-label={showPassword ? tr("Nascondi password") : tr("Mostra password")}
                   >
                     {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
                   </button>
@@ -261,15 +262,14 @@ export function DemoLoginGate({ onEnter }: DemoLoginGateProps) {
                 ) : (
                   <>
                     <LogIn size={18} />
-                    Accedi
-                  </>
+                     {tr("Accedi")} </>
                 )}
               </button>
             </form>
           </div>
 
           <p className="text-center text-xs text-slate-400 mt-6">
-            Demo · {DEMO_CREDENTIALS.email} / {DEMO_CREDENTIALS.password}
+             {tr("Demo ·")} {DEMO_CREDENTIALS.email} / {DEMO_CREDENTIALS.password}
           </p>
         </div>
       </div>

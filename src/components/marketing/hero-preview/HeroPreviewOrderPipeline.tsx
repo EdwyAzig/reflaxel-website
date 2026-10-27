@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { GitBranch } from 'lucide-react';
 import type { HERO_PREVIEW_STATS } from './heroPreviewData';
 import { ORDER_STATUS_LABELS, PIPELINE_COLORS, PIPELINE_STATUSES } from './heroPreviewUtils';
@@ -22,7 +24,7 @@ export function HeroPreviewOrderPipeline({
     <div className="card p-5 md:p-6">
       <div className="flex items-center gap-2 mb-5">
         <GitBranch size={18} className="text-indigo-500" />
-        <h3 className="font-bold text-slate-800 text-base">Pipeline ordini</h3>
+        <h3 className="font-bold text-slate-800 text-base">{tr("Pipeline ordini")}</h3>
       </div>
       <div className="space-y-3">
         {items.map((item) => (
@@ -35,7 +37,7 @@ export function HeroPreviewOrderPipeline({
               <div
                 className="h-full rounded-full"
                 style={{
-                  width: `${Math.max(8, (item.count / max) * 100)}%`,
+                  width: (tr("") + (Math.max(8, (item.count / max) * 100)) + tr("%")),
                   backgroundColor: item.color,
                 }}
               />

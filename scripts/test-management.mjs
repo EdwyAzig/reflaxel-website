@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import ts from 'typescript';
-async function module(path){const source=await fs.readFile(new URL(path,import.meta.url),'utf8');const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));}
+import {loadSource} from './load-source.mjs';
+async function module(path){return loadSource(path.replace('../',''));}
 const e=await module('../src/management/engine.ts'),v=await module('../src/management/validation.ts'),offers=await module('../src/data/websiteOffers.ts');
 const d=e.emptyWorkspace();
 const client=(name)=>e.addClient(d,{name,email:name.toLowerCase()+'@example.invalid',phone:'',website:'',notes:''});

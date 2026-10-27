@@ -1,11 +1,13 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { AlertTriangle, Layers, Package, Truck } from 'lucide-react';
 import type { HERO_PREVIEW_ACTION_ITEMS } from './heroPreviewData';
 
 const ICON_BY_LABEL: Record<string, typeof Truck> = {
-  'DDT da confermare': Truck,
-  'Ordini da preparare': Package,
-  'Stock basso': AlertTriangle,
-  'Bancali senza pos.': Layers,
+  [tr('DDT da confermare')]: Truck,
+  [tr('Ordini da preparare')]: Package,
+  [tr('Stock basso')]: AlertTriangle,
+  [tr('Bancali senza pos.')]: Layers,
 };
 
 export function HeroPreviewActionQueue({
@@ -17,8 +19,7 @@ export function HeroPreviewActionQueue({
     <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 md:p-6">
       <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
         <AlertTriangle size={18} className="text-amber-500" />
-        Richiedono attenzione
-        <span className="ml-1 text-xs font-bold bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">
+         {tr("Richiedono attenzione")} <span className="ml-1 text-xs font-bold bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">
           {items.length}
         </span>
       </h3>

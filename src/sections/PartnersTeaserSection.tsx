@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
@@ -15,17 +17,13 @@ export function PartnersTeaserSection() {
               Growth Hub
             </p>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Referral, affiliati, partner e fornitori
-            </h2>
+               {tr("Referral, affiliati, partner e fornitori")} </h2>
             <p className="mt-3 text-slate-600 leading-relaxed">
-              Quattro programmi distinti, regole pubbliche, portale per chi è già dentro.
-              Non ti chiediamo di loggarti prima di capire cosa offriamo.
-            </p>
+               {tr("Quattro programmi distinti, regole pubbliche, portale per chi è già dentro. Non ti chiediamo di loggarti prima di capire cosa offriamo.")} </p>
             <div className="mt-8">
               <Link to="/partners">
                 <Button size="md">
-                  Scopri i programmi partner
-                  <ArrowRight size={16} />
+                   {tr("Scopri i programmi partner")} <ArrowRight size={16} />
                 </Button>
               </Link>
             </div>

@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import {
   ArrowDownRight,
   ArrowUpRight,
@@ -17,7 +19,7 @@ export function HeroPreviewKpiRow({ stats }: { stats: PreviewStats }) {
   const trendBadge =
     sales.trendPct !== null
       ? {
-          label: `${sales.trendPct >= 0 ? '+' : ''}${sales.trendPct.toFixed(1)}%`,
+          label: (tr("") + (sales.trendPct >= 0 ? '+' : '') + tr("") + (sales.trendPct.toFixed(1)) + tr("%")),
           positive: sales.trendPct >= 0,
         }
       : null;
@@ -26,23 +28,23 @@ export function HeroPreviewKpiRow({ stats }: { stats: PreviewStats }) {
     payables.overdueCount > 0
       ? { label: `${payables.overdueCount} scadute`, positive: false }
       : payables.dueSoonCount > 0
-        ? { label: `${payables.dueSoonCount} in scadenza`, positive: false }
+        ? { label: (tr("") + (payables.dueSoonCount) + tr(" in scadenza")), positive: false }
         : null;
 
   const receivablesBadge =
     receivables.overdueCount > 0
-      ? { label: `${receivables.overdueCount} in ritardo`, positive: false }
+      ? { label: (tr("") + (receivables.overdueCount) + tr(" in ritardo")), positive: false }
       : null;
 
   const stockBadge =
     inventory.lowStockCount > 0
-      ? { label: `${inventory.lowStockCount} sotto scorta`, positive: false }
+      ? { label: (tr("") + (inventory.lowStockCount) + tr(" sotto scorta")), positive: false }
       : null;
 
   const cards = [
     {
-      label: 'Fatturato mese',
-      sub: `${sales.ordersThisMonth} ordini · media ${formatEuro(sales.avgOrderValue)}`,
+      label: tr("Fatturato mese"),
+      sub: (tr("") + (sales.ordersThisMonth) + tr(" ordini · media ") + (formatEuro(sales.avgOrderValue)) + tr("")),
       value: formatEuro(sales.thisMonthRevenue),
       icon: ShoppingCart,
       accent: 'kpi-blue',
@@ -51,8 +53,8 @@ export function HeroPreviewKpiRow({ stats }: { stats: PreviewStats }) {
       badge: trendBadge,
     },
     {
-      label: 'Crediti clienti',
-      sub: receivables.overdueCount > 0 ? 'Saldo aperto su ordini' : 'Incassi pendenti',
+      label: tr("Crediti clienti"),
+      sub: receivables.overdueCount > 0 ? tr("Saldo aperto su ordini") : tr("Incassi pendenti"),
       value: formatEuro(receivables.totalOpen),
       icon: Users,
       accent: receivables.totalOpen > 0 ? 'kpi-amber' : 'kpi-green',
@@ -61,7 +63,7 @@ export function HeroPreviewKpiRow({ stats }: { stats: PreviewStats }) {
       badge: receivablesBadge,
     },
     {
-      label: 'Stock magazzino',
+      label: tr("Stock magazzino"),
       sub: `${formatStockSqm(inventory.totalSqm)} · ${inventory.productsInStock} referenze`,
       value: formatStockBoxes(inventory.totalBoxes),
       icon: Package,
@@ -71,8 +73,8 @@ export function HeroPreviewKpiRow({ stats }: { stats: PreviewStats }) {
       badge: stockBadge,
     },
     {
-      label: 'Debiti fornitori',
-      sub: `${payables.unpaidCount} rate aperte`,
+      label: tr("Debiti fornitori"),
+      sub: (tr("") + (payables.unpaidCount) + tr(" rate aperte")),
       value: formatEuro(payables.totalUnpaid),
       icon: TrendingDown,
       accent: payables.totalUnpaid > 0 ? 'kpi-red' : 'kpi-green',

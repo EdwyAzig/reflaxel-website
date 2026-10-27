@@ -9,6 +9,9 @@ import './styles/marketing.css';
 import './styles/marketing-playful.css';
 import './styles/marketing-investment.css';
 import './styles/websites.css';
+import { initializeLanguage } from './i18n/core';
+
+initializeLanguage();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

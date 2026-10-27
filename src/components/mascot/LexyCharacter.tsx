@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { memo, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
@@ -164,7 +166,7 @@ export const LexyCharacter = memo(function LexyCharacter({
         onClick,
         onPointerDown,
         onPointerUp,
-        'aria-label': 'Lexy, mascotte RE: Flaxel — trascina o clicca',
+        'aria-label': tr("Lexy, mascotte RE: Flaxel — trascina o clicca"),
       }
     : {};
 
@@ -269,7 +271,7 @@ export const LexyCharacter = memo(function LexyCharacter({
             <motion.span
               key={i}
               className="absolute text-yellow-400 pointer-events-none"
-              style={{ top: `${10 + i * 8}%`, left: `${20 + i * 15}%` }}
+              style={{ top: (tr("") + (10 + i * 8) + tr("%")), left: (tr("") + (20 + i * 15) + tr("%")) }}
               animate={{ opacity: [0, 1, 0], y: [0, -20, -40], scale: [0.5, 1, 0.3] }}
               transition={{ duration: 1.2, delay: i * 0.1, repeat: 2 }}
             >

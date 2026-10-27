@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LEXY_MOTION_CLIPS, type LexyMotionId } from './lexyMotionLibrary';
 import './lexy-motion-video.css';
@@ -105,7 +107,7 @@ export function LexyInteractiveMascot({ size = 320, className = '', style }: Lex
   const play = (next: LexyMotionId) => { setClip(next); setPlaybackKey(key => key + 1); };
   return (
     <button type="button" className={`lexy-interactive-mascot ${className}`}
-      style={{ width: size, ...style }} aria-label="Fai festeggiare Lexy"
+      style={{ width: size, ...style }} aria-label={tr("Fai festeggiare Lexy")}
       onPointerEnter={() => { if (clip === 'idle') play('wink'); }}
       onFocus={() => { if (clip === 'idle') play('invite'); }}
       onClick={() => play('celebrate')}>

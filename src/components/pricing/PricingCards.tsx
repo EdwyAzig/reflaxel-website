@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr, getIntlLocale } from '@/i18n/core';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Check } from 'lucide-react';
@@ -93,7 +95,7 @@ export function PricingCards({ compact = false, showBillingToggle = false }: Pro
                   )}
                   {plan.activationFee !== null && (
                     <p className="text-xs mt-1 text-slate-500">
-                      Attivazione €{plan.activationFee.toLocaleString('it-IT')}
+                       {tr("Attivazione €")}{plan.activationFee.toLocaleString(getIntlLocale())}
                     </p>
                   )}
                 </div>
@@ -107,8 +109,7 @@ export function PricingCards({ compact = false, showBillingToggle = false }: Pro
                   ))}
                   {compact && plan.highlights.length > highlightCount && (
                     <li className="text-xs text-slate-400 pl-6">
-                      +{plan.highlights.length - highlightCount} funzioni in confronto completo
-                    </li>
+                      +{plan.highlights.length - highlightCount}  {tr("funzioni in confronto completo")} </li>
                   )}
                 </ul>
                 {plan.disclaimer && (
@@ -139,13 +140,11 @@ export function PricingCards({ compact = false, showBillingToggle = false }: Pro
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2 mb-2">
-                <h3 className="text-lg font-bold text-slate-900">Enterprise Partner</h3>
-                <Badge variant="outline">Percorso su misura</Badge>
+                <h3 className="text-lg font-bold text-slate-900">{tr("Enterprise Partner")}</h3>
+                <Badge variant="outline">{tr("Percorso su misura")}</Badge>
               </div>
               <p className="text-slate-600 text-sm leading-relaxed max-w-2xl">
-                Multi-sede, integrazioni, SLA dedicato e onboarding avanzato. Accesso su invito: raccogliamo
-                richieste e definiamo un percorso personalizzato.
-              </p>
+                 {tr("Multi-sede, integrazioni, SLA dedicato e onboarding avanzato. Accesso su invito: raccogliamo richieste e definiamo un percorso personalizzato.")} </p>
               {!compact && (
                 <ul className="mt-4 grid sm:grid-cols-2 gap-x-6 gap-y-1.5">
                   {pricingPlans
@@ -162,8 +161,7 @@ export function PricingCards({ compact = false, showBillingToggle = false }: Pro
             </div>
             <div className="shrink-0">
               <Button size={compact ? 'sm' : 'lg'} variant="outline" onClick={() => handleCta('enterprise')}>
-                Entra nella lista d’attesa
-              </Button>
+                 {tr("Entra nella lista d’attesa")} </Button>
             </div>
           </div>
         </div>

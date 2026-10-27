@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 ﻿import { useState } from 'react';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -14,8 +16,8 @@ export function FeaturesPage() {
   return (
     <div className="pt-28 pb-16 min-h-screen bg-slate-50" id="page-features">
       <Seo
-        title="Funzionalità — RE: Flaxel"
-        description="Esplora ogni funzionalità con stato reale: disponibile oggi, Early Access o in sviluppo. Gestionale per retail e materiali edili."
+        title={tr("Funzionalità — RE: Flaxel")}
+        description={tr("Esplora ogni funzionalità con stato reale: disponibile oggi, Early Access o in sviluppo. Gestionale per retail e materiali edili.")}
         path="/features"
       />
       <div className="border-b border-slate-200/80 bg-white">
@@ -23,6 +25,7 @@ export function FeaturesPage() {
           <ScrollReveal>
             <SectionHeading
               title={t.featuresPage.heroTitle}
+              as="h1"
               subtitle={t.featuresPage.heroSubtitle}
               align="left"
               size="hero"

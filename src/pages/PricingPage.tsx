@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { PricingCards } from '@/components/pricing/PricingCards';
@@ -16,8 +18,8 @@ export function PricingPage() {
   return (
     <>
       <Seo
-        title="Prezzi e pacchetti — RE: Flaxel"
-        description="Da €199/mese. Confronta Essential, Professional e Innovation per showroom e rivenditori di materiali edili. TCO trasparente."
+        title={tr("Prezzi e pacchetti — RE: Flaxel")}
+        description={tr("Da €199/mese. Confronta Essential, Professional e Innovation per showroom e rivenditori di materiali edili. TCO trasparente.")}
         path="/pricing"
       />
       <div className="pt-28 pb-16 min-h-screen bg-slate-50" id="page-pricing">
@@ -26,6 +28,7 @@ export function PricingPage() {
             <ScrollReveal>
               <SectionHeading
                 title={t.pricingPage.title}
+                as="h1"
                 subtitle={t.pricingPage.subtitle}
                 align="center"
                 size="hero"
@@ -37,11 +40,11 @@ export function PricingPage() {
         </div>
         <Container className="py-10 lg:py-12 max-w-6xl">
           <PricingCards showBillingToggle />
-          <div className="mt-14 grid lg:grid-cols-2 gap-6 items-start">
-            <ScrollReveal>
+          <div className="mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+            <ScrollReveal className="min-w-0">
               <PricingTcoCalculator />
             </ScrollReveal>
-            <ScrollReveal delay={0.06}>
+            <ScrollReveal delay={0.06} className="min-w-0">
               <div className="lg:sticky lg:top-24">
                 <CompetitorComparison />
               </div>

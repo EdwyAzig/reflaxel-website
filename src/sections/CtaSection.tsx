@@ -1,3 +1,5 @@
+// i18n: explicit source copy
+import { translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
 import { Container } from '@/components/ui/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
@@ -24,7 +26,7 @@ export function CtaSection() {
       />
       <Container className="relative text-center max-w-3xl">
         <ScrollReveal>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#b2abea] mb-4">Prossimo passo</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#b2abea] mb-4">{tr("Prossimo passo")}</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-balance">{t.cta.title}</h2>
           <p className="text-lg text-white/80 mb-8 leading-relaxed">{t.cta.subtitle}</p>
           <div className="flex flex-wrap justify-center gap-3">
