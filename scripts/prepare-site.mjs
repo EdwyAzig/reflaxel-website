@@ -12,7 +12,7 @@ const languages=['it','en','ro'];
 const translate=(text,locale)=>!text||locale==='it'?text:dictionary.get(normal(text))?.[locale==='en'?1:2]??text;
 const localized=(route,locale)=>'/'+locale+(route==='/'?'/':route);
 const env=loadEnv('production',root,'VITE_');
-const base=new URL(process.env.VITE_SITE_URL||env.VITE_SITE_URL||process.env.URL||siteDomains.initial);
+const base=new URL(process.env.VITE_SITE_URL||env.VITE_SITE_URL||siteDomains.custom);
 if(base.protocol!=='https:'||base.username||base.password||base.search||base.hash)throw new Error('VITE_SITE_URL deve essere un’origine HTTPS pubblica.');
 const site=base.origin,preview=['deploy-preview','branch-deploy'].includes(process.env.CONTEXT??'');
 const dist=path.join(root,'dist'),template=await fs.readFile(path.join(dist,'index.html'),'utf8');

@@ -10,7 +10,7 @@ Importa questa repository dal tuo account Netlify. Branch `main`, cartella base 
 
 **Abilita Forms → Enable form detection e ridistribuisci** per ricevere le richieste nel form `reflaxel-projects`. Le notifiche email si configurano nel pannello Netlify. Supabase non è necessario per questo primo rilascio.
 
-Indirizzo iniziale: `reflaxel.netlify.app`, se disponibile nel tuo account. Dominio definitivo: `reflaxel.it`. La build usa l’URL attivo di Netlify; dopo il collegamento del dominio puoi impostare `VITE_SITE_URL=https://reflaxel.it` e ricostruire.
+Indirizzo iniziale: `reflaxel.netlify.app`, se disponibile nel tuo account. Dominio definitivo: `reflaxel.com`. La build usa `https://reflaxel.com` come origine canonica; `VITE_SITE_URL` resta disponibile solo per build intenzionalmente destinate a un’altra origine pubblica.
 
 Guida completa: [pubblicazione, domini e moduli](docs/netlify-launch.md).
 

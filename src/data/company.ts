@@ -24,7 +24,7 @@ export const company = {
     email: 'info.reflaxel@gmail.com',
     phone: '3512924452',
     phoneDisplay: '351 292 4452',
-    website: 'https://reflaxel.it',
+    website: 'https://reflaxel.com',
   },
   social: {
     facebook: 'https://www.facebook.com/profile.php?id=61595766091020',
