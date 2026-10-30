@@ -13,7 +13,7 @@ import type { Project, Sale } from './types';
 
 const date=(value:string)=>value?new Date(value.length===10?value+'T12:00:00':value).toLocaleDateString(getIntlLocale(),{day:'numeric',month:'short'}):tr("Da concordare");
 const matches=(search:string,...values:unknown[])=>!search||values.join(' ').toLowerCase().includes(search.toLowerCase());
-const serviceNames:Record<string,string>={sites:tr("Sito web"),marketing:'Marketing',software:'Software',growth:'Growth Hub',custom:tr("Piattaforma su misura"),ecosystem:tr("Progetto completo"),undecided:tr("Un’idea da conoscere")};
+const serviceNames:Record<string,string>={factory:tr("Fabbriche e produzione"),sites:tr("Sito web"),marketing:'Marketing',software:'Software',growth:'Growth Hub',custom:tr("Piattaforma su misura"),ecosystem:tr("Progetto completo"),undecided:tr("Un’idea da conoscere")};
 const clientName=(p:ViewProps,id:string)=>p.data.clients.find(c=>c.id===id)?.name??tr("Cliente");
 const sectors=[{id:tr("Siti web"),name:tr("Siti web"),icon:Globe,path:'/siti-web',text:tr("La tua presenza, fatta bene."),tone:'lilac'},{id:'Marketing',name:'Marketing',icon:Megaphone,path:'/marketing',text:tr("Il modo giusto di farsi notare."),tone:'peach'},{id:'Software',name:'Software',icon:Layers,path:'/software',text:tr("Più ordine nel lavoro di ogni giorno."),tone:'lime'},{id:tr("Idee e sistemi"),name:tr("Idee & sistemi"),icon:Lightbulb,path:'/idee-realta',text:tr("Una buona idea. Un progetto concreto."),tone:'sand'}];
 function sector(id:string){return sectors[id.startsWith('web-')?0:/^(marketing|social|ads)-/.test(id)?1:id.startsWith('software-')?2:3];}

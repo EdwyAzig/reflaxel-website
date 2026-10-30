@@ -1,0 +1,5 @@
+{
+ "extends":"./tsconfig.json",
+ "include":["src/components/contact/**/*.tsx","src/services/contact*.ts","src/data/contactFields.ts","src/vite-env.d.ts"],
+ "exclude":[]
+}

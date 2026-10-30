@@ -17828,5 +17828,2605 @@
   "Persone vere. Avatar illustrati.",
   "Real people. Illustrated avatars.",
   "Oameni reali. Avataruri ilustrate."
+ ],
+ [
+  "Fabbriche",
+  "Factories",
+  "Fabrici"
+ ],
+ [
+  "Fabbriche e produzione",
+  "Factories and production",
+  "Fabrici și producție"
+ ],
+ [
+  "Fabbriche connesse: reparti, tablet e produzione — RE: Flaxel",
+  "Connected factories: departments, tablets and production — RE: Flaxel",
+  "Fabrici conectate: departamente, tablete și producție — RE: Flaxel"
+ ],
+ [
+  "Un sistema su misura per collegare i reparti della tua fabbrica: tablet operativi, avanzamento commesse, controlli qualità e segnalazioni al responsabile.",
+  "A tailored system connecting your factory’s departments: operator tablets, work order progress, quality checks and alerts for supervisors.",
+  "Un sistem personalizat care conectează departamentele fabricii tale: tablete operaționale, progresul comenzilor de producție, controale de calitate și sesizări către responsabil."
+ ],
+ [
+  "Digitalizzazione dei reparti e dei flussi produttivi",
+  "Digitalisation of departments and production workflows",
+  "Digitalizarea departamentelor și a fluxurilor de producție"
+ ],
+ [
+  "Verifica i materiali per la commessa.",
+  "Check the materials for this work order.",
+  "Verifică materialele pentru comanda de producție."
+ ],
+ [
+  "Materiali pronti",
+  "Materials ready",
+  "Materiale pregătite"
+ ],
+ [
+  "Materiali, quantità e istruzioni nella stessa scheda. La disponibilità diventa visibile ai reparti che devono procedere.",
+  "Materials, quantities and instructions in one job sheet. Availability becomes visible to the departments that need to proceed.",
+  "Materiale, cantități și instrucțiuni în aceeași fișă. Disponibilitatea devine vizibilă pentru departamentele care trebuie să continue."
+ ],
+ [
+  "Produzione",
+  "Production",
+  "Producție"
+ ],
+ [
+  "Conferma la lavorazione assegnata.",
+  "Confirm the assigned operation.",
+  "Confirmă operațiunea atribuită."
+ ],
+ [
+  "Lavorazione completata",
+  "Operation completed",
+  "Operațiune finalizată"
+ ],
+ [
+  "L’operatore trova le attività previste, aggiorna l’avanzamento e segnala eventuali problemi. Chi coordina vede cosa è stato fatto.",
+  "The operator sees the planned tasks, updates progress and reports any issues. Supervisors can see what has been done.",
+  "Operatorul găsește activitățile planificate, actualizează progresul și semnalează eventualele probleme. Coordonatorul vede ce s-a făcut."
+ ],
+ [
+  "Controllo qualità",
+  "Quality control",
+  "Controlul calității"
+ ],
+ [
+  "Esegui i controlli previsti.",
+  "Carry out the required checks.",
+  "Efectuează verificările prevăzute."
+ ],
+ [
+  "Controllo superato",
+  "Check passed",
+  "Verificare trecută"
+ ],
+ [
+  "I controlli seguono le regole concordate con la fabbrica. Un esito viene registrato sulla commessa, senza cercare una scheda separata.",
+  "Checks follow the rules agreed with your factory. Results are recorded on the work order, without searching for a separate form.",
+  "Verificările urmează regulile stabilite cu fabrica. Rezultatul se înregistrează pe comanda de producție, fără a căuta o fișă separată."
+ ],
+ [
+  "Conferma il passaggio finale della commessa.",
+  "Confirm the final step of the work order.",
+  "Confirmă etapa finală a comenzii de producție."
+ ],
+ [
+  "Commessa completata",
+  "Work order completed",
+  "Comandă de producție finalizată"
+ ],
+ [
+  "Il passaggio finale si sblocca quando materiali, lavorazione e verifiche sono confermati. Il responsabile vede lo stato aggiornato.",
+  "The final step unlocks when materials, production and checks are confirmed. The supervisor sees the updated status.",
+  "Etapa finală se deblochează când materialele, prelucrarea și verificările sunt confirmate. Responsabilul vede starea actualizată."
+ ],
+ [
+  "PRODUZIONE",
+  "PRODUCTION",
+  "PRODUCȚIE"
+ ],
+ [
+  "Esempio",
+  "Example",
+  "Exemplu"
+ ],
+ [
+  "IL PUNTO DI VISTA DEL RESPONSABILE",
+  "THE SUPERVISOR’S VIEW",
+  "PERSPECTIVA RESPONSABILULUI"
+ ],
+ [
+  "Tutta la fabbrica.",
+  "Your whole factory.",
+  "Întreaga fabrică."
+ ],
+ [
+  "A colpo d’occhio.",
+  "At a glance.",
+  "Dintr-o privire."
+ ],
+ [
+  "Commessa",
+  "Work order",
+  "Comandă de producție"
+ ],
+ [
+  "Lotto di esempio · 12 unità",
+  "Example batch · 12 units",
+  "Lot de exemplu · 12 unități"
+ ],
+ [
+  "Stato dei quattro reparti della commessa di esempio",
+  "Status of the four departments in the example work order",
+  "Starea celor patru departamente din comanda de exemplu"
+ ],
+ [
+  "Da lavorare",
+  "To do",
+  "De prelucrat"
+ ],
+ [
+  "Avanzamento commessa",
+  "Work order progress",
+  "Progresul comenzii"
+ ],
+ [
+  "Intervento richiesto",
+  "Assistance requested",
+  "Intervenție solicitată"
+ ],
+ [
+  "Informazioni condivise",
+  "Shared information",
+  "Informații partajate"
+ ],
+ [
+  "Un tablet per reparto.",
+  "A tablet for each department.",
+  "O tabletă pentru fiecare departament."
+ ],
+ [
+  "Un solo sistema per tutti.",
+  "One system for everyone.",
+  "Un singur sistem pentru toți."
+ ],
+ [
+  "01 / ENTRA IN REPARTO",
+  "01 / STEP INTO THE DEPARTMENT",
+  "01 / INTRĂ ÎN DEPARTAMENT"
+ ],
+ [
+  "Ogni reparto, la stessa commessa.",
+  "Every department. The same work order.",
+  "Fiecare departament, aceeași comandă."
+ ],
+ [
+  "Nessun foglio da rincorrere.",
+  "No paperwork to chase.",
+  "Fără hârtii de căutat."
+ ],
+ [
+  "Prova un flusso possibile: conferma i materiali, aggiorna la lavorazione, registra un controllo e completa la commessa. Le fasi reali le definiamo con voi.",
+  "Try one possible workflow: confirm materials, update production, record a check and complete the work order. We define the actual stages with your team.",
+  "Încearcă un flux posibil: confirmă materialele, actualizează prelucrarea, înregistrează o verificare și finalizează comanda. Etapele reale le definim împreună cu voi."
+ ],
+ [
+  "SIMULAZIONE INTERATTIVA · DATI DI ESEMPIO",
+  "INTERACTIVE SIMULATION · SAMPLE DATA",
+  "SIMULARE INTERACTIVĂ · DATE DE EXEMPLU"
+ ],
+ [
+  "Scegli il reparto da simulare",
+  "Choose a department to simulate",
+  "Alege departamentul de simulat"
+ ],
+ [
+  "POSTAZIONE DI REPARTO",
+  "DEPARTMENT WORKSTATION",
+  "POST DE LUCRU ÎN DEPARTAMENT"
+ ],
+ [
+  "Ordine di produzione",
+  "Production order",
+  "Ordin de producție"
+ ],
+ [
+  "Prima di procedere",
+  "Before proceeding",
+  "Înainte de a continua"
+ ],
+ [
+  "Da completare",
+  "To complete",
+  "De finalizat"
+ ],
+ [
+  "Scheda di lavoro disponibile",
+  "Job sheet available",
+  "Fișă de lucru disponibilă"
+ ],
+ [
+  "Risolvi prima la segnalazione aperta.",
+  "Resolve the open issue first.",
+  "Rezolvă mai întâi sesizarea deschisă."
+ ],
+ [
+  "Reparto completato",
+  "Department completed",
+  "Etapă de departament finalizată"
+ ],
+ [
+  "In attesa dei reparti precedenti",
+  "Waiting for previous departments",
+  "În așteptarea departamentelor anterioare"
+ ],
+ [
+  "LO STESSO DATO, DUE PUNTI DI VISTA.",
+  "ONE SET OF DATA, TWO PERSPECTIVES.",
+  "ACELEAȘI DATE, DOUĂ PERSPECTIVE."
+ ],
+ [
+  "Chi lavora aggiorna.",
+  "Operators update.",
+  "Operatorii actualizează."
+ ],
+ [
+  "Chi coordina vede.",
+  "Supervisors see.",
+  "Coordonatorii văd."
+ ],
+ [
+  "Vista responsabile",
+  "Supervisor view",
+  "Vedere responsabil"
+ ],
+ [
+  "Commessa completata. Tutti i passaggi sono confermati.",
+  "Work order completed. Every step is confirmed.",
+  "Comandă finalizată. Toate etapele sunt confirmate."
+ ],
+ [
+  "Segnalazione di reparto: serve un intervento.",
+  "Department alert: assistance is needed.",
+  "Sesizare din departament: este necesară o intervenție."
+ ],
+ [
+  "Commessa in attesa. Mancano i passaggi indicati qui sotto.",
+  "Work order on hold. The steps below still need to be completed.",
+  "Comandă în așteptare. Etapele de mai jos trebuie încă finalizate."
+ ],
+ [
+  "Tutto pronto: il reparto finale può procedere.",
+  "All ready: the final department can proceed.",
+  "Totul este pregătit: departamentul final poate continua."
+ ],
+ [
+  "C’è un problema? Arriva al posto giusto.",
+  "An issue? It reaches the right person.",
+  "O problemă? Ajunge la persoana potrivită."
+ ],
+ [
+  "Dal tablet, l’operatore richiede assistenza. Il responsabile vede reparto, commessa e motivo e può prendere in carico la segnalazione.",
+  "The operator requests assistance from the tablet. The supervisor sees the department, work order and reason, and can take ownership of the issue.",
+  "Operatorul solicită asistență de pe tabletă. Responsabilul vede departamentul, comanda și motivul și poate prelua sesizarea."
+ ],
+ [
+  "Segna intervento risolto",
+  "Mark assistance as resolved",
+  "Marchează intervenția ca rezolvată"
+ ],
+ [
+  "Simula una richiesta di intervento",
+  "Simulate an assistance request",
+  "Simulează o cerere de intervenție"
+ ],
+ [
+  "Questa prova illustra un flusso possibile. Non è collegata a una fabbrica e non invia chiamate o avvisi reali.",
+  "This example illustrates a possible workflow. It is not connected to a factory and does not make real calls or send alerts.",
+  "Această probă ilustrează un flux posibil. Nu este conectată la o fabrică și nu efectuează apeluri sau trimite notificări reale."
+ ],
+ [
+  "Il tablet sa in quale reparto si trova.",
+  "Each tablet knows its department.",
+  "Tableta știe în ce departament se află."
+ ],
+ [
+  "Mostra le attività della postazione, le priorità e le informazioni che servono a chi sta lavorando. Interfacce semplici, con pulsanti chiari.",
+  "It shows workstation tasks, priorities and the information operators need. Simple interfaces with clear buttons.",
+  "Afișează activitățile postului, prioritățile și informațiile necesare operatorilor. Interfețe simple, cu butoane clare."
+ ],
+ [
+  "Un passaggio aggiorna anche gli altri.",
+  "One update reaches the other departments.",
+  "O actualizare ajunge și la celelalte departamente."
+ ],
+ [
+  "L’avanzamento di un componente diventa visibile ai reparti collegati. Tempi di attesa, prerequisiti e blocchi hanno un motivo leggibile.",
+  "A component’s progress becomes visible to connected departments. Waiting times, prerequisites and blockers have a clear explanation.",
+  "Progresul unei componente devine vizibil pentru departamentele conectate. Așteptările, condițiile prealabile și blocajele au un motiv clar."
+ ],
+ [
+  "La commessa viaggia con i suoi dati.",
+  "The work order carries its data.",
+  "Comanda circulă împreună cu datele sale."
+ ],
+ [
+  "Istruzioni, misure, finiture, allegati e controlli in una scheda digitale. Se utile, un codice QR aiuta a richiamarla dalla postazione.",
+  "Instructions, measurements, finishes, attachments and checks in a digital job sheet. Where useful, a QR code helps retrieve it at the workstation.",
+  "Instrucțiuni, dimensiuni, finisaje, anexe și verificări într-o fișă digitală. Dacă este util, un cod QR ajută la accesarea fișei de la post."
+ ],
+ [
+  "Le segnalazioni restano tracciate.",
+  "Issues stay traceable.",
+  "Sesizările rămân urmărite."
+ ],
+ [
+  "Materiale mancante, dubbio o richiesta di manutenzione: reparto, priorità, responsabile e stato dell’intervento nello stesso flusso.",
+  "Missing materials, a question or a maintenance request: department, priority, owner and intervention status in the same workflow.",
+  "Material lipsă, o nelămurire sau o cerere de mentenanță: departament, prioritate, responsabil și starea intervenției în același flux."
+ ],
+ [
+  "È un gestionale standard per qualsiasi fabbrica?",
+  "Is this standard software for every factory?",
+  "Este un sistem standard pentru orice fabrică?"
+ ],
+ [
+  "No. Partiamo dai reparti, dalle commesse e dai passaggi della tua fabbrica. Nomi, attività, controlli e dipendenze vengono definiti sul vostro processo, senza imporre una sequenza uguale per tutti.",
+  "No. We start with your factory’s departments, work orders and handovers. Names, tasks, checks and dependencies are defined around your process, without imposing the same sequence on everyone.",
+  "Nu. Pornim de la departamentele, comenzile și etapele fabricii tale. Denumirile, activitățile, verificările și dependențele sunt definite pe procesul vostru, fără a impune tuturor aceeași succesiune."
+ ],
+ [
+  "Automatizzate anche i macchinari?",
+  "Do you automate machinery too?",
+  "Automatizați și utilajele?"
+ ],
+ [
+  "Questa soluzione riguarda prima di tutto il flusso digitale tra persone, reparti e responsabili. Eventuali collegamenti con macchinari, PLC o sistemi esistenti richiedono una valutazione tecnica specifica e un perimetro concordato.",
+  "This solution primarily covers the digital workflow between people, departments and supervisors. Connections to machinery, PLCs or existing systems require a specific technical assessment and agreed scope.",
+  "Această soluție vizează în primul rând fluxul digital dintre oameni, departamente și responsabili. Conexiunile cu utilaje, PLC-uri sau sisteme existente necesită o evaluare tehnică specifică și un domeniu de lucru stabilit."
+ ],
+ [
+  "Dobbiamo comprare un tablet per ogni operatore?",
+  "Do we need a tablet for every operator?",
+  "Trebuie să cumpărăm o tabletă pentru fiecare operator?"
+ ],
+ [
+  "Non necessariamente. In base al lavoro si può prevedere una postazione condivisa per reparto oppure più dispositivi. Valutiamo insieme hardware, rete, accessi e utilizzo in ambiente produttivo; la fornitura dei dispositivi viene definita nel preventivo.",
+  "Not necessarily. Depending on the work, you may use a shared workstation per department or multiple devices. We assess hardware, connectivity, access and shop-floor use together; device supply is specified in the quote.",
+  "Nu neapărat. În funcție de activitate, se poate prevedea un post comun pe departament sau mai multe dispozitive. Evaluăm împreună hardware-ul, rețeaua, accesul și utilizarea în producție; furnizarea dispozitivelor se stabilește în ofertă."
+ ],
+ [
+  "Possiamo partire da un solo reparto?",
+  "Can we start with one department?",
+  "Putem începe cu un singur departament?"
+ ],
+ [
+  "Sì. Un progetto pilota su un reparto o una linea permette di verificare il flusso con chi lo usa ogni giorno, prima di estenderlo al resto dello stabilimento.",
+  "Yes. A pilot in one department or production line lets you validate the workflow with its daily users before extending it across the facility.",
+  "Da. Un proiect-pilot într-un departament sau pe o linie permite verificarea fluxului împreună cu utilizatorii zilnici, înainte de extinderea în restul fabricii."
+ ],
+ [
+  "Si collega al software che usiamo già?",
+  "Can it connect to the software we already use?",
+  "Se conectează la software-ul pe care îl folosim deja?"
+ ],
+ [
+  "Valutiamo quali dati scambiare e con quali strumenti: API, file o altre modalità disponibili. Compatibilità, costi e responsabilità si definiscono dopo l’analisi dei sistemi esistenti.",
+  "We assess which data to exchange and how: APIs, files or other available methods. Compatibility, costs and responsibilities are defined after reviewing your existing systems.",
+  "Evaluăm ce date trebuie schimbate și prin ce instrumente: API-uri, fișiere sau alte metode disponibile. Compatibilitatea, costurile și responsabilitățile se stabilesc după analiza sistemelor existente."
+ ],
+ [
+  "Quanto costa e quanto tempo serve?",
+  "How much does it cost and how long does it take?",
+  "Cât costă și cât durează?"
+ ],
+ [
+  "Dipende da reparti, postazioni, regole, integrazioni e attività da digitalizzare. Dopo l’analisi prepariamo una proposta per fasi, con costi di sviluppo, gestione, assistenza ed eventuale hardware indicati separatamente.",
+  "It depends on departments, workstations, rules, integrations and the tasks to digitalise. After the analysis, we prepare a phased proposal with development, ongoing management, support and any hardware costs listed separately.",
+  "Depinde de departamente, posturi, reguli, integrări și activitățile de digitalizat. După analiză pregătim o propunere pe etape, cu costuri de dezvoltare, administrare, asistență și eventual hardware indicate separat."
+ ],
+ [
+  "RE: FLAXEL / SISTEMI PER LA PRODUZIONE",
+  "RE: FLAXEL / PRODUCTION SYSTEMS",
+  "RE: FLAXEL / SISTEME PENTRU PRODUCȚIE"
+ ],
+ [
+  "Dall’ufficio all’ultimo reparto.",
+  "From the office to the shop floor.",
+  "De la birou până la ultimul departament."
+ ],
+ [
+  "La tua fabbrica.",
+  "Your factory.",
+  "Fabrica ta."
+ ],
+ [
+  "Un unico",
+  "One connected",
+  "Un singur"
+ ],
+ [
+  "flusso di lavoro.",
+  "workflow.",
+  "flux de lucru."
+ ],
+ [
+  "Ogni reparto sa cosa fare. Tu sai a che punto è. Colleghiamo persone, commesse e tablet in un sistema progettato intorno alla tua produzione.",
+  "Every department knows what to do. You know where things stand. We connect people, work orders and tablets in a system designed around your production.",
+  "Fiecare departament știe ce are de făcut. Tu știi în ce stadiu se află. Conectăm oameni, comenzi și tablete într-un sistem proiectat pentru producția ta."
+ ],
+ [
+  "Prova il flusso dei reparti",
+  "Try the department workflow",
+  "Încearcă fluxul departamentelor"
+ ],
+ [
+  "Parliamo della tua fabbrica",
+  "Let’s talk about your factory",
+  "Hai să vorbim despre fabrica ta"
+ ],
+ [
+  "Su misura per il tuo stabilimento. Si può partire da un reparto.",
+  "Tailored to your facility. Start with one department.",
+  "Personalizat pentru fabrica ta. Poți începe cu un departament."
+ ],
+ [
+  "Un tablet per reparto",
+  "A tablet per department",
+  "O tabletă pe departament"
+ ],
+ [
+  "Una commessa condivisa",
+  "One shared work order",
+  "O comandă de producție comună"
+ ],
+ [
+  "Una vista per chi coordina",
+  "One view for supervisors",
+  "O vedere pentru coordonatori"
+ ],
+ [
+  "02 / MENO RINCORSE, PIÙ CHIAREZZA",
+  "02 / LESS CHASING, MORE CLARITY",
+  "02 / MAI PUȚINĂ ALERGĂTURĂ, MAI MULTĂ CLARITATE"
+ ],
+ [
+  "Il lavoro si muove.",
+  "Work moves forward.",
+  "Munca avansează."
+ ],
+ [
+  "Le informazioni anche.",
+  "So does information.",
+  "Și informațiile la fel."
+ ],
+ [
+  "Togliamo i passaggi inutili tra un reparto e l’altro: cercare la scheda, chiedere se un pezzo è pronto, ricopiare un aggiornamento. Il dato resta dove serve, insieme alla commessa.",
+  "We remove unnecessary steps between departments: searching for a job sheet, asking if a part is ready, copying an update. Information stays where it belongs, with the work order.",
+  "Eliminăm etapele inutile dintre departamente: căutarea fișei, întrebarea dacă o piesă e gata, copierea unei actualizări. Datele rămân unde trebuie, împreună cu comanda."
+ ],
+ [
+  "03 / PRIMA CAPIAMO. POI COSTRUIAMO.",
+  "03 / FIRST WE UNDERSTAND. THEN WE BUILD.",
+  "03 / MAI ÎNTÂI ÎNȚELEGEM. APOI CONSTRUIM."
+ ],
+ [
+  "Non cambi fabbrica",
+  "Your factory shouldn’t change",
+  "Nu îți schimbi fabrica"
+ ],
+ [
+  "per adattarti al software.",
+  "to fit the software.",
+  "pentru a se adapta la software."
+ ],
+ [
+  "Progettiamo il software per il modo in cui lavorate. Dalla prima analisi all’avvio in reparto, coinvolgiamo chi coordina e chi userà il tablet ogni giorno.",
+  "We design software around the way you work. From the first assessment to the shop-floor launch, we involve supervisors and the people who will use the tablets every day.",
+  "Proiectăm software-ul pentru felul în care lucrați. De la prima analiză la lansarea în departament, implicăm coordonatorii și oamenii care vor folosi tabletele zilnic."
+ ],
+ [
+  "Guardiamo il lavoro reale",
+  "We look at the real work",
+  "Privim munca reală"
+ ],
+ [
+  "Mappiamo reparti, documenti, attese e responsabilità. Scegliamo il primo problema da risolvere.",
+  "We map departments, documents, waiting times and responsibilities. We choose the first problem to solve.",
+  "Mapăm departamentele, documentele, așteptările și responsabilitățile. Alegem prima problemă de rezolvat."
+ ],
+ [
+  "Disegniamo il vostro flusso",
+  "We design your workflow",
+  "Proiectăm fluxul vostru"
+ ],
+ [
+  "Definiamo schede, stati, accessi, prerequisiti e avvisi. Ti mostriamo come funzionerà prima dello sviluppo completo.",
+  "We define job sheets, statuses, access, prerequisites and alerts. You see how it will work before full development.",
+  "Definim fișele, stările, accesul, condițiile prealabile și notificările. Îți arătăm cum va funcționa înainte de dezvoltarea completă."
+ ],
+ [
+  "Partiamo con un pilota",
+  "We start with a pilot",
+  "Începem cu un proiect-pilot"
+ ],
+ [
+  "Proviamo una linea o un reparto, raccogliamo il feedback degli operatori e sistemiamo i passaggi che rallentano.",
+  "We test one line or department, gather operator feedback and improve the steps that slow work down.",
+  "Testăm o linie sau un departament, colectăm feedback-ul operatorilor și îmbunătățim etapele care încetinesc munca."
+ ],
+ [
+  "Estendiamo, con criterio",
+  "We expand thoughtfully",
+  "Extindem, cu atenție"
+ ],
+ [
+  "Colleghiamo gli altri reparti e le integrazioni concordate. Formazione, assistenza e gestione si definiscono nel progetto.",
+  "We connect the other departments and agreed integrations. Training, support and ongoing management are defined within the project.",
+  "Conectăm celelalte departamente și integrările stabilite. Formarea, asistența și administrarea se definesc în proiect."
+ ],
+ [
+  "Un progetto definito, prima di partire.",
+  "An agreed project before we start.",
+  "Un proiect definit înainte de a începe."
+ ],
+ [
+  "Analisi, sviluppo, postazioni, integrazioni e gestione: nel preventivo distinguiamo ciò che serve davvero. Nessun prezzo standard per una fabbrica che standard non è.",
+  "Analysis, development, workstations, integrations and management: the quote separates what you actually need. Tailored pricing for a factory with its own way of working.",
+  "Analiză, dezvoltare, posturi de lucru, integrări și administrare: în ofertă distingem ceea ce este cu adevărat necesar. Prețuri personalizate pentru o fabrică cu propriul mod de lucru."
+ ],
+ [
+  "Richiedi un confronto",
+  "Discuss your project",
+  "Solicită o discuție"
+ ],
+ [
+  "PRIMA DI ENTRARE IN PRODUZIONE",
+  "BEFORE GOING INTO PRODUCTION",
+  "ÎNAINTE DE A INTRA ÎN PRODUCȚIE"
+ ],
+ [
+  "Le domande",
+  "The right questions,",
+  "Întrebările potrivite,"
+ ],
+ [
+  "giuste, subito.",
+  "from the start.",
+  "de la început."
+ ],
+ [
+  "Il primo passo è capire dove si perde tempo. Il resto lo progettiamo insieme.",
+  "The first step is understanding where time is lost. We design the rest together.",
+  "Primul pas este să înțelegem unde se pierde timp. Restul îl proiectăm împreună."
+ ],
+ [
+  "COMINCIAMO DA UN REPARTO.",
+  "LET’S START WITH ONE DEPARTMENT.",
+  "ÎNCEPEM CU UN DEPARTAMENT."
+ ],
+ [
+  "Dove si ferma",
+  "Where does work",
+  "Unde se oprește"
+ ],
+ [
+  "il lavoro, oggi?",
+  "get stuck today?",
+  "munca astăzi?"
+ ],
+ [
+  "Raccontaci il passaggio che vi fa perdere più tempo. Da lì possiamo cominciare a costruire un flusso migliore.",
+  "Tell us which step costs you the most time. That’s where we can start building a better workflow.",
+  "Spune-ne ce etapă vă consumă cel mai mult timp. De acolo putem începe să construim un flux mai bun."
+ ],
+ [
+  "Raccontaci la tua produzione",
+  "Tell us about your production",
+  "Povestește-ne despre producția ta"
+ ],
+ [
+  "Scopri anche il gestionale aziendale",
+  "Explore our business management software",
+  "Descoperă și sistemul de gestiune al afacerii"
+ ],
+ [
+  "Anteprima dei reparti",
+  "Department preview",
+  "Previzualizarea departamentelor"
+ ],
+ [
+  "reparti nel laboratorio",
+  "departments in the lab",
+  "departamente în laborator"
+ ],
+ [
+  "Configura e scopri i prezzi",
+  "Configure and see pricing",
+  "Configurează și vezi prețurile"
+ ],
+ [
+  "Il configuratore mostra i canoni proposti per reparto e il costo delle postazioni. L’attivazione software è separata. Tempi, integrazioni, assistenza e perimetro definitivo vengono confermati dopo l’analisi della fabbrica.",
+  "The configurator shows proposed fees per department and workstation costs. Software setup is separate. Timing, integrations, support and final scope are confirmed after assessing the factory.",
+  "Configuratorul arată tarifele propuse pe departament și costul posturilor. Activarea software este separată. Durata, integrările, asistența și domeniul final se confirmă după analiza fabricii."
+ ],
+ [
+  "La configurazione che vuoi approfondire",
+  "The configuration you want to discuss",
+  "Configurația despre care vrei să discutăm"
+ ],
+ [
+  "04 / CONFIGURA IL TUO INVESTIMENTO",
+  "04 / CONFIGURE YOUR INVESTMENT",
+  "04 / CONFIGUREAZĂ INVESTIȚIA"
+ ],
+ [
+  "I tuoi reparti.",
+  "Your departments.",
+  "Departamentele tale."
+ ],
+ [
+  "I conti, subito chiari.",
+  "Clear costs, straight away.",
+  "Costuri clare, din prima."
+ ],
+ [
+  "Scegli il piano, collega i reparti e aggiungi solo le postazioni che servono. Il software si paga per reparto: più tablet nello stesso reparto non raddoppiano il canone.",
+  "Choose a plan, connect departments and add only the workstations you need. Software is billed per department: extra tablets in the same department do not double the fee.",
+  "Alege planul, conectează departamentele și adaugă doar posturile necesare. Software-ul se plătește pe departament: mai multe tablete în același departament nu dublează abonamentul."
+ ],
+ [
+  "Consigliato",
+  "Recommended",
+  "Recomandat"
+ ],
+ [
+  "/mese + IVA",
+  "/month + VAT",
+  "/lună + TVA"
+ ],
+ [
+  "Esempio per 4 reparti",
+  "Example for 4 departments",
+  "Exemplu pentru 4 departamente"
+ ],
+ [
+  "reparto",
+  "department",
+  "departament"
+ ],
+ [
+  "reparti",
+  "departments",
+  "departamente"
+ ],
+ [
+  "Scegli questo piano",
+  "Choose this plan",
+  "Alege acest plan"
+ ],
+ [
+  "Quanti reparti colleghiamo?",
+  "How many departments?",
+  "Câte departamente conectăm?"
+ ],
+ [
+  "Un reparto in meno",
+  "One fewer department",
+  "Un departament mai puțin"
+ ],
+ [
+  "Un reparto in più",
+  "One more department",
+  "Un departament în plus"
+ ],
+ [
+  "Numero di reparti",
+  "Number of departments",
+  "Număr de departamente"
+ ],
+ [
+  "Regola i reparti",
+  "Adjust department count",
+  "Ajustează numărul de departamente"
+ ],
+ [
+  "Oltre 12 reparti prepariamo un preventivo personalizzato: non applichiamo automaticamente la formula standard.",
+  "For more than 12 departments, we prepare a custom quote rather than automatically applying the standard formula.",
+  "Pentru mai mult de 12 departamente pregătim o ofertă personalizată, fără a aplica automat formula standard."
+ ],
+ [
+  "Le postazioni, senza doppio canone.",
+  "Workstations without extra software fees.",
+  "Posturi de lucru fără abonament dublu."
+ ],
+ [
+  "Puoi avere più tablet nello stesso reparto. Oppure usare quelli che hai già, dopo una verifica di compatibilità e sicurezza.",
+  "You can have several tablets in one department. Or use existing devices after a compatibility and security check.",
+  "Poți avea mai multe tablete în același departament. Sau le poți folosi pe cele existente, după verificarea compatibilității și securității."
+ ],
+ [
+  "Postazione Standard",
+  "Standard workstation",
+  "Post Standard"
+ ],
+ [
+  "Postazione Fissa",
+  "Fixed workstation",
+  "Post Fix"
+ ],
+ [
+  "Tablet 10″, custodia protettiva, configurazione software e test iniziale.",
+  "10″ tablet, protective case, software configuration and initial test.",
+  "Tabletă de 10″, husă de protecție, configurare software și test inițial."
+ ],
+ [
+  "Tutto Standard, più supporto fisso da parete o banco.",
+  "Everything in Standard, plus a fixed wall or desk mount.",
+  "Tot ce include Standard, plus suport fix de perete sau de banc."
+ ],
+ [
+  "+ IVA · una tantum",
+  "+ VAT · one-off",
+  "+ TVA · o singură dată"
+ ],
+ [
+  "Quantità",
+  "Quantity",
+  "Cantitate"
+ ],
+ [
+  "Una Standard per reparto",
+  "One Standard per department",
+  "Un Standard pe departament"
+ ],
+ [
+  "Ho già i tablet",
+  "I already have tablets",
+  "Am deja tablete"
+ ],
+ [
+  "Modello e disponibilità vengono confermati nel progetto. Montaggio fisico, cablaggio e interventi in loco sono da preventivare separatamente.",
+  "Model and availability are confirmed for the project. Physical mounting, cabling and on-site work are quoted separately.",
+  "Modelul și disponibilitatea se confirmă în proiect. Montajul fizic, cablarea și intervențiile la fața locului se ofertează separat."
+ ],
+ [
+  "Riepilogo configurazione",
+  "Configuration summary",
+  "Rezumatul configurației"
+ ],
+ [
+  "LA TUA CONFIGURAZIONE",
+  "YOUR CONFIGURATION",
+  "CONFIGURAȚIA TA"
+ ],
+ [
+  "Gestione software",
+  "Platform management",
+  "Administrare software"
+ ],
+ [
+  "Su misura",
+  "Tailored",
+  "Personalizat"
+ ],
+ [
+  "TOTALE MENSILE SOFTWARE",
+  "TOTAL MONTHLY SOFTWARE",
+  "TOTAL SOFTWARE LUNAR"
+ ],
+ [
+  "Su preventivo",
+  "Custom quote",
+  "Ofertă personalizată"
+ ],
+ [
+  "Totale annuo:",
+  "Annual total:",
+  "Total anual:"
+ ],
+ [
+  "+ IVA",
+  "+ VAT",
+  "+ TVA"
+ ],
+ [
+  "Esclusi attivazione e hardware.",
+  "Setup and hardware excluded.",
+  "Fără activare și hardware."
+ ],
+ [
+  "UNA SOLA VOLTA",
+  "ONE-OFF COSTS",
+  "O SINGURĂ DATĂ"
+ ],
+ [
+  "Hardware",
+  "Hardware",
+  "Hardware"
+ ],
+ [
+  "Attivazione software",
+  "Software setup",
+  "Activare software"
+ ],
+ [
+  "L’attivazione non è inclusa nel canone. Gli importi indicativi per 4 reparti non vengono estesi automaticamente alle altre configurazioni.",
+  "Setup is not included in the subscription. Indicative prices for 4 departments are not automatically extended to other configurations.",
+  "Activarea nu este inclusă în abonament. Sumele orientative pentru 4 departamente nu se extind automat la alte configurații."
+ ],
+ [
+  "Avvio + hardware",
+  "Setup + hardware",
+  "Activare + hardware"
+ ],
+ [
+  "Da",
+  "From",
+  "De la"
+ ],
+ [
+  "attivazione da definire",
+  "setup to be agreed",
+  "activare de stabilit"
+ ],
+ [
+  "+ IVA. Canone mensile separato.",
+  "+ VAT. Monthly subscription separate.",
+  "+ TVA. Abonamentul lunar este separat."
+ ],
+ [
+  "Parliamo di questa configurazione",
+  "Discuss this configuration",
+  "Hai să discutăm această configurație"
+ ],
+ [
+  "Riepilogo copiato",
+  "Summary copied",
+  "Rezumat copiat"
+ ],
+ [
+  "Copia riepilogo prezzi",
+  "Copy pricing summary",
+  "Copiază rezumatul prețurilor"
+ ],
+ [
+  "Puoi selezionare e copiare il riepilogo qui sotto.",
+  "You can select and copy the summary below.",
+  "Poți selecta și copia rezumatul de mai jos."
+ ],
+ [
+  "Prezzi indicativi + IVA, da confermare in proposta. Durata, assistenza inclusa e condizioni del servizio si definiscono nel contratto.",
+  "Indicative prices + VAT, to be confirmed in the proposal. Duration, included support and service terms are agreed in the contract.",
+  "Prețuri orientative + TVA, de confirmat în propunere. Durata, asistența inclusă și condițiile serviciului se stabilesc în contract."
+ ],
+ [
+  "Confronta tutte le funzionalità incluse",
+  "Compare all included features",
+  "Compară toate funcționalitățile incluse"
+ ],
+ [
+  "Le funzionalità sono il perimetro commerciale proposto: il funzionamento reale viene progettato e confermato per la tua fabbrica. Integrazioni ERP e macchinari sono valutate separatamente.",
+  "These features describe the proposed commercial scope: the actual system is designed and confirmed for your factory. ERP and machine integrations are assessed separately.",
+  "Funcționalitățile reprezintă domeniul comercial propus: sistemul real este proiectat și confirmat pentru fabrica ta. Integrările ERP și utilajele sunt evaluate separat."
+ ],
+ [
+  "Listino per reparti e attivazione",
+  "Department pricing and setup",
+  "Prețuri pe departamente și activare"
+ ],
+ [
+  "Canoni mensili software + IVA",
+  "Monthly software fees + VAT",
+  "Tarife software lunare + TVA"
+ ],
+ [
+  "Reparti",
+  "Departments",
+  "Departamente"
+ ],
+ [
+  "Pilota di 1 reparto",
+  "1-department pilot",
+  "Proiect-pilot cu 1 departament"
+ ],
+ [
+  "4 reparti",
+  "4 departments",
+  "4 departamente"
+ ],
+ [
+  "L’attivazione comprende, secondo il progetto concordato: analisi del processo, configurazione degli ambienti, adattamento dei workflow esistenti, test e formazione iniziale. Sviluppi completamente nuovi, integrazioni complesse e lavori aggiuntivi sono da preventivare.",
+  "Depending on the agreed project, setup includes process analysis, environment configuration, adaptation of existing workflows, testing and initial training. Entirely new development, complex integrations and additional work are quoted separately.",
+  "Conform proiectului stabilit, activarea include analiza procesului, configurarea mediilor, adaptarea fluxurilor existente, teste și formare inițială. Dezvoltările complet noi, integrările complexe și lucrările suplimentare se ofertează separat."
+ ],
+ [
+  "Qualità",
+  "Quality",
+  "Calitate"
+ ],
+ [
+  "Report attività",
+  "Activity reports",
+  "Rapoarte de activitate"
+ ],
+ [
+  "Control Tower",
+  "Control Tower",
+  "Turn de control"
+ ],
+ [
+  "Tracciabilità e KPI",
+  "Traceability and KPIs",
+  "Trasabilitate și KPI"
+ ],
+ [
+  "Reparto",
+  "Department",
+  "Departament"
+ ],
+ [
+  "Richiesta muletto",
+  "Forklift request",
+  "Cerere de stivuitor"
+ ],
+ [
+  "Materiale mancante",
+  "Missing material",
+  "Material lipsă"
+ ],
+ [
+  "Assistenza tecnica",
+  "Technical assistance",
+  "Asistență tehnică"
+ ],
+ [
+  "Supporto del responsabile",
+  "Supervisor support",
+  "Sprijinul responsabilului"
+ ],
+ [
+  "REPORT DI SIMULAZIONE",
+  "SIMULATION REPORT",
+  "RAPORT DE SIMULARE"
+ ],
+ [
+  "minuti simulati",
+  "simulated minutes",
+  "minute simulate"
+ ],
+ [
+  "Dati dimostrativi. Nessun collegamento a una fabbrica reale.",
+  "Demonstration data. Not connected to a real factory.",
+  "Date demonstrative. Fără conexiune la o fabrică reală."
+ ],
+ [
+  "01 / IL TUO STABILIMENTO, IN ANTEPRIMA",
+  "01 / PREVIEW YOUR FACILITY",
+  "01 / PREVIZUALIZEAZĂ FABRICA TA"
+ ],
+ [
+  "Non solo da guardare.",
+  "Not just to look at.",
+  "Nu doar de privit."
+ ],
+ [
+  "Da mettere alla prova.",
+  "Put it to the test.",
+  "De pus la încercare."
+ ],
+ [
+  "Rinomina i reparti, scegli un piano e prova cosa succede quando un operatore aggiorna una commessa o chiede aiuto. Le azioni muovono davvero questa simulazione.",
+  "Rename departments, choose a plan and see what happens when an operator updates a work order or asks for help. Your actions really drive this simulation.",
+  "Redenumește departamentele, alege un plan și vezi ce se întâmplă când un operator actualizează o comandă sau cere ajutor. Acțiunile tale pun în mișcare această simulare."
+ ],
+ [
+  "LAB INTERATTIVO · NESSUN AVVISO REALE",
+  "INTERACTIVE LAB · NO REAL ALERTS",
+  "LAB INTERACTIV · FĂRĂ NOTIFICĂRI REALE"
+ ],
+ [
+  "Nome dello stabilimento",
+  "Facility name",
+  "Numele fabricii"
+ ],
+ [
+  "Piano da provare",
+  "Plan to try",
+  "Plan de încercat"
+ ],
+ [
+  "Modifica reparti e postazioni",
+  "Change departments and workstations",
+  "Modifică departamentele și posturile"
+ ],
+ [
+  "Anteprima limitata a 12 reparti. Il progetto completo è su preventivo.",
+  "Preview limited to 12 departments. The complete project requires a custom quote.",
+  "Previzualizare limitată la 12 departamente. Proiectul complet necesită ofertă personalizată."
+ ],
+ [
+  "Funzionalità da provare",
+  "Features to try",
+  "Funcționalități de încercat"
+ ],
+ [
+  "Seleziona un reparto",
+  "Select a department",
+  "Selectează un departament"
+ ],
+ [
+  "VISTA OPERATORE",
+  "OPERATOR VIEW",
+  "VEDERE OPERATOR"
+ ],
+ [
+  "Personalizza il nome del reparto",
+  "Customise the department name",
+  "Personalizează numele departamentului"
+ ],
+ [
+  "Commessa digitale",
+  "Digital work order",
+  "Comandă digitală"
+ ],
+ [
+  "Lotto dimostrativo · 12 unità",
+  "Demonstration batch · 12 units",
+  "Lot demonstrativ · 12 unități"
+ ],
+ [
+  "Scheda, istruzioni e quantità nello stesso posto. Nessun foglio da cercare.",
+  "Job sheet, instructions and quantities in one place. No paper to search for.",
+  "Fișă, instrucțiuni și cantități în același loc. Fără hârtii de căutat."
+ ],
+ [
+  "Prerequisiti del workflow",
+  "Workflow prerequisites",
+  "Condiții prealabile ale fluxului"
+ ],
+ [
+  "I reparti precedenti sono pronti.",
+  "Previous departments are ready.",
+  "Departamentele anterioare sunt pregătite."
+ ],
+ [
+  "Completa prima i passaggi precedenti.",
+  "Complete the previous steps first.",
+  "Finalizează mai întâi etapele anterioare."
+ ],
+ [
+  "Qualità confermata",
+  "Quality confirmed",
+  "Calitate confirmată"
+ ],
+ [
+  "Apri la checklist qualità",
+  "Open the quality checklist",
+  "Deschide lista de verificare a calității"
+ ],
+ [
+  "La commessa è bloccata dalla segnalazione aperta.",
+  "The work order is blocked by the open issue.",
+  "Comanda este blocată de sesizarea deschisă."
+ ],
+ [
+  "Conferma lavorazione",
+  "Confirm operation",
+  "Confirmă operațiunea"
+ ],
+ [
+  "In attesa dei prerequisiti",
+  "Waiting for prerequisites",
+  "În așteptarea condițiilor prealabile"
+ ],
+ [
+  "Motivo della richiesta",
+  "Reason for request",
+  "Motivul cererii"
+ ],
+ [
+  "Chiama il responsabile",
+  "Call the supervisor",
+  "Cheamă responsabilul"
+ ],
+ [
+  "Richiedi il muletto",
+  "Request a forklift",
+  "Solicită stivuitorul"
+ ],
+ [
+  "VISTA RESPONSABILE",
+  "SUPERVISOR VIEW",
+  "VEDERE RESPONSABIL"
+ ],
+ [
+  "Stabilimento",
+  "Facility",
+  "Fabrică"
+ ],
+ [
+  "RICHIESTA ARRIVATA",
+  "REQUEST RECEIVED",
+  "CERERE PRIMITĂ"
+ ],
+ [
+  "INTERVENTO IN CORSO",
+  "ASSISTANCE IN PROGRESS",
+  "INTERVENȚIE ÎN CURS"
+ ],
+ [
+  "PROBLEMA RISOLTO",
+  "ISSUE RESOLVED",
+  "PROBLEMĂ REZOLVATĂ"
+ ],
+ [
+  "Inviata",
+  "Sent",
+  "Trimisă"
+ ],
+ [
+  "Presa in carico",
+  "Accepted",
+  "Preluată"
+ ],
+ [
+  "Risolta",
+  "Resolved",
+  "Rezolvată"
+ ],
+ [
+  "Richiesta presa in carico",
+  "Request accepted",
+  "Cerere preluată"
+ ],
+ [
+  "Prendi in carico",
+  "Accept request",
+  "Preia cererea"
+ ],
+ [
+  "Intervento risolto, reparto avvisato",
+  "Issue resolved, department notified",
+  "Intervenție rezolvată, departament anunțat"
+ ],
+ [
+  "Risolvi e avvisa il reparto",
+  "Resolve and notify the department",
+  "Rezolvă și anunță departamentul"
+ ],
+ [
+  "Chiudi intervento",
+  "Close intervention",
+  "Închide intervenția"
+ ],
+ [
+  "Simulazione: nessuna chiamata o notifica viene inviata davvero.",
+  "Simulation: no real calls or notifications are sent.",
+  "Simulare: nu se efectuează apeluri și nu se trimit notificări reale."
+ ],
+ [
+  "reparti completati",
+  "departments completed",
+  "departamente finalizate"
+ ],
+ [
+  "Connect mostra lo stato: i reparti possono confermare senza vincoli automatici.",
+  "Connect shows progress: departments can confirm without automatic dependencies.",
+  "Connect arată starea: departamentele pot confirma fără dependențe automate."
+ ],
+ [
+  "Flow e Factory applicano i prerequisiti e il controllo qualità.",
+  "Flow and Factory apply prerequisites and quality checks.",
+  "Flow și Factory aplică condițiile prealabile și controlul calității."
+ ],
+ [
+  "Selezionato",
+  "Selected",
+  "Selectat"
+ ],
+ [
+  "Questa funzione si prova con",
+  "Try this feature with",
+  "Încearcă această funcție cu"
+ ],
+ [
+  "Cambia piano per vedere la funzione in azione e il canone aggiornato nel configuratore.",
+  "Change plan to see this feature in action and the updated fee in the configurator.",
+  "Schimbă planul pentru a vedea funcția în acțiune și tariful actualizat în configurator."
+ ],
+ [
+  "Prova con",
+  "Try with",
+  "Încearcă cu"
+ ],
+ [
+  "unità",
+  "units",
+  "unități"
+ ],
+ [
+  "Stato degli ordini",
+  "Order status",
+  "Starea comenzilor"
+ ],
+ [
+  "Bloccato",
+  "Blocked",
+  "Blocat"
+ ],
+ [
+  "In questa scheda convivono istruzioni operative, quantità e avanzamento. I campi reali vengono definiti sul vostro processo.",
+  "This job sheet brings together operating instructions, quantities and progress. Actual fields are defined around your process.",
+  "Această fișă reunește instrucțiunile operaționale, cantitățile și progresul. Câmpurile reale sunt definite pe procesul vostru."
+ ],
+ [
+  "Prova una comunicazione interna: resta nella simulazione e compare nel registro attività.",
+  "Try an internal message: it stays in the simulation and appears in the activity log.",
+  "Încearcă o comunicare internă: rămâne în simulare și apare în registrul de activitate."
+ ],
+ [
+  "Aggiornamento condiviso con il responsabile",
+  "Update shared with the supervisor",
+  "Actualizare partajată cu responsabilul"
+ ],
+ [
+  "Invia aggiornamento di reparto",
+  "Send department update",
+  "Trimite actualizarea departamentului"
+ ],
+ [
+  "Scegli una regola dimostrativa. Nel progetto possiamo costruire dipendenze più articolate.",
+  "Choose a demonstration rule. We can design more complex dependencies for your project.",
+  "Alege o regulă demonstrativă. În proiect putem construi dependențe mai complexe."
+ ],
+ [
+  "Reparti in sequenza",
+  "Sequential departments",
+  "Departamente în succesiune"
+ ],
+ [
+  "Reparti paralleli, finale vincolato",
+  "Parallel departments, gated final step",
+  "Departamente paralele, etapă finală condiționată"
+ ],
+ [
+  "Priorità normale",
+  "Normal priority",
+  "Prioritate normală"
+ ],
+ [
+  "Commessa portata in priorità",
+  "Work order prioritised",
+  "Comandă prioritizată"
+ ],
+ [
+  "Priorità alta attiva",
+  "High priority active",
+  "Prioritate ridicată activă"
+ ],
+ [
+  "Porta la commessa in priorità",
+  "Prioritise this work order",
+  "Prioritizează comanda"
+ ],
+ [
+  "La commessa è evidenziata per il responsabile e nel registro attività.",
+  "The work order is highlighted for the supervisor and in the activity log.",
+  "Comanda este evidențiată pentru responsabil și în registrul de activitate."
+ ],
+ [
+  "Spunta i controlli di esempio. Nei piani Flow e Factory la fase finale attende la loro conferma.",
+  "Tick the example checks. In Flow and Factory, the final stage waits for their confirmation.",
+  "Bifează verificările de exemplu. În Flow și Factory, etapa finală așteaptă confirmarea lor."
+ ],
+ [
+  "Ordine e quantità verificati",
+  "Order and quantity verified",
+  "Comandă și cantitate verificate"
+ ],
+ [
+  "Verifica funzionale completata",
+  "Functional check completed",
+  "Verificare funcțională finalizată"
+ ],
+ [
+  "Esito registrato sulla commessa",
+  "Result recorded on the work order",
+  "Rezultat înregistrat pe comandă"
+ ],
+ [
+  "Avanzamento",
+  "Progress",
+  "Progres"
+ ],
+ [
+  "Segnalazioni aperte",
+  "Open issues",
+  "Sesizări deschise"
+ ],
+ [
+  "Azioni registrate",
+  "Recorded actions",
+  "Acțiuni înregistrate"
+ ],
+ [
+  "Tempo simulato",
+  "Simulated time",
+  "Timp simulat"
+ ],
+ [
+  "min",
+  "min",
+  "min"
+ ],
+ [
+  "Reparti oltre 30 min",
+  "Departments over 30 min",
+  "Departamente peste 30 min"
+ ],
+ [
+  "Prova tempi e ritardi: ogni clic aggiunge 15 minuti simulati al reparto selezionato. La soglia dimostrativa è 30 minuti.",
+  "Try timing and delays: each click adds 15 simulated minutes to the selected department. The demonstration threshold is 30 minutes.",
+  "Încearcă timpii și întârzierile: fiecare clic adaugă 15 minute simulate departamentului selectat. Pragul demonstrativ este de 30 de minute."
+ ],
+ [
+  "Registro attività e tracciabilità",
+  "Activity log and traceability",
+  "Registru de activitate și trasabilitate"
+ ],
+ [
+  "Le azioni che provi appariranno qui, con il loro orario.",
+  "Your actions will appear here with their timestamps.",
+  "Acțiunile încercate vor apărea aici, cu ora lor."
+ ],
+ [
+  "Scarica report della simulazione",
+  "Download simulation report",
+  "Descarcă raportul simulării"
+ ],
+ [
+  "Oltre soglia simulata",
+  "Over simulated threshold",
+  "Peste pragul simulat"
+ ],
+ [
+  "Tutti i dati e gli avvisi di questo laboratorio sono dimostrativi. Le funzionalità reali dipendono dal progetto concordato; hosting, backup e assistenza sono servizi descritti nel piano, non operazioni eseguite da questa prova.",
+  "All data and alerts in this lab are demonstrations. Actual features depend on the agreed project; hosting, backup and support are plan services, not operations carried out by this preview.",
+  "Toate datele și notificările din acest laborator sunt demonstrative. Funcționalitățile reale depind de proiectul stabilit; găzduirea, backup-ul și asistența sunt servicii ale planului, nu operațiuni efectuate de această probă."
+ ],
+ [
+  "Digitalizza le commesse e collega gli operatori.",
+  "Digitalise work orders and connect operators.",
+  "Digitalizează comenzile și conectează operatorii."
+ ],
+ [
+  "Schede commesse digitali",
+  "Digital work order sheets",
+  "Fișe digitale de comenzi"
+ ],
+ [
+  "Avanzamento delle lavorazioni",
+  "Production progress",
+  "Progresul prelucrărilor"
+ ],
+ [
+  "Comunicazioni e richieste tra reparti",
+  "Department communications and requests",
+  "Comunicări și cereri între departamente"
+ ],
+ [
+  "Segnalazione problemi e anomalie",
+  "Issue and anomaly reporting",
+  "Semnalarea problemelor și anomaliilor"
+ ],
+ [
+  "Dashboard del responsabile",
+  "Supervisor dashboard",
+  "Tabloul de bord al responsabilului"
+ ],
+ [
+  "Hosting, backup e assistenza ordinaria",
+  "Hosting, backup and routine support",
+  "Găzduire, backup și asistență obișnuită"
+ ],
+ [
+  "Coordina attivamente la produzione.",
+  "Actively coordinate production.",
+  "Coordonează activ producția."
+ ],
+ [
+  "Tutto Connect, più:",
+  "Everything in Connect, plus:",
+  "Tot ce include Connect, plus:"
+ ],
+ [
+  "Workflow e prerequisiti tra reparti",
+  "Workflows and department prerequisites",
+  "Fluxuri și condiții prealabile între departamente"
+ ],
+ [
+  "Gestione del controllo qualità",
+  "Quality control management",
+  "Gestionarea controlului calității"
+ ],
+ [
+  "Richieste logistiche e muletto",
+  "Logistics and forklift requests",
+  "Cereri logistice și de stivuitor"
+ ],
+ [
+  "Gestione degli ordini bloccati",
+  "Blocked order management",
+  "Gestionarea comenzilor blocate"
+ ],
+ [
+  "Priorità delle lavorazioni",
+  "Operation priorities",
+  "Prioritățile prelucrărilor"
+ ],
+ [
+  "Notifiche operative",
+  "Operational notifications",
+  "Notificări operaționale"
+ ],
+ [
+  "Report sulle attività",
+  "Activity reporting",
+  "Rapoarte privind activitățile"
+ ],
+ [
+  "Una visione completa dello stabilimento.",
+  "A complete view of the facility.",
+  "O vedere completă asupra fabricii."
+ ],
+ [
+  "Tutto Flow, più:",
+  "Everything in Flow, plus:",
+  "Tot ce include Flow, plus:"
+ ],
+ [
+  "Control Tower avanzata",
+  "Advanced Control Tower",
+  "Turn de control avansat"
+ ],
+ [
+  "Analisi della produttività dei reparti",
+  "Department productivity analysis",
+  "Analiza productivității departamentelor"
+ ],
+ [
+  "Tempi di lavorazione e ritardi",
+  "Processing times and delays",
+  "Timpi de prelucrare și întârzieri"
+ ],
+ [
+  "Tracciabilità avanzata delle commesse",
+  "Advanced work order traceability",
+  "Trasabilitate avansată a comenzilor"
+ ],
+ [
+  "Statistiche e KPI",
+  "Statistics and KPIs",
+  "Statistici și KPI"
+ ],
+ [
+  "Report direzionali",
+  "Management reports",
+  "Rapoarte pentru conducere"
+ ],
+ [
+  "Configurazioni produttive articolate",
+  "Complex production configurations",
+  "Configurații de producție complexe"
+ ],
+ [
+  "Da preventivare",
+  "To be quoted",
+  "De ofertat"
+ ],
+ [
+  "Configurazione fabbrica",
+  "Factory configuration",
+  "Configurația fabricii"
+ ],
+ [
+  "Software mensile",
+  "Monthly software",
+  "Software lunar"
+ ],
+ [
+  "Software annuo",
+  "Annual software",
+  "Software anual"
+ ],
+ [
+  "Postazioni Standard",
+  "Standard workstations",
+  "Posturi Standard"
+ ],
+ [
+  "Postazioni Fisse",
+  "Fixed workstations",
+  "Posturi Fixe"
+ ],
+ [
+  "Hardware una tantum",
+  "One-off hardware",
+  "Hardware plătit o singură dată"
+ ],
+ [
+  "Proposta indicativa da confermare. Montaggio, cablaggio, interventi in loco, sviluppi nuovi e integrazioni complesse esclusi.",
+  "Indicative proposal, subject to confirmation. Mounting, cabling, on-site work, new development and complex integrations excluded.",
+  "Propunere orientativă, de confirmat. Montajul, cablarea, intervențiile la fața locului, dezvoltările noi și integrările complexe sunt excluse."
+ ],
+ [
+  "IL TUO STABILIMENTO / SIMULAZIONE GUIDATA",
+  "YOUR FACILITY / GUIDED SIMULATION",
+  "FABRICA TA / SIMULARE GHIDATĂ"
+ ],
+ [
+  "REPARTO ATTUALE",
+  "CURRENT DEPARTMENT",
+  "DEPARTAMENT CURENT"
+ ],
+ [
+  "PROSSIMO PASSAGGIO",
+  "NEXT STEP",
+  "PASUL URMĂTOR"
+ ],
+ [
+  "Completamento commessa",
+  "Work order completion",
+  "Finalizarea comenzii"
+ ],
+ [
+  "Conferma il lavoro: il sistema aggiorna il responsabile e ti accompagna automaticamente al reparto successivo.",
+  "Confirm the operation: the system updates the supervisor and takes you straight to the next department.",
+  "Confirmă operațiunea: sistemul actualizează responsabilul și te duce automat la departamentul următor."
+ ],
+ [
+  "Prima dell’ultimo passaggio, conferma la qualità.",
+  "Before the final step, confirm the quality checks.",
+  "Înainte de ultima etapă, confirmă verificările de calitate."
+ ],
+ [
+  "Aggiornato. Passiamo al prossimo reparto…",
+  "Updated. Moving to the next department…",
+  "Actualizat. Trecem la departamentul următor…"
+ ],
+ [
+  "Vai al prossimo reparto",
+  "Go to the next department",
+  "Mergi la departamentul următor"
+ ],
+ [
+  "Completa prima i controlli richiesti",
+  "Complete the required checks first",
+  "Finalizează mai întâi verificările necesare"
+ ],
+ [
+  "Completa la commessa",
+  "Complete the work order",
+  "Finalizează comanda"
+ ],
+ [
+  "Conferma e vai avanti",
+  "Confirm and continue",
+  "Confirmă și continuă"
+ ],
+ [
+  "Reparto precedente",
+  "Previous department",
+  "Departamentul anterior"
+ ],
+ [
+  "La produzione, sotto controllo.",
+  "Production, under control.",
+  "Producția, sub control."
+ ],
+ [
+  "Stato di tutti i reparti",
+  "All department statuses",
+  "Starea tuturor departamentelor"
+ ],
+ [
+  "Spedizione",
+  "Dispatch",
+  "Expediere"
+ ],
+ [
+  "LA COMMESSA SI MUOVE. TUTTI LO SANNO.",
+  "THE ORDER MOVES. EVERYONE KNOWS.",
+  "COMANDA AVANSEAZĂ. TOATĂ ECHIPA ȘTIE."
+ ],
+ [
+  "Flusso dimostrativo",
+  "Example workflow",
+  "Flux demonstrativ"
+ ],
+ [
+  "Dall’ufficio ai reparti, fino alla spedizione",
+  "From the office to departments and dispatch",
+  "De la birou la departamente și expediere"
+ ],
+ [
+  "Rientro per rilavorazione",
+  "Return for rework",
+  "Revenire pentru reprelucrare"
+ ],
+ [
+  "Collegamenti adattabili al tuo processo",
+  "Connections tailored to your process",
+  "Legături adaptabile procesului tău"
+ ],
+ [
+  "Componente A",
+  "Component A",
+  "Componenta A"
+ ],
+ [
+  "Finitura",
+  "Finish",
+  "Finisaj"
+ ],
+ [
+  "Naturale",
+  "Natural",
+  "Natural"
+ ],
+ [
+  "Variante",
+  "Variant",
+  "Variantă"
+ ],
+ [
+  "Standard",
+  "Standard",
+  "Standard"
+ ],
+ [
+  "Ordine verificato e inviato ai reparti",
+  "Order verified and sent to departments",
+  "Comandă verificată și trimisă departamentelor"
+ ],
+ [
+  "Non conformità: rientro per rilavorazione",
+  "Non-conformity: returned for rework",
+  "Neconformitate: revenire pentru reprelucrare"
+ ],
+ [
+  "Spedizione simulata: ordine chiuso e tracciato",
+  "Dispatch simulated: order closed and tracked",
+  "Expediere simulată: comandă închisă și urmărită"
+ ],
+ [
+  "Controllo qualità confermato",
+  "Quality check confirmed",
+  "Control de calitate confirmat"
+ ],
+ [
+  "In ritardo",
+  "Overdue",
+  "În întârziere"
+ ],
+ [
+  "Urgente",
+  "Urgent",
+  "Urgent"
+ ],
+ [
+  "Programmata",
+  "Scheduled",
+  "Programată"
+ ],
+ [
+  "01 / DAL PRIMO ORDINE ALL’ULTIMO PASSAGGIO",
+  "01 / FROM THE FIRST ORDER TO THE FINAL STEP",
+  "01 / DE LA PRIMA COMANDĂ LA ULTIMA ETAPĂ"
+ ],
+ [
+  "Ci siamo già",
+  "We're already there",
+  "Suntem alături de voi"
+ ],
+ [
+  "quando arriva l’ordine.",
+  "when the order arrives.",
+  "de la primirea comenzii."
+ ],
+ [
+  "L’ufficio prepara la commessa. I reparti lavorano, anche in parallelo. Qualità, rilavorazioni e spedizione restano nello stesso flusso. Guarda come potrebbe funzionare nella tua fabbrica.",
+  "The office prepares the order. Departments work, including in parallel. Quality checks, rework and dispatch stay in one workflow. See how it could work in your factory.",
+  "Biroul pregătește comanda. Departamentele lucrează, inclusiv în paralel. Calitatea, reprelucrările și expedierea rămân în același flux. Vezi cum ar putea funcționa în fabrica ta."
+ ],
+ [
+  "Anteprima",
+  "Preview",
+  "Previzualizare"
+ ],
+ [
+  "Metti in pausa",
+  "Pause",
+  "Pune pe pauză"
+ ],
+ [
+  "Guarda il flusso",
+  "Watch the workflow",
+  "Urmărește fluxul"
+ ],
+ [
+  "Dall’ufficio",
+  "From the office",
+  "De la birou"
+ ],
+ [
+  "Dentro i reparti",
+  "Through departments",
+  "Prin departamente"
+ ],
+ [
+  "Fino alla spedizione",
+  "Through to dispatch",
+  "Până la expediere"
+ ],
+ [
+  "UFFICIO / ORDINE 24-018",
+  "OFFICE / ORDER 24-018",
+  "BIROU / COMANDA 24-018"
+ ],
+ [
+  "Verifica. Poi si parte.",
+  "Check it. Then get started.",
+  "Verifică. Apoi pornim."
+ ],
+ [
+  "Ogni ordine, un buon inizio.",
+  "Give every order a good start.",
+  "Fiecare comandă, un început bun."
+ ],
+ [
+  "Email",
+  "Email",
+  "Email"
+ ],
+ [
+  "Foto",
+  "Photo",
+  "Fotografie"
+ ],
+ [
+  "Documento di esempio",
+  "Example document",
+  "Document de exemplu"
+ ],
+ [
+  "ORDINE / 12 UNITÀ",
+  "ORDER / 12 UNITS",
+  "COMANDĂ / 12 UNITĂȚI"
+ ],
+ [
+  "Email di esempio",
+  "Example email",
+  "Email de exemplu"
+ ],
+ [
+  "Scrivi o incolla il testo di prova",
+  "Write or paste sample text",
+  "Scrie sau lipește textul de probă"
+ ],
+ [
+  "Testo dell’ordine",
+  "Order text",
+  "Textul comenzii"
+ ],
+ [
+  "Bozza creata: dati da verificare",
+  "Draft created: data needs checking",
+  "Ciornă creată: date de verificat"
+ ],
+ [
+  "Prepara la bozza",
+  "Prepare the draft",
+  "Pregătește ciorna"
+ ],
+ [
+  "Email e foto usano esempi guidati. Nel progetto, importazione e riconoscimento dei dati si definiscono su misura.",
+  "Email and photo modes use guided examples. Actual importing and data recognition are scoped for your project.",
+  "Emailul și fotografia folosesc exemple ghidate. Importul și recunoașterea reală a datelor se stabilesc pentru proiectul vostru."
+ ],
+ [
+  "I dati vengono confermati prima di arrivare in reparto.",
+  "Data is confirmed before reaching the shop floor.",
+  "Datele sunt confirmate înainte de a ajunge în departament."
+ ],
+ [
+  "Conferma e invia ai reparti",
+  "Confirm and send to departments",
+  "Confirmă și trimite departamentelor"
+ ],
+ [
+  "Torna al documento",
+  "Back to the document",
+  "Înapoi la document"
+ ],
+ [
+  "Prima di procedere, verifica il lotto. Un problema? Rimandalo alla lavorazione corretta.",
+  "Check the batch before proceeding. Found a problem? Send it back to the right operation.",
+  "Verifică lotul înainte de a continua. O problemă? Trimite-l înapoi la operațiunea potrivită."
+ ],
+ [
+  "Il responsabile ha ricevuto la segnalazione. La lavorazione riparte dopo la risoluzione.",
+  "The supervisor has received the issue. Work resumes once it is resolved.",
+  "Responsabilul a primit sesizarea. Lucrul se reia după rezolvare."
+ ],
+ [
+  "Questo passaggio attende le lavorazioni collegate.",
+  "This step is waiting for linked operations.",
+  "Această etapă așteaptă operațiunile asociate."
+ ],
+ [
+  "Le istruzioni sono qui. Confermi il lavoro e il reparto successivo riceve l’aggiornamento.",
+  "The instructions are here. Confirm the work and the next department receives the update.",
+  "Instrucțiunile sunt aici. Confirmi lucrul, iar departamentul următor primește actualizarea."
+ ],
+ [
+  "Aggiornato. La commessa prosegue…",
+  "Updated. The order moves on…",
+  "Actualizat. Comanda avansează…"
+ ],
+ [
+  "In attesa della risoluzione",
+  "Waiting for resolution",
+  "În așteptarea rezolvării"
+ ],
+ [
+  "Conferma i controlli qui sopra",
+  "Confirm the checks above",
+  "Confirmă verificările de mai sus"
+ ],
+ [
+  "Non conforme",
+  "Non-conforming",
+  "Neconform"
+ ],
+ [
+  "Altre richieste",
+  "More requests",
+  "Alte cereri"
+ ],
+ [
+  "Prova la logistica con RE: Flow",
+  "Try logistics with RE: Flow",
+  "Încearcă logistica cu RE: Flow"
+ ],
+ [
+  "SPEDIZIONE / ORDINE 24-018",
+  "DISPATCH / ORDER 24-018",
+  "EXPEDIERE / COMANDA 24-018"
+ ],
+ [
+  "Un ordine chiuso. Zero passaggi persi.",
+  "One completed order. Every step accounted for.",
+  "O comandă încheiată. Fiecare etapă înregistrată."
+ ],
+ [
+  "Tutto pronto. Davvero.",
+  "Everything ready. Really.",
+  "Totul pregătit. Cu adevărat."
+ ],
+ [
+  "Dall’ufficio all’uscita: attività, controlli e interventi restano nella storia della commessa.",
+  "From office to dispatch: tasks, checks and interventions stay in the order history.",
+  "De la birou la ieșire: activitățile, verificările și intervențiile rămân în istoricul comenzii."
+ ],
+ [
+  "Le lavorazioni sono concluse. Il controllo qualità è registrato e la logistica può preparare l’uscita.",
+  "Operations are complete. Quality checks are recorded and logistics can prepare dispatch.",
+  "Operațiunile s-au încheiat. Controlul calității este înregistrat, iar logistica poate pregăti expedierea."
+ ],
+ [
+  "Le attività sono completate. La logistica può preparare l’uscita.",
+  "Tasks are complete. Logistics can prepare dispatch.",
+  "Activitățile sunt finalizate. Logistica poate pregăti expedierea."
+ ],
+ [
+  "Una storia completa della commessa",
+  "A complete order history",
+  "Un istoric complet al comenzii"
+ ],
+ [
+  "Prova un altro flusso",
+  "Try another workflow",
+  "Încearcă alt flux"
+ ],
+ [
+  "Simula la spedizione",
+  "Simulate dispatch",
+  "Simulează expedierea"
+ ],
+ [
+  "Prima l’ordine. Poi tutto il resto.",
+  "The order first. Everything else follows.",
+  "Mai întâi comanda. Apoi tot restul."
+ ],
+ [
+  "Ogni passaggio ha lasciato una traccia.",
+  "Every step has left a record.",
+  "Fiecare etapă a lăsat o urmă."
+ ],
+ [
+  "Pronto per l’ultimo passaggio.",
+  "Ready for the final step.",
+  "Pregătit pentru ultima etapă."
+ ],
+ [
+  "Reparti completati",
+  "Departments completed",
+  "Departamente finalizate"
+ ],
+ [
+  "Unità in commessa",
+  "Units in the order",
+  "Unități în comandă"
+ ],
+ [
+  "ULTIMO AGGIORNAMENTO",
+  "LATEST UPDATE",
+  "ULTIMA ACTUALIZARE"
+ ],
+ [
+  "L’ufficio verifica i dati prima di avviare la produzione.",
+  "The office checks the data before starting production.",
+  "Biroul verifică datele înainte de a porni producția."
+ ],
+ [
+  "Dall’analisi degli ordini al primo giorno in reparto: progettiamo il flusso, configuriamo il sistema e affianchiamo chi lo userà.",
+  "From analysing orders to the first day on the shop floor: we design the workflow, configure the system and guide the people using it.",
+  "De la analiza comenzilor până la prima zi în departament: proiectăm fluxul, configurăm sistemul și îi sprijinim pe cei care îl vor folosi."
+ ],
+ [
+  "Configura il tuo progetto",
+  "Configure your project",
+  "Configurează proiectul tău"
+ ],
+ [
+  "Personalizza fabbrica, catalogo e piano",
+  "Customise factory, catalogue and plan",
+  "Personalizează fabrica, catalogul și planul"
+ ],
+ [
+  "Il catalogo segue i tuoi prodotti.",
+  "Your catalogue follows your products.",
+  "Catalogul se adaptează produselor tale."
+ ],
+ [
+  "Aggiungi campi e varianti. Salva un modello e richiamalo per evitare di riscrivere gli stessi dati. I modelli restano solo in questa prova.",
+  "Add fields and variants. Save a template and reuse it to avoid retyping the same data. Templates stay in this preview only.",
+  "Adaugă câmpuri și variante. Salvează un șablon și reutilizează-l pentru a evita rescrierea acelorași date. Șabloanele rămân doar în această probă."
+ ],
+ [
+  "Nome variabile",
+  "Field name",
+  "Numele câmpului"
+ ],
+ [
+  "Valore variabile",
+  "Field value",
+  "Valoarea câmpului"
+ ],
+ [
+  "Rimuovi variabile",
+  "Remove field",
+  "Elimină câmpul"
+ ],
+ [
+  "Aggiungi variabile",
+  "Add field",
+  "Adaugă un câmp"
+ ],
+ [
+  "Salva modello in questa prova",
+  "Save template in this preview",
+  "Salvează șablonul în această probă"
+ ],
+ [
+  "Modelli salvati",
+  "Saved templates",
+  "Șabloane salvate"
+ ],
+ [
+  "Scegli un prodotto salvato",
+  "Choose a saved product",
+  "Alege un produs salvat"
+ ],
+ [
+  "Esplora workflow, qualità, comunicazioni e report",
+  "Explore workflows, quality, messages and reports",
+  "Explorează fluxuri, calitate, comunicări și rapoarte"
+ ],
+ [
+  "Prova dimostrativa: nessun ordine, messaggio o dato viene inviato a sistemi esterni. Importazioni, integrazioni ERP e macchinari sono da valutare nel progetto. Prezzi e piano si aggiornano nel configuratore; le funzioni reali vengono concordate su misura.",
+  "Demonstration: no orders, messages or data are sent to external systems. Imports, ERP and machine integrations are assessed for the project. Plan and prices update in the configurator; actual features are agreed for your needs.",
+  "Probă demonstrativă: comenzile, mesajele și datele nu sunt trimise sistemelor externe. Importurile și integrările ERP și cu utilaje se evaluează în proiect. Planul și prețurile se actualizează în configurator; funcționalitățile reale se stabilesc pe măsură."
+ ],
+ [
+  "Lavorazione",
+  "Processing",
+  "Prelucrare"
+ ],
+ [
+  "Assemblaggio",
+  "Assembly",
+  "Asamblare"
+ ],
+ [
+  "Analisi, sviluppo, postazioni, integrazioni e gestione: nel preventivo distinguiamo ciò che serve davvero. I canoni proposti sono nel configuratore; attivazione e personalizzazioni si definiscono sul tuo progetto.",
+  "Analysis, development, workstations, integrations and management: the quote separates what you actually need. Proposed subscriptions are in the configurator; setup and customisation are scoped for your project.",
+  "Analiză, dezvoltare, posturi, integrări și administrare: oferta separă ceea ce vă trebuie cu adevărat. Abonamentele propuse sunt în configurator; activarea și personalizările se stabilesc pe proiectul vostru."
+ ],
+ [
+  "04 / UN SISTEMA COMPLETO",
+  "04 / ONE COMPLETE SYSTEM",
+  "04 / UN SISTEM COMPLET"
+ ],
+ [
+  "Paghi per i reparti.",
+  "Pay per department.",
+  "Plătești pe departament."
+ ],
+ [
+  "Il lavoro è già incluso.",
+  "The work is already included.",
+  "Lucrul este deja inclus."
+ ],
+ [
+  "Commesse, comunicazioni, muletto, qualità e report: un unico Factory OS. Il canone cresce con i reparti collegati, senza un prezzo per ogni operatore o funzione essenziale.",
+  "Orders, communications, forklifts, quality and reports: one Factory OS. The fee grows with connected departments, with no charge per operator or essential feature.",
+  "Comenzi, comunicări, stivuitor, calitate și rapoarte: un singur Factory OS. Tariful crește cu departamentele conectate, fără preț pentru fiecare operator sau funcție esențială."
+ ],
+ [
+  "La tua fabbrica. Tutto collegato.",
+  "Your factory. Everything connected.",
+  "Fabrica ta. Totul conectat."
+ ],
+ [
+  "Configurazione di riferimento: 4 reparti. Software operativo completo, senza moduli essenziali da sbloccare.",
+  "Reference configuration: 4 departments. Complete operational software with no essential modules to unlock.",
+  "Configurație de referință: 4 departamente. Software operațional complet, fără module esențiale de deblocat."
+ ],
+ [
+  "Da €250/mese + IVA per un reparto.",
+  "From €250/month + VAT for one department.",
+  "De la 250 €/lună + TVA pentru un departament."
+ ],
+ [
+  "Attivazione standard per 4 reparti: €690 + IVA. Hardware separato.",
+  "Standard setup for 4 departments: €690 + VAT. Hardware separate.",
+  "Activare standard pentru 4 departamente: 690 € + TVA. Hardware separat."
+ ],
+ [
+  "Commesse digitali",
+  "Digital work orders",
+  "Comenzi digitale"
+ ],
+ [
+  "Avanzamento produzione",
+  "Production progress",
+  "Progresul producției"
+ ],
+ [
+  "Comunicazioni tra reparti",
+  "Department communications",
+  "Comunicări între departamente"
+ ],
+ [
+  "Richieste muletto",
+  "Forklift requests",
+  "Cereri de stivuitor"
+ ],
+ [
+  "Gestione anomalie",
+  "Issue management",
+  "Gestionarea anomaliilor"
+ ],
+ [
+  "Report e statistiche standard",
+  "Standard reports and statistics",
+  "Rapoarte și statistici standard"
+ ],
+ [
+  "Avvio standard",
+  "Standard setup",
+  "Activare standard"
+ ],
+ [
+  "Configura i reparti della tua fabbrica.",
+  "Configure your factory departments.",
+  "Configurează departamentele fabricii tale."
+ ],
+ [
+  "Attivazione da definire sul progetto",
+  "Setup scoped for your project",
+  "Activare de stabilit pe proiect"
+ ],
+ [
+  "Pilota · 60 giorni",
+  "Pilot · 60 days",
+  "Pilot · 60 de zile"
+ ],
+ [
+  "Due reparti. Un flusso reale.",
+  "Two departments. One real workflow.",
+  "Două departamente. Un flux real."
+ ],
+ [
+  "€990 + IVA senza hardware e add-on",
+  "€990 + VAT excluding hardware and add-ons",
+  "990 € + TVA fără hardware și extraopțiuni"
+ ],
+ [
+  "Il pilota, senza conti nascosti.",
+  "The pilot, with transparent costs.",
+  "Pilotul, cu costuri transparente."
+ ],
+ [
+  "€290 di attivazione + 2 mensilità da €350 = €990 + IVA. Puoi usare dispositivi già disponibili, se compatibili.",
+  "€290 setup + 2 monthly payments of €350 = €990 + VAT. You can use existing devices if compatible.",
+  "290 € activare + 2 plăți lunare de 350 € = 990 € + TVA. Poți folosi dispozitivele existente, dacă sunt compatibile."
+ ],
+ [
+  "Se passi a 4 reparti, i €290 già pagati vengono riconosciuti sull’attivazione standard da €690: restano €400 + IVA. Canone, hardware e lavori aggiuntivi rimangono separati.",
+  "If you move to 4 departments, the €290 already paid is credited against the €690 standard setup: €400 + VAT remains. Subscription, hardware and additional work are separate.",
+  "Dacă treci la 4 departamente, cei 290 € deja plătiți se scad din activarea standard de 690 €: rămân 400 € + TVA. Abonamentul, hardware-ul și lucrările suplimentare sunt separate."
+ ],
+ [
+  "Proposta per configurazioni standard concordate. Avvio, durata di 60 giorni, pagamenti, uscita e prosecuzione si confermano nella proposta prima di iniziare.",
+  "Proposal for agreed standard configurations. Setup, the 60-day duration, payments, exit and continuation terms are confirmed in the proposal before starting.",
+  "Propunere pentru configurații standard convenite. Activarea, durata de 60 de zile, plățile, ieșirea și continuarea se confirmă în ofertă înainte de începere."
+ ],
+ [
+  "Il pilota collega 2 reparti.",
+  "The pilot connects 2 departments.",
+  "Pilotul conectează 2 departamente."
+ ],
+ [
+  "reparti · 2 mensilità",
+  "departments · 2 monthly payments",
+  "departamente · 2 plăți lunare"
+ ],
+ [
+  "Nessun obbligo di acquistare i nostri tablet. Valutiamo quelli che hai già. Più dispositivi nello stesso reparto non moltiplicano il canone software.",
+  "No obligation to buy our tablets. We assess your existing devices. Extra devices in one department do not multiply the software fee.",
+  "Nu ai obligația să cumperi tabletele noastre. Le evaluăm pe cele existente. Mai multe dispozitive în același departament nu multiplică abonamentul software."
+ ],
+ [
+  "Extra, solo se servono.",
+  "Extras, only when you need them.",
+  "Extraopțiuni, doar dacă sunt necesare."
+ ],
+ [
+  "Il sistema lavora anche senza questi extra. Sono automazioni e servizi specialistici: i prezzi “da” sono indicativi e richiedono conferma tecnica e commerciale.",
+  "The system works without these extras. They are specialist services and automations: starting prices are indicative and need technical and commercial confirmation.",
+  "Sistemul funcționează și fără aceste extraopțiuni. Sunt automatizări și servicii specializate: prețurile de pornire sunt orientative și necesită confirmare tehnică și comercială."
+ ],
+ [
+  "Integrazione ERP esterno",
+  "External ERP integration",
+  "Integrare ERP extern"
+ ],
+ [
+  "Preventivo una tantum; eventuale manutenzione ricorrente solo se concordata.",
+  "One-off quote; recurring maintenance only if agreed.",
+  "Ofertă unică; mentenanță recurentă doar dacă este convenită."
+ ],
+ [
+  "Connessione macchinari / PLC",
+  "Machine / PLC connection",
+  "Conectare utilaje / PLC"
+ ],
+ [
+  "Valutazione tecnica e progetto dedicato.",
+  "Technical assessment and a dedicated project.",
+  "Evaluare tehnică și proiect dedicat."
+ ],
+ [
+  "IL TUO PILOTA / 60 GIORNI",
+  "YOUR PILOT / 60 DAYS",
+  "PILOTUL TĂU / 60 DE ZILE"
+ ],
+ [
+  "Add-on facoltativi",
+  "Optional add-ons",
+  "Extraopțiuni facultative"
+ ],
+ [
+  "TOTALE MENSILE INDICATIVO",
+  "INDICATIVE MONTHLY TOTAL",
+  "TOTAL LUNAR ORIENTATIV"
+ ],
+ [
+  "Due mensilità nel pilota",
+  "Two monthly payments in the pilot",
+  "Două plăți lunare în pilot"
+ ],
+ [
+  "Attivazione pilota: €290. Credito riconosciuto in caso di passaggio alla configurazione standard da 4 reparti.",
+  "Pilot setup: €290. Credited when moving to the standard 4-department configuration.",
+  "Activare pilot: 290 €. Sumă dedusă la trecerea la configurația standard cu 4 departamente."
+ ],
+ [
+  "Avvio standard da €690 per 4 reparti. Per altri perimetri e sviluppi personalizzati, attivazione su preventivo.",
+  "Standard setup from €690 for 4 departments. Other scopes and custom development require a setup quote.",
+  "Activare standard de la 690 € pentru 4 departamente. Alte configurații și dezvoltări personalizate necesită ofertă de activare."
+ ],
+ [
+  "Totale pilota · 60 giorni",
+  "Pilot total · 60 days",
+  "Total pilot · 60 de zile"
+ ],
+ [
+  "Include attivazione, 2 mensilità e hardware selezionato.",
+  "Includes setup, 2 monthly payments and selected hardware.",
+  "Include activarea, 2 plăți lunare și hardware-ul selectat."
+ ],
+ [
+  "Canone mensile separato.",
+  "Monthly subscription separate.",
+  "Abonament lunar separat."
+ ],
+ [
+  "ERP e/o macchinari selezionati: costi da aggiungere dopo preventivo, esclusi dai totali numerici.",
+  "ERP and/or machines selected: quoted costs will be added separately and are excluded from numeric totals.",
+  "ERP și/sau utilaje selectate: costurile se adaugă după ofertare și sunt excluse din totalurile numerice."
+ ],
+ [
+  "Richiedi questa formula",
+  "Request this option",
+  "Solicită această variantă"
+ ],
+ [
+  "Nessun pagamento online in questa pagina. Ricevi una proposta con disponibilità, perimetro, scadenze dei pagamenti e condizioni prima di confermare.",
+  "No online payment on this page. You receive a proposal with availability, scope, payment dates and terms before confirming.",
+  "Nu se fac plăți online pe această pagină. Primești o ofertă cu disponibilitatea, domeniul, scadențele și condițiile înainte de confirmare."
+ ],
+ [
+  "Tutto quello che è incluso nel Factory OS",
+  "Everything included in Factory OS",
+  "Tot ce include Factory OS"
+ ],
+ [
+  "Configurare fasi, campi e controlli già previsti fa parte del sistema. Nuovi sviluppi, integrazioni e automazioni specialistiche si valutano a parte. Assistenza, hosting, backup, aggiornamenti e formati di esportazione vengono specificati nella proposta, senza promettere personalizzazioni illimitate.",
+  "Configuring supported stages, fields and checks is part of the system. New development, integrations and specialist automation are assessed separately. Support, hosting, backup, updates and export formats are specified in the proposal; customisation is not unlimited.",
+  "Configurarea etapelor, câmpurilor și verificărilor prevăzute face parte din sistem. Dezvoltările noi, integrările și automatizările specializate se evaluează separat. Asistența, găzduirea, backup-ul, actualizările și formatele de export sunt precizate în ofertă; personalizările nu sunt nelimitate."
+ ],
+ [
+  "Listino completo e condizioni di avvio",
+  "Full pricing and setup terms",
+  "Lista completă de prețuri și condițiile de activare"
+ ],
+ [
+  "Canone mensile Factory OS + IVA · funzioni operative incluse",
+  "Monthly Factory OS fee + VAT · operational features included",
+  "Abonament lunar Factory OS + TVA · funcții operaționale incluse"
+ ],
+ [
+  "Pilota · 2 reparti / 60 giorni",
+  "Pilot · 2 departments / 60 days",
+  "Pilot · 2 departamente / 60 de zile"
+ ],
+ [
+  "€290 + 2 × €350 = €990 + IVA",
+  "€290 + 2 × €350 = €990 + VAT",
+  "290 € + 2 × 350 € = 990 € + TVA"
+ ],
+ [
+  "Avvio standard · 4 reparti",
+  "Standard setup · 4 departments",
+  "Activare standard · 4 departamente"
+ ],
+ [
+  "€690 + IVA una tantum",
+  "€690 + VAT one-off",
+  "690 € + TVA o singură dată"
+ ],
+ [
+  "Dopo il pilota, verso 4 reparti",
+  "After the pilot, moving to 4 departments",
+  "După pilot, trecerea la 4 departamente"
+ ],
+ [
+  "€400 + IVA di attivazione residua",
+  "€400 + VAT remaining setup fee",
+  "400 € + TVA activare rămasă"
+ ],
+ [
+  "Altre configurazioni e progetti custom",
+  "Other configurations and custom projects",
+  "Alte configurații și proiecte personalizate"
+ ],
+ [
+  "I €990 del pilota escludono hardware, add-on e integrazioni. I €290 già versati valgono come credito sull’attivazione standard da €690. Importi proposti per configurazioni standard da confermare; durata, assistenza, utilizzo tecnico e condizioni di uscita vengono definiti prima dell’avvio.",
+  "The €990 pilot excludes hardware, add-ons and integrations. The €290 already paid is credited against the €690 standard setup. Proposed prices for standard configurations need confirmation; duration, support, technical usage and exit terms are agreed before starting.",
+  "Cei 990 € ai pilotului exclud hardware-ul, extraopțiunile și integrările. Cei 290 € deja plătiți se scad din activarea standard de 690 €. Sumele propuse pentru configurații standard se confirmă; durata, asistența, utilizarea tehnică și condițiile de ieșire se stabilesc înainte de începere."
+ ],
+ [
+  "Un sistema operativo completo, con un canone per reparto.",
+  "A complete operating system, billed per department.",
+  "Un sistem operațional complet, cu abonament pe departament."
+ ],
+ [
+  "Gestione base del magazzino",
+  "Basic warehouse management",
+  "Gestionare de bază a depozitului"
+ ],
+ [
+  "Esportazione dei dati nei formati concordati",
+  "Data export in agreed formats",
+  "Exportul datelor în formatele convenite"
+ ],
+ [
+  "Assistenza ordinaria e aggiornamenti di sicurezza",
+  "Routine support and security updates",
+  "Asistență obișnuită și actualizări de securitate"
+ ],
+ [
+  "AI per ordini e documenti",
+  "AI for orders and documents",
+  "AI pentru comenzi și documente"
+ ],
+ [
+  "Acquisizione automatica: volumi, riconoscimento e servizi inclusi da definire.",
+  "Automatic capture: volumes, recognition and included services to be agreed.",
+  "Preluare automată: volumele, recunoașterea și serviciile incluse se stabilesc."
+ ],
+ [
+  "Analytics predittivi avanzati",
+  "Advanced predictive analytics",
+  "Analize predictive avansate"
+ ],
+ [
+  "Analisi specialistiche oltre ai report e alle statistiche standard già inclusi.",
+  "Specialist analysis beyond the standard reports and statistics already included.",
+  "Analize specializate în plus față de rapoartele și statisticile standard deja incluse."
+ ],
+ [
+  "Manutenzione macchinari",
+  "Machine maintenance",
+  "Mentenanța utilajelor"
+ ],
+ [
+  "Pianificazione e gestione dedicata della manutenzione delle attrezzature.",
+  "Dedicated planning and management of equipment maintenance.",
+  "Planificare și gestionare dedicată a mentenanței echipamentelor."
+ ],
+ [
+  "Portale clienti e fornitori",
+  "Customer and supplier portal",
+  "Portal pentru clienți și furnizori"
+ ],
+ [
+  "Accessi e processi esterni da progettare con la tua azienda.",
+  "External access and processes designed with your business.",
+  "Accese și procese externe proiectate cu firma ta."
+ ],
+ [
+  "Supporto prioritario dedicato",
+  "Dedicated priority support",
+  "Asistență prioritară dedicată"
+ ],
+ [
+  "Copertura e tempi di risposta specifici, concordati nella proposta.",
+  "Specific coverage and response times agreed in the proposal.",
+  "Acoperire și timpi de răspuns specifici, conveniți în ofertă."
+ ],
+ [
+  "Formula",
+  "Option",
+  "Variantă"
+ ],
+ [
+  "Pilota 60 giorni · 2 reparti",
+  "60-day pilot · 2 departments",
+  "Pilot 60 de zile · 2 departamente"
+ ],
+ [
+  "Software completo mensile",
+  "Complete software per month",
+  "Software complet lunar"
+ ],
+ [
+  "Totale mensile indicativo",
+  "Indicative monthly total",
+  "Total lunar orientativ"
+ ],
+ [
+  "Totale pilota con hardware selezionato",
+  "Pilot total with selected hardware",
+  "Total pilot cu hardware-ul selectat"
+ ],
+ [
+  "Passaggio a 4 reparti: attivazione residua €400 + IVA, con credito di €290 già versati.",
+  "Move to 4 departments: remaining setup €400 + VAT, after crediting €290 already paid.",
+  "Trecere la 4 departamente: activare rămasă 400 € + TVA, după deducerea celor 290 € deja plătiți."
+ ],
+ [
+  "Integrazione ERP esterno: preventivo una tantum",
+  "External ERP integration: one-off quote",
+  "Integrare ERP extern: ofertă unică"
+ ],
+ [
+  "Connessione macchinari / PLC: preventivo personalizzato",
+  "Machine / PLC connection: custom quote",
+  "Conectare utilaje / PLC: ofertă personalizată"
+ ],
+ [
+  "Proposta indicativa da confermare. Add-on da validare per costi, volumi e servizi ricorrenti. Installazione, cablaggio, sviluppi nuovi e integrazioni non sono inclusi nei totali numerici.",
+  "Indicative proposal subject to confirmation. Add-on costs, volumes and recurring services need validation. Installation, cabling, new development and integrations are excluded from numeric totals.",
+  "Propunere orientativă, de confirmat. Costurile, volumele și serviciile recurente ale extraopțiunilor necesită validare. Instalarea, cablarea, dezvoltările noi și integrările sunt excluse din totalurile numerice."
+ ],
+ [
+  "Attivazione standard per 4 reparti: €1.250 + IVA. Hardware separato.",
+  "Standard setup for 4 departments: €1,250 + VAT. Hardware separate.",
+  "Activare standard pentru 4 departamente: 1.250 € + TVA. Hardware separat."
+ ],
+ [
+  "Alla firma",
+  "At signing",
+  "La semnare"
+ ],
+ [
+  "Al collaudo concordato",
+  "At the agreed acceptance test",
+  "La testul de acceptanță convenit"
+ ],
+ [
+  "Se passi a 4 reparti, i €290 già pagati vengono riconosciuti sull’attivazione standard da €1.250: restano €960 + IVA. Canone, hardware e lavori aggiuntivi rimangono separati.",
+  "If you move to 4 departments, the €290 already paid is credited against the €1,250 standard setup: €960 + VAT remains. Subscription, hardware and additional work are separate.",
+  "Dacă treci la 4 departamente, cei 290 € deja plătiți se scad din activarea standard de 1.250 €: rămân 960 € + TVA. Abonamentul, hardware-ul și lucrările suplimentare sunt separate."
+ ],
+ [
+  "Dopo il pilota: €335 + IVA alla firma del passaggio e €625 + IVA al collaudo concordato.",
+  "After the pilot: €335 + VAT at the upgrade signing and €625 + VAT at the agreed acceptance test.",
+  "După pilot: 335 € + TVA la semnarea trecerii și 625 € + TVA la testul de acceptanță convenit."
+ ],
+ [
+  "Avvio standard da €1.250 per 4 reparti. Per altri perimetri e sviluppi personalizzati, attivazione su preventivo.",
+  "Standard setup from €1,250 for 4 departments. Other scopes and custom development require a setup quote.",
+  "Activare standard de la 1.250 € pentru 4 departamente. Alte configurații și dezvoltări personalizate necesită ofertă de activare."
+ ],
+ [
+  "€1.250 + IVA una tantum",
+  "€1,250 + VAT one-off",
+  "1.250 € + TVA o singură dată"
+ ],
+ [
+  "€960 + IVA di attivazione residua",
+  "€960 + VAT remaining setup fee",
+  "960 € + TVA activare rămasă"
+ ],
+ [
+  "I €990 del pilota escludono hardware, add-on e integrazioni. I €290 già versati valgono come credito sull’attivazione standard da €1.250. Importi proposti per configurazioni standard da confermare; durata, assistenza, utilizzo tecnico e condizioni di uscita vengono definiti prima dell’avvio.",
+  "The €990 pilot excludes hardware, add-ons and integrations. The €290 already paid is credited against the €1,250 standard setup. Proposed prices for standard configurations need confirmation; duration, support, technical usage and exit terms are agreed before starting.",
+  "Cei 990 € ai pilotului exclud hardware-ul, extraopțiunile și integrările. Cei 290 € deja plătiți se scad din activarea standard de 1.250 €. Sumele propuse pentru configurații standard se confirmă; durata, asistența, utilizarea tehnică și condițiile de ieșire se stabilesc înainte de începere."
+ ],
+ [
+  "Passaggio a 4 reparti: attivazione residua €960 + IVA, con credito di €290 già versati.",
+  "Move to 4 departments: remaining setup €960 + VAT, after crediting €290 already paid.",
+  "Trecere la 4 departamente: activare rămasă 960 € + TVA, după deducerea celor 290 € deja plătiți."
+ ],
+ [
+  "Il progetto riguarda il flusso digitale tra persone, reparti e responsabili. Il collegamento diretto o il controllo dei macchinari non rientra nell’offerta attuale.",
+  "The project covers the digital workflow between people, departments and supervisors. Direct machine connections or control are outside the current offer.",
+  "Proiectul acoperă fluxul digital dintre persoane, departamente și responsabili. Conectarea directă sau controlul utilajelor nu face parte din oferta actuală."
+ ],
+ [
+  "AI non ancora attivabile",
+  "AI not yet available to activate",
+  "AI nu poate fi activată încă"
+ ],
+ [
+  "Possibile estensione futura. L’acquisizione automatica con AI non è ancora attivabile e non viene aggiunta al preventivo.",
+  "Possible future extension. Automatic AI intake cannot be activated yet and is not added to the quote.",
+  "Posibilă extensie viitoare. Preluarea automată cu AI nu poate fi activată încă și nu este adăugată în ofertă."
+ ],
+ [
+  "ERP selezionato: costo da aggiungere dopo preventivo, escluso dai totali numerici.",
+  "ERP selected: its quoted cost will be added separately and is excluded from numeric totals.",
+  "ERP selectat: costul se adaugă după ofertare și este exclus din totalurile numerice."
+ ],
+ [
+  "Email e foto mostrano solo esempi guidati. L’acquisizione automatica con AI non è ancora attivabile.",
+  "Email and photo modes only show guided examples. Automatic AI intake cannot be activated yet.",
+  "Emailul și fotografia arată doar exemple ghidate. Preluarea automată cu AI nu poate fi activată încă."
+ ],
+ [
+  "Prova dimostrativa: nessun ordine, messaggio o dato viene inviato a sistemi esterni. I collegamenti ERP sono da valutare nel progetto. L’acquisizione AI degli ordini non è ancora attivabile. Prezzi e funzioni reali vengono concordati nella proposta.",
+  "Demonstration: no orders, messages or data are sent to external systems. ERP connections are assessed for the project. AI order intake cannot be activated yet. Actual prices and features are agreed in the proposal.",
+  "Probă demonstrativă: comenzile, mesajele și datele nu sunt trimise sistemelor externe. Conexiunile ERP se evaluează în proiect. Preluarea comenzilor cu AI nu poate fi activată încă. Prețurile și funcționalitățile reale se stabilesc în ofertă."
+ ],
+ [
+  "La mappa segue la commessa. Scorri di lato per esplorare.",
+  "The map follows the order. Swipe sideways to explore.",
+  "Harta urmărește comanda. Glisează lateral pentru a explora."
+ ],
+ [
+  "Mappa dei reparti, scorrimento orizzontale",
+  "Department map, horizontal scrolling",
+  "Harta departamentelor, derulare orizontală"
+ ],
+ [
+  "Come vuoi inviarci la richiesta?",
+  "How would you like to send your enquiry?",
+  "Cum vrei să ne trimiți cererea?"
+ ],
+ [
+  "Invia il modulo e ricevi la nostra risposta via email.",
+  "Send the form and receive our reply by email.",
+  "Trimite formularul și primește răspunsul nostru prin email."
+ ],
+ [
+  "Apriamo WhatsApp con i dati e la proposta già compilati. Per recapitarli allo studio, premi Invia in WhatsApp.",
+  "We open WhatsApp with your details and proposal filled in. Press Send in WhatsApp to deliver them to the studio.",
+  "Deschidem WhatsApp cu datele și propunerea deja completate. Apasă Trimite în WhatsApp pentru a le transmite studioului."
+ ],
+ [
+  "Email (facoltativa)",
+  "Email (optional)",
+  "Email (opțional)"
+ ],
+ [
+  "La richiesta è pronta. In WhatsApp, premi Invia per recapitarla allo studio.",
+  "Your enquiry is ready. Press Send in WhatsApp to deliver it to the studio.",
+  "Cererea este pregătită. Apasă Trimite în WhatsApp pentru a o transmite studioului."
+ ],
+ [
+  "Apri WhatsApp con la richiesta",
+  "Open WhatsApp with your enquiry",
+  "Deschide WhatsApp cu cererea"
+ ],
+ [
+  "Per WhatsApp il messaggio è troppo lungo. Riducilo oppure scegli email.",
+  "This message is too long for WhatsApp. Shorten it or choose email.",
+  "Mesajul este prea lung pentru WhatsApp. Scurtează-l sau alege emailul."
+ ],
+ [
+  "Controlla il nome, l’email se inserita e il consenso alla privacy.",
+  "Check your name, email if provided, and privacy consent.",
+  "Verifică numele, emailul dacă l-ai completat și acordul de confidențialitate."
+ ],
+ [
+  "Apri la tua app email",
+  "Open your email app",
+  "Deschide aplicația de email"
+ ],
+ [
+  "Passa a WhatsApp",
+  "Switch to WhatsApp",
+  "Treci la WhatsApp"
+ ],
+ [
+  "Invia la richiesta via email",
+  "Send your enquiry by email",
+  "Trimite cererea prin email"
+ ],
+ [
+  "Richiesta dal sito RE: Flaxel",
+  "Enquiry from the RE: Flaxel website",
+  "Cerere de pe site-ul RE: Flaxel"
+ ],
+ [
+  "Piano software",
+  "Software plan",
+  "Plan software"
+ ],
+ [
+  "Operatori",
+  "Operators",
+  "Operatori"
  ]
 ]

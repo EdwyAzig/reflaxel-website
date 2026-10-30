@@ -8,6 +8,7 @@ import { ReducedMotionProvider } from '@/hooks/useReducedMotion';
 import { getLocale } from '@/i18n/core';
 
 const SoftwarePage = lazy(() => import('@/pages/SoftwarePage').then((m) => ({ default: m.SoftwarePage })));
+const FactoryPage = lazy(() => import('@/pages/FactoryPage').then((m) => ({ default: m.FactoryPage })));
 const FeaturesPage = lazy(() => import('@/pages/FeaturesPage').then((m) => ({ default: m.FeaturesPage })));
 const DemoPage = lazy(() => import('@/pages/DemoPage').then((m) => ({ default: m.DemoPage })));
 const PricingPage = lazy(() => import('@/pages/PricingPage').then((m) => ({ default: m.PricingPage })));
@@ -48,6 +49,7 @@ export function App() {
                 <Route index element={<LandingPage />} />
                 <Route path="chi-siamo" element={<Suspense fallback={<PageLoader />}><AboutPage /></Suspense>} />
                 <Route path="software" element={<Suspense fallback={<PageLoader />}><SoftwarePage /></Suspense>} />
+                <Route path="fabbriche" element={<Suspense fallback={<PageLoader />}><FactoryPage /></Suspense>} />
                 <Route
                   path="features"
                   element={<Suspense fallback={<PageLoader />}><FeaturesPage /></Suspense>}

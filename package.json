@@ -19,6 +19,10 @@
     "test:portal-build": "node scripts/test-portal-build.mjs",
     "test:release": "node scripts/check-release.mjs",
     "test:contact": "node scripts/test-contact-delivery.mjs",
+    "test:contact-channels": "node scripts/test-contact-channels.mjs",
+    "typecheck:contact": "tsc --noEmit -p tsconfig.contact.json",
+    "test:factory": "node scripts/test-factory.mjs",
+    "typecheck:factory": "tsc --noEmit -p tsconfig.factory.json",
     "test:i18n": "node scripts/check-translations.mjs && node scripts/test-i18n.mjs",
     "audit:publish": "node scripts/audit-publish.mjs"
   },

@@ -1,3 +1,9 @@
+import '@/styles/factory-contact.css';
+import '@/styles/contact-channels.css';
+import { Mail, MessageCircle } from 'lucide-react';
+import { company } from '@/data/company';
+import { validContactRequest, contactWhatsAppUrl, contactEmailUrl, type ContactChannel } from '@/services/contactChannels';
+import { factorySelectionSummary, type FactorySelection } from '@/data/factoryPricing';
 // i18n: explicit source copy
 import { translate as tr, getLocale } from '@/i18n/core';
 import { useLocalPromotion } from '@/management/useLocalPromotion';
@@ -11,6 +17,7 @@ import { useContent } from '@/hooks/useContent';
 import { submitContact, type ContactFormData } from '@/services/contact';
 
 interface ContactFormProps {
+  factorySelection?: FactorySelection;
   defaultPackage?: string;
   defaultService?: string;
   defaultProgram?: string;
@@ -32,7 +39,7 @@ interface ContactFormProps {
   dark?: boolean;
 }
 
-export function ContactForm({ defaultPackage = 'undecided', defaultService = 'undecided', defaultProgram = 'referral', marketingSelection, websiteSelection, leadContext }: ContactFormProps) {
+export function ContactForm({ defaultPackage = 'undecided', defaultService = 'undecided', defaultProgram = 'referral', marketingSelection, websiteSelection, factorySelection, leadContext }: ContactFormProps) {
   const t = useContent();
   const inputClass = 'form-input';
   const labelClass = 'text-slate-700';
@@ -58,16 +65,22 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
   useEffect(() => { setForm(previous => ({...previous, service: defaultService, package: defaultPackage})); }, [defaultService, defaultPackage]);
   const confirmedWebsiteClients=useLocalPromotion();
   const [deliveryMode,setDeliveryMode]=useState<'local'|'sent'>('local');
+  const [channel,setChannel]=useState<ContactChannel>('email');
+  const [whatsAppDraft,setWhatsAppDraft]=useState('');
   const selectedWebsite = form.service === 'sites' ? websiteSelection : undefined;
   const selectedWebsiteQuote = selectedWebsite ? websiteQuote(selectedWebsite,confirmedWebsiteClients) : undefined;
   const selectedMarketing = form.service === 'marketing' ? marketingSelection : undefined;
-  const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
-  const [errorKind, setErrorKind] = useState<'validation' | 'delivery' | null>(null);
+  const selectedFactory = form.service === 'factory' ? factorySelection : undefined;
+  const [status, setStatus] = useState<'idle' | 'success' | 'error' | 'prepared'>('idle');
+  const [errorKind, setErrorKind] = useState<'validation' | 'delivery' | 'length' | null>(null);
   const [loading, setLoading] = useState(false);
+
+  useEffect(()=>{setStatus(previous=>previous==='prepared'?'idle':previous);},[form]);
+  const buildPayload=():ContactFormData => ({...form, ...baseContext, preferredChannel:channel, message: [form.message,selectedFactory ? factorySelectionSummary(selectedFactory) : undefined].filter(Boolean).join('\n\n'), locale:getLocale(), websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!form.name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim()) || !form.privacy) {
+    if (!validContactRequest(form,channel)) {
       setErrorKind('validation');
       setStatus('error');
       return;
@@ -78,9 +91,13 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
       setStatus('success');
       return;
     }
+    if(channel==='whatsapp'){
+      try{const url=contactWhatsAppUrl(buildPayload());setWhatsAppDraft(url);window.open(url,'_blank','noopener,noreferrer');setErrorKind(null);setStatus('prepared');}catch{setErrorKind('length');setStatus('error');}
+      return;
+    }
     setLoading(true);
     try {
-      const delivery=await submitContact({...form, ...baseContext, locale:getLocale(), websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
+      const delivery=await submitContact(buildPayload());
       setDeliveryMode(delivery.mode);
       setErrorKind(null);
       setStatus('success');
@@ -113,7 +130,8 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
   });
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+    <form onSubmit={handleSubmit} className="contact-request-form space-y-4" noValidate>
+      <fieldset className="contact-channel"><legend>{tr('Come vuoi inviarci la richiesta?')}</legend><div className="contact-channel-options"><label className={channel==='email'?'is-selected':''}><input type="radio" name="contact-channel" value="email" checked={channel==='email'} onChange={()=>{setChannel('email');setStatus('idle');}}/><Mail size={19}/><span><strong>{tr('Email')}</strong><small>{company.contact.email}</small></span></label><label className={'is-whatsapp '+(channel==='whatsapp'?'is-selected':'')}><input type="radio" name="contact-channel" value="whatsapp" checked={channel==='whatsapp'} onChange={()=>{setChannel('whatsapp');setStatus('idle');}}/><MessageCircle size={19}/><span><strong>{'WhatsApp'}</strong><small>+39 {company.contact.phoneDisplay}</small></span></label></div><p className="contact-channel-note">{channel==='email'?tr('Invia il modulo e ricevi la nostra risposta via email.'):tr('Apriamo WhatsApp con i dati e la proposta già compilati. Per recapitarli allo studio, premi Invia in WhatsApp.')}</p></fieldset>
       <input
         type="text"
         tabIndex={-1}
@@ -130,8 +148,8 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
         <FormField {...field(t.contact.company, 'company')} labelClass={labelClass}>
           <input id="company" type="text" value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} className={inputClass} />
         </FormField>
-        <FormField {...field(t.contact.email, 'email', true)} labelClass={labelClass}>
-          <input id="email" type="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className={inputClass} />
+        <FormField {...field(channel==='whatsapp'?tr('Email (facoltativa)'):t.contact.email, 'email', channel==='email')} labelClass={labelClass}>
+          <input id="email" type="email" required={channel==='email'} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className={inputClass} />
         </FormField>
         <FormField {...field(t.contact.phone, 'phone')} labelClass={labelClass}>
           <input id="phone" type="tel" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} className={inputClass} />
@@ -144,12 +162,14 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
           <option value="sites">{tr("Un sito web")}</option>
           <option value="marketing">{tr("Marketing e comunicazione")}</option>
           <option value="software">{tr("Software e gestionale")}</option>
+          <option value="factory">{tr('Fabbriche e produzione')}</option>
           <option value="custom">{tr("Una piattaforma su misura")}</option>
           <option value="ecosystem">{tr("Un progetto completo")}</option>
           <option value="growth">{tr("Growth Hub: referral, affiliati e partner")}</option>
         </select>
       </FormField>
       </>}
+      {selectedFactory && <div className="factory-contact-summary"><strong>{tr('La configurazione che vuoi approfondire')}</strong><pre>{factorySelectionSummary(selectedFactory)}</pre></div>}
       {form.service === 'growth' && <FormField {...field(tr("Il tuo percorso nel Growth Hub"), 'program')} labelClass={labelClass}><select id="program" value={form.program} onChange={event=>setForm({...form,program:event.target.value})} className={inputClass}>{partnerPrograms.map(item=><option key={item.id} value={item.id}>{programNames[item.id]} — {item.metric}</option>)}</select></FormField>}
       {form.service === 'software' && (
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -180,15 +200,17 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
         </span>
       </label>
       {status === 'success' && <p className="text-sm text-emerald-700 font-medium" role="status">{deliveryMode==='local'?tr("Richiesta salvata nel gestionale di questo browser. Non è ancora stata inviata allo studio."):t.contact.success}</p>}
+      {status==='prepared'&&<div className="contact-channel-prepared" role="status"><p>{tr('La richiesta è pronta. In WhatsApp, premi Invia per recapitarla allo studio.')}</p><a href={whatsAppDraft} target="_blank" rel="noopener noreferrer">{tr('Apri WhatsApp con la richiesta')}</a></div>}
       {status === 'error' && (
         <p className="text-sm text-red-600 font-medium" role="alert">
           {errorKind === 'delivery'
             ? tr("Invio non riuscito. Riprova tra poco oppure scrivici via email.")
-            : t.contact.error}
+            : errorKind==='length'?tr('Per WhatsApp il messaggio è troppo lungo. Riducilo oppure scegli email.'):channel==='whatsapp'?tr('Controlla il nome, l’email se inserita e il consenso alla privacy.'):t.contact.error}
+          {errorKind==='delivery'&&<span className="contact-delivery-fallback"><a href={contactEmailUrl(buildPayload())}>{tr('Apri la tua app email')}</a><button type="button" onClick={()=>{setChannel('whatsapp');setStatus('idle');}}>{tr('Passa a WhatsApp')}</button></span>}
         </p>
       )}
-      <Button type="submit" size="lg" disabled={loading} className="w-full sm:w-auto" data-lexy-watch="contact-submit">
-        {loading ? tr("Invio...") : defaultService === 'growth' ? tr("Invia la candidatura") : t.contact.submit}
+      <Button type="submit" size="lg" disabled={loading} className={'contact-submit w-full sm:w-auto '+(channel==='whatsapp'?'is-whatsapp':'')} data-lexy-watch="contact-submit">
+        {channel==='whatsapp'?<MessageCircle size={18}/>:<Mail size={18}/>} {loading ? tr("Invio...") : channel==='whatsapp'?tr('Apri WhatsApp con la richiesta'):tr('Invia la richiesta via email')}
       </Button>
     </form>
   );

@@ -1,6 +1,7 @@
 import type { Handler } from '@netlify/functions';
 
 type ContactPayload = {
+  preferredChannel?: 'email'|'whatsapp';
   name: string;
   company?: string;
   email: string;
@@ -93,6 +94,7 @@ export const handler: Handler = async (event) => {
   const growthProgram = payload.service === 'growth' ? payload.program : undefined;
 
   const leadLines = [
+    payload.preferredChannel ? `Canale preferito: ${payload.preferredChannel}` : null,
     `Nome: ${name}`,
     `Email: ${email}`,
     payload.company ? `Azienda: ${payload.company}` : null,

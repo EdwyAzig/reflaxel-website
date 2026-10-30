@@ -1,0 +1,5 @@
+{
+ "extends":"./tsconfig.json",
+ "include":["src/components/factory/**/*.tsx","src/data/factoryPricing.ts","src/data/factorySimulation.ts","src/pages/FactoryPage.tsx","src/vite-env.d.ts"],
+ "exclude":[]
+}

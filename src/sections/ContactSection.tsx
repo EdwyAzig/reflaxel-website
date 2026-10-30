@@ -1,3 +1,4 @@
+import { parseFactorySelection } from '@/data/factoryPricing';
 // i18n: explicit source copy
 import { translate as tr, localizeHref } from '@/i18n/core';
 import { parseWebsiteSelection } from '@/data/websiteOffers';
@@ -120,7 +121,7 @@ export function ContactSection() {
           <div className="lg:col-span-3">
             <ScrollReveal delay={0.1}>
               <div className="card-premium p-6 sm:p-8">
-                <ContactForm websiteSelection={parseWebsiteSelection(params)} marketingSelection={parseMarketingSelection(params)} defaultService={defaultService} defaultPackage={defaultPackage} leadContext={leadContext} />
+                <ContactForm factorySelection={parseFactorySelection(params)} websiteSelection={parseWebsiteSelection(params)} marketingSelection={parseMarketingSelection(params)} defaultService={defaultService} defaultPackage={defaultPackage} leadContext={leadContext} />
               </div>
             </ScrollReveal>
           </div>

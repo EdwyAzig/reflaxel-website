@@ -9,6 +9,7 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 const links = [
   { href: '/idee-realta', label: tr("Idee → realtà") }, { href: '/siti-web', label: tr("Siti web") },
   { href: '/marketing', label: 'Marketing' }, { href: '/software', label: 'Software' },
+  { href: '/fabbriche', label: tr('Fabbriche') },
   { href: '/partners', label: 'Growth Hub ↗' },
   { href: '/chi-siamo', label: tr('Chi siamo') },
 ];
