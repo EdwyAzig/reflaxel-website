@@ -20428,5 +20428,705 @@
   "Operatori",
   "Operators",
   "Operatori"
+ ],
+ [
+  "Il cliente",
+  "The customer",
+  "Clientul"
+ ],
+ [
+  "Un menù che invita a scegliere.",
+  "A menu made for choosing.",
+  "Un meniu care te invită să alegi."
+ ],
+ [
+  "Foto, varianti, ingredienti e abbinamenti. Il cliente compone il suo ordine dal telefono.",
+  "Photos, options, ingredients and meal combinations. Customers build their order on their phone.",
+  "Fotografii, variante, ingrediente și combinații. Clientul își compune comanda de pe telefon."
+ ],
+ [
+  "Menù cliente REBITES con prodotti, fotografie e categorie",
+  "REBITES customer menu with products, photos and categories",
+  "Meniu REBITES pentru clienți, cu produse, fotografii și categorii"
+ ],
+ [
+  "La cucina",
+  "The kitchen",
+  "Bucătăria"
+ ],
+ [
+  "Ogni comanda, al suo posto.",
+  "Every order in its place.",
+  "Fiecare comandă, la locul ei."
+ ],
+ [
+  "Nuovi, in preparazione e pronti. Quantità e note leggibili, anche dal telefono.",
+  "New, preparing and ready. Clear quantities and notes, even on a phone.",
+  "Noi, în pregătire și gata. Cantități și note lizibile, inclusiv pe telefon."
+ ],
+ [
+  "Coda REBITES con ordini nuovi, in preparazione e pronti",
+  "REBITES queue with new, preparing and ready orders",
+  "Coadă REBITES cu comenzi noi, în pregătire și gata"
+ ],
+ [
+  "Il gestore",
+  "The owner",
+  "Administratorul"
+ ],
+ [
+  "Il tuo locale. Le tue scelte.",
+  "Your restaurant. Your choices.",
+  "Localul tău. Alegerile tale."
+ ],
+ [
+  "Modifica prodotti, prezzi e disponibilità. Il sito usa lo stesso catalogo della gestione.",
+  "Edit products, prices and availability. The website uses the same catalogue as your management system.",
+  "Modifică produsele, prețurile și disponibilitatea. Site-ul folosește același catalog ca sistemul de gestiune."
+ ],
+ [
+  "Gestione REBITES del catalogo, dei prezzi e della disponibilità",
+  "REBITES catalogue, price and availability management",
+  "Gestiune REBITES pentru catalog, prețuri și disponibilitate"
+ ],
+ [
+  "Menù",
+  "Menu",
+  "Meniu"
+ ],
+ [
+  "Il menù cambia con te.",
+  "Your menu changes with you.",
+  "Meniul se schimbă odată cu tine."
+ ],
+ [
+  "Parti dai prodotti, aggiungi le tue foto e scegli formati, extra e abbinamenti. Una bevanda esaurita si aggiorna anche nei menù combinati.",
+  "Start with your products, add photos and choose sizes, extras and combinations. Sold-out drinks are updated in meal deals too.",
+  "Pornește de la produse, adaugă fotografii și alege mărimi, extra și combinații. O băutură epuizată se actualizează și în meniurile combinate."
+ ],
+ [
+  "Prodotti e menù componibili",
+  "Products and configurable meals",
+  "Produse și meniuri configurabile"
+ ],
+ [
+  "Varianti, ingredienti e allergeni",
+  "Options, ingredients and allergens",
+  "Variante, ingrediente și alergeni"
+ ],
+ [
+  "Prezzi e disponibilità nello stesso posto",
+  "Prices and availability in one place",
+  "Prețuri și disponibilitate în același loc"
+ ],
+ [
+  "Dal primo ordine al ritiro.",
+  "From the first order to collection.",
+  "De la prima comandă până la ridicare."
+ ],
+ [
+  "Il cliente conferma dal sito del locale. La comanda arriva nella stessa gestione: accetti, prepari e segni pronta, con pagamento e preparazione tenuti separati.",
+  "Customers confirm on your website. The order reaches your management system: accept it, prepare it and mark it ready. Payment and preparation stay separate.",
+  "Clientul confirmă pe site-ul localului. Comanda ajunge în același sistem: o accepți, o pregătești și o marchezi gata. Plata și pregătirea rămân separate."
+ ],
+ [
+  "Coda compatta sul telefono",
+  "A compact queue on your phone",
+  "Coadă compactă pe telefon"
+ ],
+ [
+  "Note e richiami sugli ordini in attesa",
+  "Notes and reminders for waiting orders",
+  "Note și atenționări pentru comenzile în așteptare"
+ ],
+ [
+  "Preparazione per quantità e confezionamento facoltativi",
+  "Optional batch preparation and packing",
+  "Pregătire pe cantități și ambalare opționale"
+ ],
+ [
+  "Il locale",
+  "The restaurant",
+  "Localul"
+ ],
+ [
+  "Si riconosce che è tuo.",
+  "Clearly yours.",
+  "Se vede că este al tău."
+ ],
+ [
+  "Nome, logo, colori, contatti e orari appartengono al tuo locale. La tua identità segue il cliente dal menù al ritiro.",
+  "Your name, logo, colours, contact details and opening hours. Your identity follows customers from the menu to collection.",
+  "Numele, sigla, culorile, contactele și programul aparțin localului tău. Identitatea ta însoțește clientul de la meniu până la ridicare."
+ ],
+ [
+  "Logo, immagini e colore del locale",
+  "Your logo, images and colours",
+  "Sigla, imaginile și culoarea localului"
+ ],
+ [
+  "Turni, eccezioni e chiusure",
+  "Opening times, exceptions and closures",
+  "Intervale orare, excepții și închideri"
+ ],
+ [
+  "Contatti e istruzioni per il ritiro",
+  "Contact details and collection instructions",
+  "Contacte și instrucțiuni de ridicare"
+ ],
+ [
+  "Pagamenti",
+  "Payments",
+  "Plăți"
+ ],
+ [
+  "Scegli come farti pagare.",
+  "Choose how to get paid.",
+  "Alege cum încasezi."
+ ],
+ [
+  "Confronta i fornitori e configura il collegamento dalla gestione. Carta e wallet dipendono dal servizio scelto e dai metodi disponibili per il tuo account.",
+  "Compare providers and configure the connection in your management area. Cards and wallets depend on your provider and the methods available to your account.",
+  "Compară furnizorii și configurează conexiunea din gestiune. Cardurile și portofelele digitale depind de serviciul ales și de metodele disponibile contului tău."
+ ],
+ [
+  "Stripe, Mollie e PayPal predisposti",
+  "Stripe, Mollie and PayPal adapters prepared",
+  "Adaptoare pregătite pentru Stripe, Mollie și PayPal"
+ ],
+ [
+  "Differenze e requisiti visibili",
+  "Clear differences and requirements",
+  "Diferențe și cerințe vizibile"
+ ],
+ [
+  "Attivazione sul conto del locale da completare e collaudare",
+  "Restaurant account activation still needs completion and testing",
+  "Activarea contului localului trebuie finalizată și testată"
+ ],
+ [
+  "Schermata della demo",
+  "Demo screenshot",
+  "Captură din demonstrație"
+ ],
+ [
+  "Inserisci il nome breve ricevuto all’attivazione, da 3 a 48 caratteri.",
+  "Enter the short name provided at activation, from 3 to 48 characters.",
+  "Introdu numele scurt primit la activare, între 3 și 48 de caractere."
+ ],
+ [
+  "Accedi al tuo locale",
+  "Access your restaurant",
+  "Accesează localul tău"
+ ],
+ [
+  "PER KEBAB, PIZZERIE E FAST FOOD",
+  "FOR KEBAB SHOPS, PIZZERIAS AND FAST FOOD",
+  "PENTRU KEBAB, PIZZERII ȘI FAST FOOD"
+ ],
+ [
+  "Il tuo menù.",
+  "Your menu.",
+  "Meniul tău."
+ ],
+ [
+  "Gli ordini.",
+  "Your orders.",
+  "Comenzile."
+ ],
+ [
+  "Tutto collegato.",
+  "All connected.",
+  "Totul conectat."
+ ],
+ [
+  "Un sito con il tuo marchio. Gli ordini direttamente nella tua gestione. E più spazio per fare quello che sai fare meglio.",
+  "A website with your brand. Orders straight into your management system. More room for what you do best.",
+  "Un site cu marca ta. Comenzile direct în sistemul tău de gestiune. Și mai mult loc pentru ceea ce faci cel mai bine."
+ ],
+ [
+  "Guarda come funziona",
+  "See how it works",
+  "Vezi cum funcționează"
+ ],
+ [
+  "Prova libera. Dati di esempio. Nessun pagamento reale.",
+  "Explore freely. Example data. No real payments.",
+  "Încearcă liber. Date de exemplu. Fără plăți reale."
+ ],
+ [
+  "DAL TELEFONO ALLA CUCINA",
+  "FROM PHONE TO KITCHEN",
+  "DE LA TELEFON LA BUCĂTĂRIE"
+ ],
+ [
+  "Vista REBITES sul telefono",
+  "REBITES on a phone",
+  "REBITES pe telefon"
+ ],
+ [
+  "Un solo flusso.",
+  "One workflow.",
+  "Un singur flux."
+ ],
+ [
+  "Il tuo locale.",
+  "Your restaurant.",
+  "Localul tău."
+ ],
+ [
+  "Esplora le viste del prodotto",
+  "Explore the product views",
+  "Explorează interfețele produsului"
+ ],
+ [
+  "Viste REBITES",
+  "REBITES views",
+  "Interfețe REBITES"
+ ],
+ [
+  "Schermate autentiche del prodotto. Locale e ordini dimostrativi.",
+  "Actual product screenshots. Demonstration restaurant and orders.",
+  "Capturi autentice ale produsului. Local și comenzi demonstrative."
+ ],
+ [
+  "DUE LATI. LO STESSO ORDINE.",
+  "TWO SIDES. THE SAME ORDER.",
+  "DOUĂ PĂRȚI. ACEEAȘI COMANDĂ."
+ ],
+ [
+  "Il cliente sceglie.",
+  "The customer chooses.",
+  "Clientul alege."
+ ],
+ [
+  "La cucina sa cosa fare.",
+  "The kitchen knows what to do.",
+  "Bucătăria știe ce are de făcut."
+ ],
+ [
+  "Il sito del locale e il gestionale leggono gli stessi dati. Non ricopi gli ordini da un posto all’altro.",
+  "Your website and management system read the same data. No copying orders between systems.",
+  "Site-ul localului și sistemul de gestiune citesc aceleași date. Nu mai copiezi comenzile dintr-un loc în altul."
+ ],
+ [
+  "Si parte dal tuo menù.",
+  "It starts with your menu.",
+  "Totul începe cu meniul tău."
+ ],
+ [
+  "Il cliente apre il link, sceglie i prodotti e personalizza il suo ordine.",
+  "Customers open your link, choose products and customise their order.",
+  "Clientul deschide linkul, alege produsele și își personalizează comanda."
+ ],
+ [
+  "La comanda arriva.",
+  "The order arrives.",
+  "Comanda ajunge."
+ ],
+ [
+  "Prodotti, quantità, ingredienti e note compaiono nella tua coda ordini.",
+  "Products, quantities, ingredients and notes appear in your order queue.",
+  "Produsele, cantitățile, ingredientele și notele apar în coada ta de comenzi."
+ ],
+ [
+  "Prepari e aggiorni.",
+  "Prepare and update.",
+  "Pregătești și actualizezi."
+ ],
+ [
+  "Tu lavori dalla gestione. Il cliente ritrova lo stato del suo ordine.",
+  "You work in the management area. Customers can see their order status.",
+  "Tu lucrezi din gestiune. Clientul vede starea comenzii sale."
+ ],
+ [
+  "Ingredienti e personalizzazione dal telefono",
+  "Ingredients and customisation on a phone",
+  "Ingrediente și personalizare de pe telefon"
+ ],
+ [
+  "Comande leggibili dal telefono della cucina",
+  "Clear kitchen orders on a phone",
+  "Comenzi lizibile pe telefonul din bucătărie"
+ ],
+ [
+  "IL LAVORO DI OGNI GIORNO, FATTO MEGLIO",
+  "EVERYDAY WORK, DONE BETTER",
+  "MUNCA DE ZI CU ZI, FĂCUTĂ MAI BINE"
+ ],
+ [
+  "Più controllo, davvero.",
+  "More control, for real.",
+  "Mai mult control, cu adevărat."
+ ],
+ [
+  "Funzioni REBITES",
+  "REBITES features",
+  "Funcții REBITES"
+ ],
+ [
+  "Un buon motivo per tornare.",
+  "A good reason to come back.",
+  "Un motiv bun să revii."
+ ],
+ [
+  "Profilo, ordini passati, preferiti, promozioni e punti fedeltà: il gestore sceglie cosa attivare. Gli inviti ai locali hanno regole e verifiche separate.",
+  "Profiles, past orders, favourites, promotions and loyalty points: owners choose what to enable. Restaurant invitations have separate rules and checks.",
+  "Profil, comenzi anterioare, favorite, promoții și puncte de fidelitate: administratorul alege ce activează. Invitațiile pentru localuri au reguli și verificări separate."
+ ],
+ [
+  "Scopri la collaborazione",
+  "Explore collaboration",
+  "Descoperă colaborarea"
+ ],
+ [
+  "IL TUO NOME. IL TUO INDIRIZZO.",
+  "YOUR NAME. YOUR ADDRESS.",
+  "NUMELE TĂU. ADRESA TA."
+ ],
+ [
+  "Il menù è tuo.",
+  "The menu is yours.",
+  "Meniul este al tău."
+ ],
+ [
+  "Anche il link.",
+  "So is the link.",
+  "Și linkul."
+ ],
+ [
+  "Ogni locale ha il proprio sito. Condividi il link sui social, nella scheda Google Maps e con chi viene a mangiare da te.",
+  "Each restaurant has its own website. Share your link on social media, on your Google Maps listing and with your customers.",
+  "Fiecare local are propriul site. Distribuie linkul pe rețelele sociale, în fișa Google Maps și clienților tăi."
+ ],
+ [
+  "Un indirizzo dedicato al tuo locale",
+  "An address dedicated to your restaurant",
+  "O adresă dedicată localului tău"
+ ],
+ [
+  "Il link da aggiungere a Google Maps",
+  "A link to add to Google Maps",
+  "Linkul de adăugat în Google Maps"
+ ],
+ [
+  "Gestione riservata, separata dal menù",
+  "Private management, separate from the menu",
+  "Gestiune privată, separată de meniu"
+ ],
+ [
+  "Il menù pubblico del locale sul telefono",
+  "The restaurant’s public menu on a phone",
+  "Meniul public al localului pe telefon"
+ ],
+ [
+  "Esempio di indirizzo assegnato all’attivazione.",
+  "Example address assigned at activation.",
+  "Exemplu de adresă atribuită la activare."
+ ],
+ [
+  "PARTIAMO DA QUELLO CHE TI SERVE",
+  "LET’S START WITH WHAT YOU NEED",
+  "PORNIM DE LA CE AI NEVOIE"
+ ],
+ [
+  "Un locale alla volta.",
+  "One restaurant at a time.",
+  "Câte un local pe rând."
+ ],
+ [
+  "Un’offerta chiara.",
+  "A clear proposal.",
+  "O ofertă clară."
+ ],
+ [
+  "Guardiamo come lavori, prepariamo il tuo menù e definiamo insieme la configurazione.",
+  "We look at how you work, prepare your menu and define the setup together.",
+  "Vedem cum lucrezi, pregătim meniul și stabilim împreună configurația."
+ ],
+ [
+  "Prima proposta",
+  "First proposal",
+  "Prima propunere"
+ ],
+ [
+  "mese",
+  "month",
+  "lună"
+ ],
+ [
+  "per la creazione del sito",
+  "for website creation",
+  "pentru crearea site-ului"
+ ],
+ [
+  "Seconda proposta",
+  "Second proposal",
+  "A doua propunere"
+ ],
+ [
+  "Parliamo del tuo locale",
+  "Let’s talk about your restaurant",
+  "Să vorbim despre localul tău"
+ ],
+ [
+  "Inclusioni, IVA e condizioni vengono specificate nella proposta. Nessun addebito da questa pagina.",
+  "Inclusions, VAT and terms are specified in the proposal. This page does not charge you.",
+  "Serviciile incluse, TVA-ul și condițiile sunt specificate în ofertă. Această pagină nu efectuează debitări."
+ ],
+ [
+  "HAI GIÀ REBITES?",
+  "ALREADY USING REBITES?",
+  "AI DEJA REBITES?"
+ ],
+ [
+  "Bentornato al lavoro.",
+  "Welcome back to work.",
+  "Bine ai revenit la lucru."
+ ],
+ [
+  "Inserisci il nome breve del tuo locale. Ti portiamo al suo accesso riservato.",
+  "Enter your restaurant’s short name. We’ll take you to its private login.",
+  "Introdu numele scurt al localului. Te ducem la accesul său privat."
+ ],
+ [
+  "Il tuo locale",
+  "Your restaurant",
+  "Localul tău"
+ ],
+ [
+  "Accedi al gestionale",
+  "Sign in to management",
+  "Accesează gestiunea"
+ ],
+ [
+  "Usa il nome ricevuto all’attivazione. Le credenziali si inseriscono sul sito del locale.",
+  "Use the name provided at activation. Enter your credentials on your restaurant’s website.",
+  "Folosește numele primit la activare. Datele de autentificare se introduc pe site-ul localului."
+ ],
+ [
+  "Prima di decidere,",
+  "Before you decide,",
+  "Înainte să decizi,"
+ ],
+ [
+  "mettici le mani.",
+  "try it for yourself.",
+  "încearcă-l personal."
+ ],
+ [
+  "Fai un ordine di prova. Guardalo in cucina. Cambia il menù. Poi ricomincia.",
+  "Place a test order. Find it in the kitchen. Change the menu. Then start again.",
+  "Fă o comandă de probă. Vezi-o în bucătărie. Modifică meniul. Apoi ia-o de la capăt."
+ ],
+ [
+  "La demo si ripristina. Il tuo prossimo locale comincia da qui.",
+  "The demo resets. Your next restaurant starts here.",
+  "Demonstrația se resetează. Următorul tău local începe aici."
+ ],
+ [
+  "Solo dati di prova",
+  "Test data only",
+  "Doar date de probă"
+ ],
+ [
+  "Azioni della demo",
+  "Demo actions",
+  "Acțiuni pentru demonstrație"
+ ],
+ [
+  "Apri la demo in una nuova scheda",
+  "Open the demo in a new tab",
+  "Deschide demonstrația într-o filă nouă"
+ ],
+ [
+  "Prepariamo il tuo spazio di prova…",
+  "Preparing your demo space…",
+  "Pregătim spațiul tău de probă…"
+ ],
+ [
+  "REBITES: menù, cucina e gestione di prova",
+  "REBITES: demonstration menu, kitchen and management",
+  "REBITES: meniu, bucătărie și gestiune demonstrative"
+ ],
+ [
+  "La demo online è in preparazione.",
+  "The online demo is being prepared.",
+  "Demonstrația online este în pregătire."
+ ],
+ [
+  "Puoi già esplorare le schermate e richiedere una presentazione del prodotto.",
+  "You can already explore the screenshots and request a product presentation.",
+  "Poți deja explora capturile de ecran și solicita o prezentare a produsului."
+ ],
+ [
+  "Scopri REBITES",
+  "Discover REBITES",
+  "Descoperă REBITES"
+ ],
+ [
+  "Web & Comunicazione",
+  "Web & Communications",
+  "Web și comunicare"
+ ],
+ [
+  "Dall’idea alle persone giuste.",
+  "From your idea to the right people.",
+  "De la idee la oamenii potriviți."
+ ],
+ [
+  "Diamo una direzione al tuo progetto.",
+  "Giving your project direction.",
+  "Dăm o direcție proiectului tău."
+ ],
+ [
+  "Il tuo spazio online, fatto su misura.",
+  "Your online space, made to measure.",
+  "Spațiul tău online, creat pe măsură."
+ ],
+ [
+  "Marketing",
+  "Marketing",
+  "Marketing"
+ ],
+ [
+  "Contenuti e campagne che ti raccontano.",
+  "Content and campaigns that tell your story.",
+  "Conținut și campanii care îți spun povestea."
+ ],
+ [
+  "Software",
+  "Software",
+  "Software"
+ ],
+ [
+  "Strumenti per il lavoro di ogni giorno.",
+  "Tools for everyday work.",
+  "Instrumente pentru munca de zi cu zi."
+ ],
+ [
+  "RE: Showroom",
+  "RE: Showroom",
+  "RE: Showroom"
+ ],
+ [
+  "Vendite, clienti e magazzino collegati.",
+  "Sales, customers and stock connected.",
+  "Vânzări, clienți și stocuri conectate."
+ ],
+ [
+  "RE: Fabbriche",
+  "RE: Fabbriche",
+  "RE: Fabbriche"
+ ],
+ [
+  "Reparti, commesse e produzione.",
+  "Departments, work orders and production.",
+  "Departamente, comenzi și producție."
+ ],
+ [
+  "REBITES",
+  "REBITES",
+  "REBITES"
+ ],
+ [
+  "Il menù e gli ordini del tuo locale.",
+  "Your restaurant’s menu and orders.",
+  "Meniul și comenzile localului tău."
+ ],
+ [
+  "Demo RE: Showroom",
+  "RE: Showroom demo",
+  "Demonstrație RE: Showroom"
+ ],
+ [
+  "RE",
+  "RE",
+  "RE"
+ ],
+ [
+  "BITES",
+  "BITES",
+  "BITES"
+ ],
+ [
+  "DEMO",
+  "DEMO",
+  "DEMO"
+ ],
+ [
+  "nomeazienda",
+  "your-restaurant",
+  "numele-localului"
+ ],
+ [
+  "REBITES — Menù, ordini e cucina collegati | RE: Flaxel",
+  "REBITES — Connected menu, orders and kitchen | RE: Flaxel",
+  "REBITES — Meniu, comenzi și bucătărie conectate | RE: Flaxel"
+ ],
+ [
+  "Il sito del tuo locale e la gestione degli ordini nello stesso flusso. Scopri REBITES, guarda le schermate del prodotto e prova la demo.",
+  "Your restaurant website and order management in one workflow. Discover REBITES, see actual product screenshots and try the demo.",
+  "Site-ul localului și gestiunea comenzilor în același flux. Descoperă REBITES, vezi capturi ale produsului și încearcă demonstrația."
+ ],
+ [
+  "Sito e gestione ordini per kebab, pizzerie e fast food",
+  "Website and order management for kebab shops, pizzerias and fast food",
+  "Site și gestiunea comenzilor pentru kebab, pizzerii și fast food"
+ ],
+ [
+  "Prova REBITES — Demo interattiva",
+  "Try REBITES — Interactive demo",
+  "Încearcă REBITES — Demonstrație interactivă"
+ ],
+ [
+  "Menù, ordini, cucina e gestione da provare con dati di esempio.",
+  "Try the menu, orders, kitchen and management using example data.",
+  "Încearcă meniul, comenzile, bucătăria și gestiunea cu date de exemplu."
+ ],
+ [
+  "RE: Showroom — Il gestionale per il tuo lavoro | RE: Flaxel",
+  "RE: Showroom — Management software for your work | RE: Flaxel",
+  "RE: Showroom — Software de gestiune pentru munca ta | RE: Flaxel"
+ ],
+ [
+  "RE: Fabbriche — Reparti e produzione connessi | RE: Flaxel",
+  "RE: Fabbriche — Connected departments and production | RE: Flaxel",
+  "RE: Fabbriche — Departamente și producție conectate | RE: Flaxel"
+ ],
+ [
+  "Ingrandisci la schermata",
+  "Enlarge screenshot",
+  "Mărește captura"
+ ],
+ [
+  "Chiudi immagine",
+  "Close image",
+  "Închide imaginea"
+ ],
+ [
+  "Adatta allo schermo",
+  "Fit to screen",
+  "Adaptează la ecran"
+ ],
+ [
+  "Dimensione originale",
+  "Original size",
+  "Dimensiune originală"
+ ],
+ [
+  "Apri immagine",
+  "Open image",
+  "Deschide imaginea"
+ ],
+ [
+  "Schermata demo · nessun dato reale",
+  "Demo screenshot · no real data",
+  "Captură demonstrativă · fără date reale"
+ ],
+ [
+  "Tocca una schermata per ingrandirla.",
+  "Tap a screenshot to enlarge it.",
+  "Atinge o captură pentru a o mări."
  ]
 ]

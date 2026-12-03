@@ -1,0 +1,38 @@
+{
+  "capturedAt": "2026-12-03",
+  "source": "Schermate autentiche della demo REBITES Istanbul Kebab, con dati dimostrativi. Nessun dato di clienti reali.",
+  "files": [
+    {
+      "file": "catalog-desktop.webp",
+      "sha256": "20702eb1448a6973caa0c4b2349a1d637f6e53f1eed8501beae69d84df75899b"
+    },
+    {
+      "file": "configurator-mobile.webp",
+      "sha256": "2f56cd8ff9dbeefde34c91d2e4058f1136f70557f930cd3d67865f96ed5c63a0"
+    },
+    {
+      "file": "menu-desktop.webp",
+      "sha256": "34ae5e17bb283e31fda8a135eca2172f4c472e3a530c3069430ccaedaf7cf132"
+    },
+    {
+      "file": "menu-mobile.webp",
+      "sha256": "66dfcfe807d5fd2211d671863d8f639e645e0af3b25014027e6e99f095403f54"
+    },
+    {
+      "file": "orders-desktop.webp",
+      "sha256": "60e30dcbf97a9be23eebcc117729b1ede27c24ead4339f831deda3169945bff9"
+    },
+    {
+      "file": "orders-mobile.webp",
+      "sha256": "6d21820d95aa9e439fa2743e23b846c92e393bd704b766de897452088fda6583"
+    },
+    {
+      "file": "payments-desktop.webp",
+      "sha256": "8129ce7f5b4a4cc1c689e95a1c714df97616f15f98f0eb39417b59033db2fd2a"
+    },
+    {
+      "file": "settings-desktop.webp",
+      "sha256": "576fec8f3807769b851ae8429bd93504f743a053655acce406b30d37dd7c939f"
+    }
+  ]
+}

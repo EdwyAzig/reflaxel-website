@@ -24,7 +24,9 @@
     "test:factory": "node scripts/test-factory.mjs",
     "typecheck:factory": "tsc --noEmit -p tsconfig.factory.json",
     "test:i18n": "node scripts/check-translations.mjs && node scripts/test-i18n.mjs",
-    "audit:publish": "node scripts/audit-publish.mjs"
+    "audit:publish": "node scripts/audit-publish.mjs",
+    "test:rebites": "node scripts/test-rebites.mjs",
+    "typecheck:rebites": "tsc --noEmit -p tsconfig.rebites.json"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

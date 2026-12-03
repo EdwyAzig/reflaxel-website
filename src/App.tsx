@@ -5,8 +5,10 @@ import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { LandingPage } from '@/pages/LandingPage';
 import { ContentProvider } from '@/hooks/useContent';
 import { ReducedMotionProvider } from '@/hooks/useReducedMotion';
-import { getLocale } from '@/i18n/core';
+import { getLocale, localeFromPath } from '@/i18n/core';
 
+const RebitesPage = lazy(() => import('@/pages/RebitesPage').then(m=>({default:m.RebitesPage})));
+const RebitesDemoPage = lazy(() => import('@/pages/RebitesDemoPage').then(m=>({default:m.RebitesDemoPage})));
 const SoftwarePage = lazy(() => import('@/pages/SoftwarePage').then((m) => ({ default: m.SoftwarePage })));
 const FactoryPage = lazy(() => import('@/pages/FactoryPage').then((m) => ({ default: m.FactoryPage })));
 const FeaturesPage = lazy(() => import('@/pages/FeaturesPage').then((m) => ({ default: m.FeaturesPage })));
@@ -40,13 +42,15 @@ export function App() {
     <ErrorBoundary>
       <ReducedMotionProvider>
         <ContentProvider locale={getLocale()}>
-          <BrowserRouter basename={'/'+getLocale()}>
+          <BrowserRouter basename={typeof window !== 'undefined' && !localeFromPath(window.location.pathname) ? '' : '/'+getLocale()}>
             <Routes>
+              <Route path="rebites/demo" element={<Suspense fallback={<PageLoader />}><RebitesDemoPage /></Suspense>} />
               <Route path="gestionale/*" element={ManagementPage ? <Suspense fallback={<PageLoader />}><ManagementPage /></Suspense> : <Navigate to="/area-clienti" replace />} />
               <Route path="area-clienti/*" element={<Suspense fallback={<PageLoader />}><ClientAccessPage /></Suspense>} />
               <Route path="studio/*" element={<Suspense fallback={<PageLoader />}><StudioPage /></Suspense>} />
               <Route element={<Layout />}>
                 <Route index element={<LandingPage />} />
+                <Route path="rebites" element={<Suspense fallback={<PageLoader />}><RebitesPage /></Suspense>} />
                 <Route path="chi-siamo" element={<Suspense fallback={<PageLoader />}><AboutPage /></Suspense>} />
                 <Route path="software" element={<Suspense fallback={<PageLoader />}><SoftwarePage /></Suspense>} />
                 <Route path="fabbriche" element={<Suspense fallback={<PageLoader />}><FactoryPage /></Suspense>} />

@@ -1,5 +1,7 @@
 # RE: Flaxel | EDO Industries
 
+**REBITES, 3 dicembre:** pagina `/rebites`, demo dedicata in `/rebites/demo`, accesso ai locali `nomeazienda.bites.reflaxel.com` e nuova header Web & Comunicazione / Software. Otto schermate reali ottimizzate, viste esplorabili e immagini ingrandibili. Collegamenti, configurazione unica e limiti di pubblicazione: [guida REBITES](docs/rebites.md).
+
 Siti web, marketing, idee e software. Repository del sito RE: Flaxel, con anteprima social originale dedicata a Lexy, simulazioni commerciali e ingresso all’area clienti.
 
 ![RE: Flaxel — Lexy e i servizi dello studio](public/social/reflaxel-lexy-1200x630.png)

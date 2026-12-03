@@ -30,7 +30,7 @@ export function localizeHref(href:string|undefined):string|undefined {
 export function initializeLanguage(){
  const locale=getLocale();rememberLocale(locale);
  document.documentElement.lang=locale;
- if(!localeFromPath(window.location.pathname))window.history.replaceState(window.history.state,'',localizedPath(window.location.pathname,locale)+window.location.search+window.location.hash);
+ if(!localeFromPath(window.location.pathname)&&!/^\/rebites(?:\/|$)/.test(window.location.pathname))window.history.replaceState(window.history.state,'',localizedPath(window.location.pathname,locale)+window.location.search+window.location.hash);
  return locale;
 }
 /** Italian source text is the stable key. User input is never passed through this function. */
