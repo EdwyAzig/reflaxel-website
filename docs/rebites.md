@@ -21,10 +21,10 @@ La demo usa spazi personali e dati dimostrativi, separati dai locali reali. Il r
 Impostazione unica nel build environment di Reflaxel:
 
 ```text
-VITE_REBITES_DEMO_URL=https://DOMINIO-PUBBLICO-DEL-BACKEND/demo
+VITE_REBITES_DEMO_URL=https://rebites.netlify.app/demo
 ```
 
-Usare il dominio effettivamente pubblicato, per esempio `bites.reflaxel.com` solo dopo averlo collegato al backend. Non inserire chiavi Supabase nella build commerciale. Senza questa variabile la build pubblica mostra che la demo online è in preparazione; non invia i visitatori a localhost. In sviluppo la demo usa `http://127.0.0.1:5173/demo`.
+Usare il dominio effettivamente pubblicato, per esempio `bites.reflaxel.com` solo dopo averlo collegato al backend. Non inserire chiavi Supabase nella build commerciale. La variabile è ora impostata anche in netlify.toml con l’indirizzo pubblico comunicato dall’utente. Se rimossa, la pagina mostra la demo in preparazione; non invia i visitatori a localhost. In sviluppo la demo usa `http://127.0.0.1:5173/demo`.
 
 Configurazione unica del backend, dopo l’attivazione dei domini:
 
@@ -57,3 +57,7 @@ La pagina conserva struttura, immagini e proposte. Le viste Cliente/Cucina/Gesto
 L’oscillazione riprende il linguaggio di RE: Showroom: inclinazione contenuta con mouse e movimento più lieve sul telefono. Le sequenze si fermano durante hover, focus sui contenuti, ingrandimento, scheda nascosta o sezione fuori vista. Pausa/Riattiva animazioni controlla entrambe le sequenze; il comando di ripresa funziona anche mantenendovi il focus. La preferenza di movimento ridotto disabilita automaticamente cicli e trasformazioni.
 
 Verificati nel browser il ciclo delle tre viste, le quattro funzioni, selezione manuale, tastiera, pausa e ripresa, immagine ferma oltre un intervallo ed Escape con ritorno del focus. Le sette schede sono state percorse a 320/768/1440 px, senza overflow e con altezza stabile; a 390 px verificati anche ripresa e ingrandimento mediante tocco diretto e tastiera. Nessun errore console nel percorso osservato. Preferenza del sistema e dispositivi fisici non modificati per il collaudo.
+
+## Demo pubblica collegata
+
+La demo comunicata dall’utente è https://rebites.netlify.app/demo. /rebites/demo la apre automaticamente a schermo intero, conservando invito e area collaboratore. Il dominio Netlify è diverso dal sito commerciale: la navigazione diretta conserva la sessione SameSite=Lax anche nei browser mobili che limitano i cookie incorporati. Il percorso iframe resta disponibile per backend nello stesso sito, dopo il collegamento dei domini. Nessun cookie di autenticazione viene reso meno restrittivo.
