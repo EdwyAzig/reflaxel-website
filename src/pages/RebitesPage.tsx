@@ -6,7 +6,7 @@ import { Check, ChefHat, CirclePlay, ClipboardList, CreditCard, Gift, Globe2, Lo
 import { Seo } from '@/components/Seo';
 import {RebitesScreenshot,RebitesScreenshotProvider} from '@/components/marketing/RebitesScreenshots';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { translate as tr } from '@/i18n/core';
+import { getLocale, translate as tr } from '@/i18n/core';
 import { rebitesDemoPath, rebitesManagementUrl, rebitesTenantDomain } from '@/config/rebites';
 import {RebitesTrialForm} from '@/components/marketing/RebitesTrialForm';
 import {rebitesPlans,type RebitesPlanId} from '@/data/rebitesOffer';
@@ -32,6 +32,107 @@ function Reveal({children,className=''}:{children:ReactNode;className?:string}) 
 export function RebitesMark(){return <span className="rb-wordmark"><UtensilsCrossed size={24} aria-hidden="true"/><span>{tr('RE')}<span>{tr('BITES')}</span></span></span>;}
 function BrowserShot({image,alt,hero=false}:{image:string;alt:string;hero?:boolean}){return <div className={'rb-browser'+(hero?' is-hero':'')}><div className="rb-browser-chrome" aria-hidden="true"><i/><i/><i/><span>{tr('REBITES')} · {tr('Schermata della demo')}</span></div><RebitesScreenshot image={image} alt={alt} eager={hero}/></div>;}
 
+const optionalCosts={
+  "it": {
+    "title": "Quanto costa partire, oltre al piano?",
+    "intro": "0 € di nuovo hardware se hai già un dispositivo compatibile e una connessione Internet. Puoi usare il telefono, il tablet o il computer del locale.",
+    "cards": [
+      [
+        "Tablet per la cucina",
+        "130–195 € una tantum",
+        "Circa 129–159 € per un tablet Wi‑Fi e 3–33 € per un supporto. Verifica alimentatore e cavo se non inclusi."
+      ],
+      [
+        "TV o schermo aggiuntivo",
+        "150–190 € con staffa",
+        "Circa 240–280 € con montaggio professionale. Un eventuale dispositivo per aprire il gestionale sulla TV, cavi o lavori elettrici sono a parte. Verifica la compatibilità prima di acquistare."
+      ],
+      [
+        "QR per il menù",
+        "Stampa facoltativa",
+        "Il QR può aprire il menù pubblico anche al banco o in vetrina. Esempio: 20 adesivi personalizzati a circa 23 € + IVA e spedizione. Gli ordini al tavolo sono ancora in arrivo."
+      ]
+    ],
+    "payments": "Pagamenti online (facoltativi)",
+    "paymentCopy": "Quando attivi il pagamento online, le tariffe del fornitore si aggiungono al piano ReBites. Esempio Stripe per una carta standard dello Spazio economico europeo: 1,5% + 0,25 € a pagamento riuscito. Su 8 € sono circa 0,37 €; 100 pagamenti online da 8 € fanno circa 37 €. Altre carte e configurazioni possono avere tariffe diverse. Al ritiro non si applica questa tariffa online; eventuali costi del tuo POS restano separati.",
+    "link": "Tariffe Stripe",
+    "note": "Stime di mercato, non un preventivo ReBites. Attrezzatura, stampa, spedizione e installazione si acquistano a parte; prezzi, disponibilità e IVA dipendono dal venditore."
+  },
+  "en": {
+    "title": "What does it cost beyond the plan?",
+    "intro": "€0 in new hardware if you already have a compatible device and internet access. You can use the shop’s phone, tablet or computer.",
+    "cards": [
+      [
+        "Kitchen tablet",
+        "€130–195 one-off",
+        "Allow about €129–159 for a Wi-Fi tablet and €3–33 for a stand. Check whether a charger and cable are included."
+      ],
+      [
+        "TV or extra screen",
+        "€150–190 with a wall mount",
+        "About €240–280 with professional installation. A device to run the dashboard on the TV, cables and electrical work may cost extra. Check compatibility before buying."
+      ],
+      [
+        "Menu QR code",
+        "Optional printing",
+        "The QR can open the public menu at the counter or in the window. Example: 20 custom stickers at about €23 plus VAT and shipping. Table ordering is still coming."
+      ]
+    ],
+    "payments": "Online payments (optional)",
+    "paymentCopy": "If you enable online payments, provider fees are separate from the ReBites plan. Stripe example for a standard European Economic Area card: 1.5% + €0.25 per successful payment. That’s about €0.37 on €8, or €37 for 100 online payments of €8. Other cards and configurations can cost more or less. This online fee doesn’t apply at pickup; any fees on your own terminal are separate.",
+    "link": "Stripe pricing",
+    "note": "Market estimates, not a ReBites quote. Equipment, printing, shipping and installation are purchased separately; prices, availability and VAT depend on the seller."
+  },
+  "ro": {
+    "title": "Cât costă să începi, pe lângă abonament?",
+    "intro": "0 € pentru echipamente noi dacă ai deja un dispozitiv compatibil și acces la internet. Poți folosi telefonul, tableta sau calculatorul localului.",
+    "cards": [
+      [
+        "Tabletă pentru bucătărie",
+        "130–195 € o singură dată",
+        "Aproximativ 129–159 € pentru o tabletă Wi-Fi și 3–33 € pentru un suport. Verifică dacă sunt incluse încărcătorul și cablul."
+      ],
+      [
+        "Televizor sau ecran suplimentar",
+        "150–190 € cu suport de perete",
+        "Aproximativ 240–280 € cu montaj profesional. Un dispozitiv pentru afișarea panoului pe televizor, cablurile sau lucrările electrice pot costa suplimentar. Verifică compatibilitatea înainte să cumperi."
+      ],
+      [
+        "Cod QR pentru meniu",
+        "Imprimare opțională",
+        "Codul QR poate deschide meniul public la tejghea sau în vitrină. Exemplu: 20 de autocolante personalizate, aproximativ 23 € plus TVA și livrare. Comenzile la masă nu sunt încă disponibile."
+      ]
+    ],
+    "payments": "Plăți online (opționale)",
+    "paymentCopy": "Dacă activezi plățile online, comisioanele furnizorului sunt separate de abonamentul ReBites. Exemplu Stripe pentru un card standard din Spațiul Economic European: 1,5% + 0,25 € per plată reușită. Aproximativ 0,37 € la 8 €, sau 37 € pentru 100 de plăți online de 8 €. Alte carduri sau configurații pot avea tarife diferite. Acest comision online nu se aplică la plata la ridicare; comisioanele terminalului tău se calculează separat.",
+    "link": "Tarife Stripe",
+    "note": "Estimări de piață, nu o ofertă ReBites. Echipamentele, imprimarea, livrarea și montajul se achiziționează separat; prețurile, disponibilitatea și TVA depind de vânzător."
+  }
+} as const;
+
+function RebitesOptionalCosts(){
+  const costs=optionalCosts[getLocale()];
+  return <section className="rb-pricing rb-wrap" id="costi-opzionali" aria-labelledby="rb-optional-costs-title">
+    <Reveal className="rb-section-heading">
+      <h2 id="rb-optional-costs-title">{costs.title}</h2>
+      <p>{costs.intro}</p>
+    </Reveal>
+    <div className="rb-flow-grid">
+      {costs.cards.map(([title,price,description])=><Reveal key={title}>
+        <h3>{title}</h3>
+        <p><strong>{price}</strong></p>
+        <p>{description}</p>
+      </Reveal>)}
+    </div>
+    <Reveal className="rb-section-heading">
+      <h3>{costs.payments}</h3>
+      <p>{costs.paymentCopy}</p>
+      <a className="rb-how-link" href="https://stripe.com/it/payments/pricing">{costs.link}</a>
+    </Reveal>
+    <p className="rb-pricing-terms">{costs.note}</p>
+  </section>;
+}
+
 export function RebitesPage(){
   const [paused,setPaused]=useState(false),[imageOpen,setImageOpen]=useState(false);
   const reduced=useReducedMotion(),motionEnabled=!paused&&!imageOpen&&!reduced;
@@ -53,6 +154,7 @@ export function RebitesPage(){
     <section className="rb-features rb-wrap" id="funzioni"><Reveal className="rb-section-heading"><span className="rb-eyebrow">{tr('IL LAVORO DI OGNI GIORNO, FATTO MEGLIO')}</span><h2>{tr('Meno cose sparse.')}<br/><em>{tr('Più controllo, davvero.')}</em></h2></Reveal><div className="rb-feature-layout" ref={daily.ref} {...daily.interaction}><div className="rb-feature-picker"><div className="rb-feature-tabs" role="tablist" aria-label={tr('Funzioni REBITES')}>{details.map((item,index)=><button type="button" key={item.id} id={'rb-feature-'+item.id} role="tab" aria-selected={detail===index} aria-controls="rb-feature-panel" onClick={()=>setDetail(index)} tabIndex={detail===index?0:-1} onKeyDown={event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const next=event.key==='Home'?0:event.key==='End'?details.length-1:(detail+(event.key==='ArrowRight'?1:-1)+details.length)%details.length;setDetail(next);document.getElementById('rb-feature-'+details[next].id)?.focus();}}}><item.icon size={22}/>{tr(item.label)}{detail===index&&<RebitesProgress key={daily.revision} running={daily.running} seconds={8}/>}</button>)}</div><div id="rb-feature-panel" role="tabpanel" aria-labelledby={'rb-feature-'+feature.id}><div className="rb-copy-stack">{details.map((item,index)=><motion.div key={item.id} aria-hidden={detail!==index} initial={false} animate={{opacity:detail===index?1:0,y:reduced?0:detail===index?0:10}} transition={{duration:reduced?0:.45}}><h3>{tr(item.title)}</h3><p>{tr(item.copy)}</p><ul>{item.points.map(point=><li key={point}><Check size={17}/>{tr(point)}</li>)}</ul></motion.div>)}</div></div><RebitesMotionToggle paused={paused} onToggle={()=>setPaused(value=>!value)}/></div><RebitesDepth enabled={motionEnabled} className="rb-feature-depth"><div className="rb-feature-media"><AnimatePresence initial={false}><motion.div key={feature.id} initial={reduced?false:{opacity:0,y:12,rotateX:2}} animate={{opacity:1,y:0,rotateX:0}} exit={{opacity:0}} transition={{duration:reduced?0:.7,ease:[.16,1,.3,1]}}><BrowserShot image={feature.image} alt={feature.title}/></motion.div></AnimatePresence></div></RebitesDepth></div><div className="rb-client-strip"><Gift size={36}/><div><h3>{tr('Un buon motivo per tornare.')}</h3><p>{tr('Profilo, ordini passati, preferiti, promozioni e punti fedeltà: il gestore sceglie cosa attivare. Gli inviti ai locali hanno regole e verifiche separate.')}</p></div><a href={rebitesDemoPath(params.get('invito'),true)} className="rb-button rb-secondary">{tr('Scopri la collaborazione')}</a></div></section>
     <section className="rb-domain"><div className="rb-wrap rb-domain-grid"><Reveal><span className="rb-eyebrow">{tr('IL TUO NOME. IL TUO INDIRIZZO.')}</span><h2>{tr('Il menù è tuo.')}<br/><em>{tr('Anche il link.')}</em></h2><p>{tr('Ogni locale ha il proprio sito. Condividi il link sui social, nella scheda Google Maps e con chi viene a mangiare da te.')}</p><ul><li><Globe2 size={21}/>{tr('Un indirizzo dedicato al tuo locale')}</li><li><MapPin size={21}/>{tr('Il link da aggiungere a Google Maps')}</li><li><LockKeyhole size={21}/>{tr('Gestione riservata, separata dal menù')}</li></ul></Reveal><Reveal className="rb-domain-visual"><div className="rb-address"><LockKeyhole size={15}/><span><b>{tr('nomeazienda')}</b>{'.'+rebitesTenantDomain}</span></div><RebitesScreenshot image="menu-mobile.webp" alt="Il menù pubblico del locale sul telefono" width={390} height={844}/><span className="rb-domain-note">{tr('Esempio di indirizzo assegnato all’attivazione.')}</span></Reveal></div></section>
     <section className="rb-pricing rb-wrap" id="prezzi"><Reveal className="rb-section-heading"><span className="rb-eyebrow">{tr('UN PIANO PER IL TUO LOCALE')}</span><h2>{tr('Parti dall’asporto.')}<br/><em>{tr('La sala è il prossimo passo.')}</em></h2><p>{tr('Due proposte, una differenza chiara: ordini da portare via, oppure anche al tavolo quando il servizio sarà disponibile.')}</p></Reveal><div className="rb-plan-grid">{rebitesPlans.map(plan=><article className={'rb-plan-card '+(plan.id==='lil-bites'?'is-takeaway':'is-dine-in')} key={plan.id} aria-labelledby={'rb-plan-'+plan.id}><header><span className="rb-plan-kind">{tr(plan.id==='lil-bites'?'Asporto':'Asporto + sala')}</span><h3 id={'rb-plan-'+plan.id}>{plan.name}</h3><p>{tr(plan.id==='lil-bites'?'Ricevi ordini d’asporto dal sito del tuo locale.':'Tutto Lil Bites, più gli ordini al tavolo in arrivo.')}</p></header><div className="rb-plan-price"><strong>{plan.monthlyCents/100} €</strong><span>/{tr('mese')}</span></div><p className="rb-plan-setup"><b>{plan.setupCents/100} €</b> {tr('di attivazione una tantum')}</p><ul>{(plan.id==='lil-bites'?['Sito con il nome e il menù del locale','Ordini d’asporto e orari di ritiro','Comande in cucina e stato dell’ordine','Gestione di prodotti, prezzi e disponibilità']:['Tutto quello che include Lil Bites']).map(point=><li key={point}><Check size={18}/><span>{tr(point)}</span></li>)}{plan.tableOrders==='planned'&&<><li className="rb-plan-upcoming"><UtensilsCrossed size={18}/><span>{tr('Ordini al tavolo')}<small>{tr('In arrivo')}</small></span></li><li className="rb-plan-upcoming"><Smartphone size={18}/><span>{tr('Menù dal QR del tavolo')}<small>{tr('In arrivo')}</small></span></li></>}</ul>{plan.tableOrders==='planned'&&<p className="rb-plan-note">{tr('Il servizio al tavolo non è ancora disponibile. La demo attuale mostra l’asporto.')}</p>}<a className={'rb-button '+(plan.id==='lil-bites'?'rb-primary':'rb-secondary')} href="#prova-locale" onClick={()=>setOfferPlan(plan.id)}>{tr(plan.id==='lil-bites'?'Voglio provare Lil Bites':'Mi interessa ReBites')}</a></article>)}</div><p className="rb-pricing-terms">{tr('Inclusioni, IVA e condizioni vengono specificate nella proposta. Nessun addebito da questa pagina.')}</p></section>
+    <RebitesOptionalCosts/>
     <RebitesTrialForm plan={offerPlan} onPlan={setOfferPlan}/>
     <section className="rb-access rb-wrap" id="accesso"><div><span className="rb-eyebrow">{tr('HAI GIÀ REBITES?')}</span><h2>{tr('Bentornato al lavoro.')}</h2><p>{tr('Accedi a REBITES per gestire il tuo locale.')}</p></div><div className="rb-access-entry"><a href={rebitesManagementUrl} className="rb-button rb-dark"><LockKeyhole size={19}/>{tr('Accedi al gestionale')}</a><small>{rebitesTenantDomain}</small></div></section>
     <section className="rb-closing"><div className="rb-wrap"><RebitesMark/><h2>{tr('Prima di decidere,')}<br/><em>{tr('mettici le mani.')}</em></h2><p>{tr('Fai un ordine di prova. Guardalo in cucina. Cambia il menù. Poi ricomincia.')}</p><a className="rb-button rb-primary" href={demoHref}><CirclePlay size={22}/>{tr('Entra nella demo')}</a><small>{tr('La demo si ripristina. Il tuo prossimo locale comincia da qui.')}</small></div></section>
