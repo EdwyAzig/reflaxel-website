@@ -4,35 +4,36 @@
   "files": [
     {
       "file": "catalog-desktop.webp",
-      "sha256": "20702eb1448a6973caa0c4b2349a1d637f6e53f1eed8501beae69d84df75899b"
+      "sha256": "15528a320552f7b0814cca109519a305b02db3ba00f66cb61f2cf6d22b903896"
     },
     {
       "file": "configurator-mobile.webp",
-      "sha256": "2f56cd8ff9dbeefde34c91d2e4058f1136f70557f930cd3d67865f96ed5c63a0"
+      "sha256": "e491e36a421ea6cd1b74be97945de7ce383f54c756adcd51a358954fe7cb1a56"
     },
     {
       "file": "menu-desktop.webp",
-      "sha256": "34ae5e17bb283e31fda8a135eca2172f4c472e3a530c3069430ccaedaf7cf132"
+      "sha256": "d1e840f675433acea644aabb17b9f0d6815fb2880694d6dc4c0fb4b710562ca8"
     },
     {
       "file": "menu-mobile.webp",
-      "sha256": "66dfcfe807d5fd2211d671863d8f639e645e0af3b25014027e6e99f095403f54"
+      "sha256": "cf7e5e380624625437e2131a46e5f944a2cb64d6da626e00b86574ac6e01178d"
     },
     {
       "file": "orders-desktop.webp",
-      "sha256": "60e30dcbf97a9be23eebcc117729b1ede27c24ead4339f831deda3169945bff9"
+      "sha256": "2d7858d4c9a5f044d2b3f73dd60dc31dc2c19cc240cefb02a6e3bdbfab9ac4bd"
     },
     {
       "file": "orders-mobile.webp",
-      "sha256": "6d21820d95aa9e439fa2743e23b846c92e393bd704b766de897452088fda6583"
+      "sha256": "f8ae3007408728acc46b2bc6f1f87d3ddcfea60b54676ce93bbdbf86d101afa1"
     },
     {
       "file": "payments-desktop.webp",
-      "sha256": "8129ce7f5b4a4cc1c689e95a1c714df97616f15f98f0eb39417b59033db2fd2a"
+      "sha256": "76d179415ba40a3c598f98f3f97afb77c2ab4a5d78ebce04887fb80942bf5366"
     },
     {
       "file": "settings-desktop.webp",
-      "sha256": "576fec8f3807769b851ae8429bd93504f743a053655acce406b30d37dd7c939f"
+      "sha256": "7fd68571a9d28dfc67e7ce14154110d39d702fefdfcbb8a3cf9e34a32fde22af"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-09"
 }
