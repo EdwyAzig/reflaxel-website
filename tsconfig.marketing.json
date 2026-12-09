@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/marketing-workspace/**/*.ts", "src/marketing-workspace/**/*.tsx", "src/vite-env.d.ts"],
+  "compilerOptions": { "resolveJsonModule": true },
+  "exclude": []
+}

@@ -1,0 +1,889 @@
+{
+  "content-social-profile": {
+    "field1": {
+      "mode": "single",
+      "options": [
+        {
+          "id": "facebook",
+          "label": {
+            "it": "Pagina Facebook",
+            "en": "Facebook Page"
+          }
+        },
+        {
+          "id": "instagram",
+          "label": {
+            "it": "Profilo Instagram",
+            "en": "Instagram profile"
+          }
+        },
+        {
+          "id": "both",
+          "label": {
+            "it": "Facebook e Instagram",
+            "en": "Facebook and Instagram"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "it": "Nessuno dei due",
+            "en": "Neither"
+          }
+        },
+        {
+          "id": "unknown",
+          "label": {
+            "it": "Devo ancora controllare",
+            "en": "I still need to check"
+          }
+        }
+      ],
+      "details": [
+        {
+          "key": "facebook",
+          "label": {
+            "it": "Link della Pagina Facebook",
+            "en": "Facebook Page link"
+          },
+          "type": "url",
+          "required": true,
+          "showFor": [
+            "facebook",
+            "both"
+          ],
+          "profileKey": "facebook"
+        },
+        {
+          "key": "instagram",
+          "label": {
+            "it": "Link del profilo Instagram",
+            "en": "Instagram profile link"
+          },
+          "type": "url",
+          "required": true,
+          "showFor": [
+            "instagram",
+            "both"
+          ],
+          "profileKey": "instagram"
+        }
+      ],
+      "pending": [
+        "unknown"
+      ]
+    },
+    "field2": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "create-facebook",
+          "label": {
+            "it": "Preparare la Pagina Facebook, se manca",
+            "en": "Set up the Facebook Page, if missing"
+          }
+        },
+        {
+          "id": "create-instagram",
+          "label": {
+            "it": "Preparare Instagram, se manca",
+            "en": "Set up Instagram, if missing"
+          }
+        },
+        {
+          "id": "business-info",
+          "label": {
+            "it": "Controllare dati, recapiti, orari e pulsante di contatto",
+            "en": "Check business details, contacts, hours and contact button"
+          }
+        },
+        {
+          "id": "identity",
+          "label": {
+            "it": "Preparare logo, copertina, foto e descrizione",
+            "en": "Prepare the logo, cover, photos and description"
+          }
+        },
+        {
+          "id": "visitor-test",
+          "label": {
+            "it": "Provare link e pulsanti da telefono",
+            "en": "Test links and buttons on a phone"
+          }
+        },
+        {
+          "id": "collections",
+          "label": {
+            "it": "Preparare presentazione, lavori e domande frequenti",
+            "en": "Prepare an introduction, past work and common questions"
+          }
+        }
+      ],
+      "other": true,
+      "details": [
+        {
+          "key": "createdFacebook",
+          "label": {
+            "it": "Link della Pagina Facebook preparata",
+            "en": "Link to the Facebook Page you prepared"
+          },
+          "type": "url",
+          "required": true,
+          "showFor": [
+            "create-facebook"
+          ]
+        },
+        {
+          "key": "createdInstagram",
+          "label": {
+            "it": "Link del profilo Instagram preparato",
+            "en": "Link to the Instagram profile you prepared"
+          },
+          "type": "url",
+          "required": true,
+          "showFor": [
+            "create-instagram"
+          ]
+        }
+      ]
+    }
+  },
+  "social-create": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "facebook",
+          "label": {
+            "it": "Pagina Facebook",
+            "en": "Facebook Page"
+          }
+        },
+        {
+          "id": "instagram",
+          "label": {
+            "it": "Instagram professionale",
+            "en": "Professional Instagram profile"
+          }
+        }
+      ],
+      "capture": {
+        "label": {
+          "it": "Link dei profili preparati",
+          "en": "Links to the profiles you prepared"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "social-access": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "facebook",
+          "label": {
+            "it": "Pagina Facebook",
+            "en": "Facebook Page"
+          }
+        },
+        {
+          "id": "instagram",
+          "label": {
+            "it": "Profilo Instagram",
+            "en": "Instagram profile"
+          }
+        },
+        {
+          "id": "suite",
+          "label": {
+            "it": "Meta Business Suite",
+            "en": "Meta Business Suite"
+          }
+        }
+      ],
+      "capture": {
+        "label": {
+          "it": "Link dei profili e nome dell’account cliente",
+          "en": "Profile links and client account name"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "brief": {
+    "answer0": {
+      "mode": "single",
+      "options": [
+        {
+          "id": "quotes",
+          "label": {
+            "it": "Richieste di preventivo",
+            "en": "Quote requests"
+          }
+        },
+        {
+          "id": "messages",
+          "label": {
+            "it": "Messaggi da persone interessate",
+            "en": "Messages from interested people"
+          }
+        },
+        {
+          "id": "bookings",
+          "label": {
+            "it": "Appuntamenti o prenotazioni",
+            "en": "Appointments or bookings"
+          }
+        },
+        {
+          "id": "sales",
+          "label": {
+            "it": "Acquisti",
+            "en": "Purchases"
+          }
+        },
+        {
+          "id": "visits",
+          "label": {
+            "it": "Visite al sito o al negozio",
+            "en": "Website or shop visits"
+          }
+        }
+      ],
+      "capture": {
+        "label": {
+          "it": "Risultato desiderato, dato iniziale e data",
+          "en": "Target, starting figure and date"
+        },
+        "type": "short",
+        "required": true
+      },
+      "other": true
+    },
+    "answer1": {
+      "mode": "short"
+    }
+  },
+  "brand": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "logo",
+          "label": {
+            "it": "Logo",
+            "en": "Logo"
+          }
+        },
+        {
+          "id": "colours",
+          "label": {
+            "it": "Colori",
+            "en": "Colours"
+          }
+        },
+        {
+          "id": "font",
+          "label": {
+            "it": "Caratteri del testo",
+            "en": "Fonts"
+          }
+        },
+        {
+          "id": "photos",
+          "label": {
+            "it": "Foto autorizzate",
+            "en": "Approved photos"
+          }
+        },
+        {
+          "id": "examples",
+          "label": {
+            "it": "Esempi approvati dal cliente",
+            "en": "Client-approved examples"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Esempio approvato e cose da evitare",
+          "en": "Approved example and things to avoid"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "approval": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "copy",
+          "label": {
+            "it": "Testi",
+            "en": "Text"
+          }
+        },
+        {
+          "id": "visuals",
+          "label": {
+            "it": "Immagini e video",
+            "en": "Images and videos"
+          }
+        },
+        {
+          "id": "destination",
+          "label": {
+            "it": "Pulsanti e pagina di arrivo",
+            "en": "Buttons and destination page"
+          }
+        },
+        {
+          "id": "budget",
+          "label": {
+            "it": "Spesa e periodo",
+            "en": "Spend and dates"
+          }
+        },
+        {
+          "id": "audience",
+          "label": {
+            "it": "Persone e zone da raggiungere",
+            "en": "People and areas to reach"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Link o nome della versione, referente e data della conferma",
+          "en": "Version link or name, approver and confirmation date"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "publish": {
+    "answer0": {
+      "mode": "url",
+      "capture": {
+        "label": {
+          "it": "Quando hai pubblicato e quali controlli hai fatto",
+          "en": "When you published it and what you checked"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "report": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "spend",
+          "label": {
+            "it": "Spesa reale",
+            "en": "Actual spend"
+          }
+        },
+        {
+          "id": "contacts",
+          "label": {
+            "it": "Richieste e qualità dei contatti",
+            "en": "Enquiries and contact quality"
+          }
+        },
+        {
+          "id": "sales",
+          "label": {
+            "it": "Acquisti e ricavi",
+            "en": "Purchases and revenue"
+          }
+        },
+        {
+          "id": "traffic",
+          "label": {
+            "it": "Visite e azioni sul sito",
+            "en": "Website visits and actions"
+          }
+        }
+      ],
+      "capture": {
+        "label": {
+          "it": "Periodo e link al resoconto dei dati reali",
+          "en": "Period and link to the actual figures"
+        },
+        "type": "short",
+        "required": true
+      },
+      "other": true
+    }
+  },
+  "tracking": {
+    "answer0": {
+      "mode": "single",
+      "options": [
+        {
+          "id": "contact",
+          "label": {
+            "it": "Richiesta di contatto o preventivo",
+            "en": "Contact or quote request"
+          }
+        },
+        {
+          "id": "booking",
+          "label": {
+            "it": "Appuntamento o prenotazione",
+            "en": "Appointment or booking"
+          }
+        },
+        {
+          "id": "purchase",
+          "label": {
+            "it": "Acquisto",
+            "en": "Purchase"
+          }
+        },
+        {
+          "id": "visit",
+          "label": {
+            "it": "Visita a una pagina importante",
+            "en": "Visit to an important page"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Account, evento contato e link alla prova",
+          "en": "Account, action counted and test link"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "strategy": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "new",
+          "label": {
+            "it": "Persone che non ci conoscono ancora",
+            "en": "People who do not know us yet"
+          }
+        },
+        {
+          "id": "interested",
+          "label": {
+            "it": "Persone che hanno già mostrato interesse",
+            "en": "People who have already shown interest"
+          }
+        },
+        {
+          "id": "customers",
+          "label": {
+            "it": "Clienti che hanno già acquistato",
+            "en": "Existing customers"
+          }
+        },
+        {
+          "id": "local",
+          "label": {
+            "it": "Persone nella zona del cliente",
+            "en": "People in the client’s area"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Persone, zona, bisogno e differenza reale del cliente",
+          "en": "People, area, need and the client’s real difference"
+        },
+        "type": "short",
+        "required": true
+      }
+    },
+    "answer1": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "demonstrate",
+          "label": {
+            "it": "Mostrare come funziona il servizio",
+            "en": "Show how the service works"
+          }
+        },
+        {
+          "id": "proof",
+          "label": {
+            "it": "Mostrare lavori e prove reali",
+            "en": "Show past work and real evidence"
+          }
+        },
+        {
+          "id": "questions",
+          "label": {
+            "it": "Rispondere ai dubbi delle persone",
+            "en": "Answer people’s questions"
+          }
+        },
+        {
+          "id": "offer",
+          "label": {
+            "it": "Presentare un’offerta concordata",
+            "en": "Present an agreed offer"
+          }
+        },
+        {
+          "id": "test",
+          "label": {
+            "it": "Confrontare versioni diverse",
+            "en": "Compare different versions"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Materiali, pagina e ripartizione della spesa concordati",
+          "en": "Agreed materials, page and spend allocation"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "creative": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "photo",
+          "label": {
+            "it": "Foto e immagini",
+            "en": "Photos and images"
+          }
+        },
+        {
+          "id": "video",
+          "label": {
+            "it": "Video brevi",
+            "en": "Short videos"
+          }
+        },
+        {
+          "id": "carousel",
+          "label": {
+            "it": "Più immagini da scorrere",
+            "en": "Swipe-through images"
+          }
+        },
+        {
+          "id": "copy",
+          "label": {
+            "it": "Testi e titoli",
+            "en": "Text and headlines"
+          }
+        },
+        {
+          "id": "page",
+          "label": {
+            "it": "Pagina da aprire dopo il clic",
+            "en": "Page to open after the click"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Link ai file o progetti, differenze e destinazione",
+          "en": "File or project links, differences and destination"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "keywords": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "buy",
+          "label": {
+            "it": "Ricerche di chi vuole acquistare",
+            "en": "Searches from people ready to buy"
+          }
+        },
+        {
+          "id": "local",
+          "label": {
+            "it": "Ricerche di servizi nella zona",
+            "en": "Searches for local services"
+          }
+        },
+        {
+          "id": "comparison",
+          "label": {
+            "it": "Ricerche di confronti e soluzioni",
+            "en": "Searches comparing options"
+          }
+        },
+        {
+          "id": "brand",
+          "label": {
+            "it": "Ricerche del nome del cliente",
+            "en": "Searches for the client’s name"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Parole esatte, gruppi e pagine collegate",
+          "en": "Exact search terms, groups and linked pages"
+        },
+        "type": "short",
+        "required": true
+      }
+    },
+    "answer1": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "irrelevant",
+          "label": {
+            "it": "Ricerche fuori dal servizio",
+            "en": "Searches outside the service"
+          }
+        },
+        {
+          "id": "area",
+          "label": {
+            "it": "Ricerche fuori dalla zona",
+            "en": "Searches outside the area"
+          }
+        },
+        {
+          "id": "intent",
+          "label": {
+            "it": "Ricerche con un bisogno diverso",
+            "en": "Searches with a different need"
+          }
+        },
+        {
+          "id": "cost",
+          "label": {
+            "it": "Stime di costo controllate nel planner",
+            "en": "Cost estimates checked in the planner"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Esclusioni effettive, stime, fonte e data",
+          "en": "Actual exclusions, estimates, source and date"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "seo-audit": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "access",
+          "label": {
+            "it": "Accessi a sito e strumenti",
+            "en": "Website and tool access"
+          }
+        },
+        {
+          "id": "index",
+          "label": {
+            "it": "Pagine che Google riesce a trovare",
+            "en": "Pages Google can find"
+          }
+        },
+        {
+          "id": "local",
+          "label": {
+            "it": "Scheda attività su Google Maps",
+            "en": "Business Profile on Google Maps"
+          }
+        },
+        {
+          "id": "mobile",
+          "label": {
+            "it": "Pagine e contatti da telefono",
+            "en": "Pages and contact options on a phone"
+          }
+        },
+        {
+          "id": "content",
+          "label": {
+            "it": "Contenuti e pagine dei servizi",
+            "en": "Content and service pages"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Link al sito, strumenti e prove dei problemi trovati",
+          "en": "Website and tool links, and evidence of issues"
+        },
+        "type": "short",
+        "required": true
+      }
+    },
+    "answer1": {
+      "mode": "single",
+      "options": [
+        {
+          "id": "access",
+          "label": {
+            "it": "Sistemare prima gli accessi",
+            "en": "Fix access first"
+          }
+        },
+        {
+          "id": "technical",
+          "label": {
+            "it": "Correggere un problema del sito",
+            "en": "Fix a website issue"
+          }
+        },
+        {
+          "id": "content",
+          "label": {
+            "it": "Migliorare una pagina importante",
+            "en": "Improve an important page"
+          }
+        },
+        {
+          "id": "local",
+          "label": {
+            "it": "Completare la scheda su Google",
+            "en": "Complete the Google Business Profile"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Correzione, responsabile, dato iniziale e prossimo controllo",
+          "en": "Fix, owner, starting figure and next check"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  },
+  "email-setup": {
+    "answer0": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "permission",
+          "label": {
+            "it": "Destinatari che possiamo contattare",
+            "en": "People we are allowed to contact"
+          }
+        },
+        {
+          "id": "group",
+          "label": {
+            "it": "Gruppo di persone a cui scrivere",
+            "en": "Group of people to email"
+          }
+        },
+        {
+          "id": "sequence",
+          "label": {
+            "it": "Ordine e tempi dei messaggi",
+            "en": "Message order and timing"
+          }
+        },
+        {
+          "id": "unsubscribe",
+          "label": {
+            "it": "Modo per non ricevere più email",
+            "en": "Way to unsubscribe"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Provenienza dei contatti, uso consentito e sequenza scelta",
+          "en": "Contact source, permitted use and chosen sequence"
+        },
+        "type": "short",
+        "required": true
+      }
+    },
+    "answer1": {
+      "mode": "multiple",
+      "options": [
+        {
+          "id": "phone",
+          "label": {
+            "it": "Letta da telefono",
+            "en": "Read on a phone"
+          }
+        },
+        {
+          "id": "desktop",
+          "label": {
+            "it": "Letta da computer",
+            "en": "Read on a computer"
+          }
+        },
+        {
+          "id": "links",
+          "label": {
+            "it": "Provati tutti i link",
+            "en": "All links tested"
+          }
+        },
+        {
+          "id": "reply",
+          "label": {
+            "it": "Controllata la risposta al mittente",
+            "en": "Reply to sender checked"
+          }
+        },
+        {
+          "id": "unsubscribe",
+          "label": {
+            "it": "Provata la disiscrizione",
+            "en": "Unsubscribe tested"
+          }
+        }
+      ],
+      "other": true,
+      "capture": {
+        "label": {
+          "it": "Dove hai fatto la prova e link o riferimento al test",
+          "en": "Where you tested it and a test link or reference"
+        },
+        "type": "short",
+        "required": true
+      }
+    }
+  }
+}

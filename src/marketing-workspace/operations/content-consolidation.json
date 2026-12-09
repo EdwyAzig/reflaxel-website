@@ -1,0 +1,672 @@
+{
+  "overrides": [
+    {
+      "canonicalId": "content-copy-brief",
+      "mergedIds": [
+        "content-copy-brief",
+        "strategy-brief-contenuto"
+      ],
+      "rationale": "Entrambe producono la stessa scheda approvabile prima di testo e grafica: destinatario, problema, messaggio, prova, formato e azione. Una sola azione evita di riscrivere il brief e mantiene il passaggio allo Studio.",
+      "operation": {
+        "id": "content-copy-brief",
+        "title": "Definisci messaggio, lettore e azione",
+        "phase": "brief",
+        "summary": "Una scheda unica collega pubblico, problema, messaggio, prova e produzione alla campagna.",
+        "when": "Prima di scrivere testo, creare grafica o preparare una variante.",
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "scope": "client",
+        "kind": "task",
+        "inputs": [
+          {
+            "key": "field1",
+            "label": "Destinatario, problema e obiettivo",
+            "type": "textarea",
+            "required": true,
+            "help": "Persona, situazione e fase, domanda concreta e risultato del contenuto."
+          },
+          {
+            "key": "field2",
+            "label": "Messaggio, prova e prossimo passo",
+            "type": "textarea",
+            "required": true,
+            "help": "Beneficio, evidenza disponibile, CTA e destinazione verificata."
+          },
+          {
+            "key": "field3",
+            "label": "Formato e materiali",
+            "type": "textarea",
+            "required": true,
+            "help": "Canale, formato, asset autorizzati, vincoli del servizio e chi approva."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Apri il cliente e la campagna. Scegli il destinatario specifico e il punto del percorso in cui vedrà il contenuto.",
+            "Restringi il tema a una domanda o un problema che questo contenuto può risolvere; separa gli argomenti che richiedono altri pezzi.",
+            "Definisci cosa il contenuto deve ottenere: chiarire, dimostrare, rispondere a un dubbio o ottenere una richiesta.",
+            "Scrivi un messaggio centrale e un beneficio concreto che il cliente può mantenere. Collega una prova verificabile e i relativi materiali autorizzati.",
+            "Scegli una prossima azione proporzionata e controlla la destinazione; evita richieste concorrenti.",
+            "Concorda canale, formato e vincoli del servizio e prepara una scaletta essenziale di apertura, sviluppo, prova e chiusura.",
+            "Fai confermare la direzione e passa la stessa scheda allo Studio con cliente, campagna e asset collegati."
+          ],
+          "intermediate": [
+            "Definisci persona, fase, domanda circoscritta e obiettivo del pezzo nella campagna.",
+            "Collega un messaggio e beneficio a una prova disponibile e autorizzata; conferma CTA e destinazione.",
+            "Concorda formato, materiali, vincoli e approvatore, poi passa brief e scaletta allo Studio nello stesso contesto."
+          ],
+          "advanced": [
+            "Consegna una sola scheda con destinatario e fase, domanda, risultato, messaggio, prova, CTA e destinazione; non duplicare il brief tra testo e grafica.",
+            "Accetta il brief quando beneficio dimostrabile, asset autorizzati, formato, vincoli e approvatore sono disponibili; segnala come blocco ciò che manca.",
+            "Passa allo Studio cliente, campagna e materiali collegati mantenendo una promessa e un prossimo passo riconoscibili."
+          ]
+        },
+        "checks": [
+          "Una persona, domanda e messaggio centrale riconoscibili",
+          "Beneficio sostenuto da prova e materiali autorizzati",
+          "Formato, destinazione e approvatore disponibili"
+        ],
+        "strategies": [],
+        "links": [],
+        "sourceRefs": [
+          {
+            "lessonId": "l-032",
+            "sectionId": "concept-1-the-seven-fundamentals-of-good-content-writing-the-framework-that-separates-pro-from-amateur"
+          },
+          {
+            "lessonId": "l-039",
+            "sectionId": "exercise-5-create-a-full-channel-creative-brief"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "framework-0-content-design-methodology-foundation-before-writing"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "the-content-structure-framework-universal"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "framework-1-the-7-step-advertising-campaign-design-process"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "card-4-advertising-campaign-steps"
+          }
+        ],
+        "recommendedFor": [
+          "social",
+          "meta",
+          "google",
+          "email",
+          "tiktok",
+          "seo"
+        ]
+      }
+    },
+    {
+      "canonicalId": "content-editorial-system",
+      "mergedIds": [
+        "content-editorial-system",
+        "strategy-mix-editoriale",
+        "strategy-calendario-capacita"
+      ],
+      "rationale": "Mix e calendario sono due decisioni consecutive dello stesso piano editoriale. L’output unico comprende rubriche, funzione, quantità, materiali, dipendenze, responsabili e date; non occorrono tre schede con gli stessi contenuti.",
+      "operation": {
+        "id": "content-editorial-system",
+        "title": "Scegli rubriche e calendario sostenibile",
+        "phase": "strategy",
+        "summary": "Un piano editoriale unisce funzione dei contenuti, capacità e passaggio in approvazione.",
+        "when": "All’avvio di un servizio continuativo e per ogni ciclo editoriale.",
+        "services": [
+          "social",
+          "meta",
+          "tiktok",
+          "email",
+          "seo",
+          "google"
+        ],
+        "scope": "client",
+        "kind": "strategy",
+        "inputs": [
+          {
+            "key": "field1",
+            "label": "Rubriche e funzione",
+            "type": "textarea",
+            "required": true,
+            "help": "Per ogni rubrica: bisogno e fase, beneficio, idea, formato e CTA. Indica mix e quantità concordati."
+          },
+          {
+            "key": "field2",
+            "label": "Calendario e responsabilità",
+            "type": "textarea",
+            "required": true,
+            "help": "Per ogni uscita: canale, materiale, autore, referente, revisione, date e dipendenze."
+          },
+          {
+            "key": "field3",
+            "label": "Valutazione del ciclo",
+            "type": "textarea",
+            "required": false,
+            "help": "Misura utile da rilevare, contenuti bloccati e modifiche da portare al ciclo successivo."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Leggi obiettivo, pubblico, percorso di scelta e piano acquistato. Conta i contenuti e formati inclusi e l’intervallo da coprire.",
+            "Elenca materiali realmente disponibili: spiegazioni, lavori, testimonianze autorizzate, persone, dimostrazioni e offerte. Segna cosa manca e chi lo fornirà.",
+            "Scegli poche rubriche per le funzioni necessarie: aiutare a capire, dimostrare, costruire relazione o proporre un’offerta reale. Non applicare percentuali fisse dei libri.",
+            "Per ogni rubrica scrivi bisogno e fase, beneficio, idea concreta, formato e CTA. Conferma che quantità e materiali siano sostenibili.",
+            "Distribuisci le uscite nel periodo e assegna a ciascuna canale, asset, autore, referente, revisore, data di raccolta, approvazione e pubblicazione.",
+            "Organizza in parallelo ricerca, raccolta e bozze quando hanno gli input; conserva tempo per verifiche e correzioni senza includere riprese fuori accordo.",
+            "Controlla offerte, eventi, disponibilità e carico del team. Fai confermare il piano e segnala ciò che attende materiali o deve essere ripianificato.",
+            "Rileva il risultato utile concordato nel ciclo e usa domande, problemi e dati per aggiornare mix e calendario successivi."
+          ],
+          "intermediate": [
+            "Scegli rubriche da bisogni e fasi, con beneficio, CTA e materiali; verifica volumi e formati acquistati.",
+            "Costruisci un calendario con canale, asset, responsabili, scadenze e approvazioni; parallelizza soltanto attività con input disponibili.",
+            "Conferma offerte e capacità, gestisci blocchi e ripianificazioni e rivedi il mix con il risultato del ciclo."
+          ],
+          "advanced": [
+            "Consegna un piano unico con rubriche motivate e calendario eseguibile: ogni uscita ha funzione, messaggio, formato, canale, asset, CTA, responsabili e date.",
+            "Verifica quantità contrattuali, disponibilità dei materiali, dipendenze e capacità di revisione; nessuna percentuale o cadenza dei casi è una soglia universale.",
+            "Rendi visibili attività parallele, attese e ripianificazioni. Riesamina il risultato utile del ciclo prima di modificare frequenza o mix."
+          ]
+        },
+        "checks": [
+          "Rubriche collegate a bisogni e fasi del percorso",
+          "Quantità e materiali sostenibili nel perimetro acquistato",
+          "Ogni uscita ha responsabili, dipendenze e date realistiche",
+          "Piano confermato e misura del ciclo definita"
+        ],
+        "strategies": [
+          {
+            "id": "educazione",
+            "name": "Spiegare un problema",
+            "when": "Il pubblico deve capire o svolgere un’attività.",
+            "steps": [
+              "Scegli una domanda reale e un passaggio applicabile.",
+              "Abbina spiegazione, esempio e approfondimento pertinente nel calendario."
+            ]
+          },
+          {
+            "id": "trust",
+            "name": "Dimostrare e costruire fiducia",
+            "when": "Serve prova prima della richiesta.",
+            "steps": [
+              "Seleziona lavori, dimostrazioni e testimonianze autorizzate con contesto e limiti.",
+              "Collega ogni prova a un servizio e a una prossima azione semplice."
+            ]
+          },
+          {
+            "id": "community",
+            "name": "Ascoltare e attivare la community",
+            "when": "Serve capire bisogni o costruire relazione.",
+            "steps": [
+              "Scegli domande specifiche e contenuti di processo.",
+              "Assegna chi risponde e riporta gli spunti nel ciclo successivo."
+            ]
+          },
+          {
+            "id": "offer",
+            "name": "Sostenere un’offerta reale",
+            "when": "Promozione o disponibilità sono confermate.",
+            "steps": [
+              "Distribuisci problema, spiegazione, prova e proposta coerenti.",
+              "Collega condizioni e scadenze effettive alla destinazione corretta."
+            ]
+          }
+        ],
+        "links": [],
+        "sourceRefs": [
+          {
+            "lessonId": "l-024",
+            "sectionId": "the-facebook-content-strategy-framework"
+          },
+          {
+            "lessonId": "l-025",
+            "sectionId": "step-3-create-a-content-pillars-strategy"
+          },
+          {
+            "lessonId": "l-027",
+            "sectionId": "step-4-establish-consistent-posting-schedule-week-4"
+          },
+          {
+            "lessonId": "l-035",
+            "sectionId": "framework-1-editorial-calendar-system"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "step-4-decide-on-your-posting-strategy-and-content-calendar"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "concept-3-content-mix-beats-single-type-content"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "concept-4-tofu-vs-mofu-vs-bofu-content-funnel-positioning"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "mistake-4-posting-randomly-without-a-strategy"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "tip-4-the-content-mix"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "how-to-create-content-that-performs-across-all-platforms"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "concept-1-all-social-content-solves-a-problem-or-entertains"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "level-1-beginner"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "level-2-intermediate"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "level-3-advanced"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "the-content-rhythm-framework"
+          },
+          {
+            "lessonId": "l-009",
+            "sectionId": "section-8-implementation-timeline-milestones"
+          },
+          {
+            "lessonId": "l-009",
+            "sectionId": "exercise-1-business-concept-definition"
+          }
+        ],
+        "recommendedFor": [
+          "social"
+        ]
+      }
+    },
+    {
+      "canonicalId": "content-engagement-protocol",
+      "mergedIds": [
+        "content-engagement-protocol",
+        "strategy-community-risposte"
+      ],
+      "rationale": "Entrambe producono regole di presidio, FAQ, responsabilità e passaggio interno per le stesse conversazioni. La procedura unica include anche una prova del passaggio e il riuso delle domande.",
+      "operation": {
+        "id": "content-engagement-protocol",
+        "title": "Organizza risposte e conversazioni",
+        "phase": "production",
+        "summary": "Turni, risposte verificate e passaggi interni per gestire conversazioni senza perdere richieste.",
+        "when": "Prima di attivare un presidio o una campagna che generano commenti e messaggi.",
+        "services": [
+          "social",
+          "meta",
+          "tiktok",
+          "email"
+        ],
+        "scope": "client",
+        "kind": "task",
+        "inputs": [
+          {
+            "key": "field1",
+            "label": "Canali, turni e passaggi",
+            "type": "textarea",
+            "required": true,
+            "help": "Canali inclusi, operatore e sostituto, fasce di controllo, tempi realistici e casi da inoltrare."
+          },
+          {
+            "key": "field2",
+            "label": "Risposte verificate e riscontri",
+            "type": "textarea",
+            "required": true,
+            "help": "FAQ contestualizzate, dati autorizzati, destinazioni, esito della prova e temi da riportare nel piano."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Elenca commenti, annunci, menzioni, recensioni e messaggi pertinenti, chiarendo quali canali rientrano nel servizio.",
+            "Nomina operatore e sostituto, fasce di controllo e tempi sostenibili; concorda gestione di assenze e festività.",
+            "Raccogli domande frequenti e dati verificati del cliente: servizi, zona, disponibilità, condizioni e contatto utile. Prepara risposte coerenti con il tono.",
+            "Rispondi al punto specifico della persona, aggiungi un’informazione utile e una sola domanda se serve; evita risposte automatiche fuori contesto.",
+            "Distingui informazioni pubbliche e casi personali. Inoltra preventivi, reclami, dati riservati e richieste fuori competenza al referente concordato.",
+            "Prova un messaggio dall’arrivo alla risposta o al passaggio interno e verifica che il referente lo riceva e ne assuma la gestione.",
+            "Registra temi, richieste passate e relativo esito. Riporta problemi ricorrenti e domande nel piano senza confondere interazioni e vendite."
+          ],
+          "intermediate": [
+            "Definisci canali inclusi, operatori, sostituzioni e tempi reali di presidio.",
+            "Prepara FAQ verificate e risposte contestuali, distinguendo casi pubblici, personali e da inoltrare.",
+            "Prova il passaggio al referente e registra esiti e temi da usare nel ciclo editoriale."
+          ],
+          "advanced": [
+            "Consegna regole di presidio con proprietari, fasce e sostituzioni, più risposte verificate e matrice dei casi da inoltrare.",
+            "Verifica un passaggio completo dal messaggio al referente: la sola risposta pubblica non dimostra la presa in carico.",
+            "Usa il registro per ridurre domande ripetute e migliorare il servizio; mantieni distinti interazioni, richieste utili e vendite."
+          ]
+        },
+        "checks": [
+          "Presidio sostenibile con operatore e sostituto",
+          "Risposte specifiche basate su dati verificati",
+          "Casi personali e passaggi interni definiti e provati",
+          "Temi ricorrenti e richieste hanno un seguito"
+        ],
+        "strategies": [],
+        "links": [],
+        "sourceRefs": [
+          {
+            "lessonId": "l-024",
+            "sectionId": "step-6-establish-an-engagement-protocol"
+          },
+          {
+            "lessonId": "l-025",
+            "sectionId": "respond-to-comments-strategically"
+          },
+          {
+            "lessonId": "l-029",
+            "sectionId": "meaningful-reply-strategy"
+          },
+          {
+            "lessonId": "l-045",
+            "sectionId": "concept-4-prevention-avoiding-crisis-before-it-starts"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "mistake-5-ignoring-your-audience-after-you-gain-followers"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "a-the-communication-process-why-messages-fail"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "the-content-rhythm-framework"
+          }
+        ],
+        "recommendedFor": []
+      }
+    },
+    {
+      "canonicalId": "content-copy-five-cs",
+      "mergedIds": [
+        "content-copy-five-cs",
+        "strategy-leggibilita-contenuto"
+      ],
+      "rationale": "Entrambe verificano lo stesso testo per chiarezza, tono, gerarchia, prove e prossimo passo. Una revisione editoriale unica comprende lettura sul formato finale e riscontro di comprensione; il controllo completo dell’asset resta distinto.",
+      "operation": {
+        "id": "content-copy-five-cs",
+        "title": "Rendi il testo chiaro, credibile e applicabile",
+        "phase": "production",
+        "summary": "Una revisione di messaggio, tono, prove e lettura con riscontro nel formato reale.",
+        "when": "Dopo la bozza e prima della revisione del cliente.",
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "scope": "client",
+        "kind": "task",
+        "inputs": [
+          {
+            "key": "field1",
+            "label": "Testo revisionato",
+            "type": "textarea",
+            "required": true,
+            "help": "Versione con apertura, risposta, supporto, prova e CTA ordinati."
+          },
+          {
+            "key": "field2",
+            "label": "Verifiche e riscontro",
+            "type": "textarea",
+            "required": true,
+            "help": "Fonti controllate, tono, termini spiegati, tagli, prova di comprensione e dubbi da approvare."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Riprendi persona, bisogno e azione attesa; leggi l’apertura come chi non conosce il brand e controlla che il beneficio sia riconoscibile.",
+            "Verifica un tono coerente con brand e situazione e spiega il gergo indispensabile senza dedurlo solo da età o ruolo del pubblico.",
+            "Ordina risposta, punti di supporto, esempi, prova e prossimo passo. Usa titoli e sezioni che aiutino a trovare l’informazione.",
+            "Taglia ripetizioni, premesse e frasi vaghe mantenendo condizioni, esempi e passaggi necessari.",
+            "Controlla cifre, citazioni e claim contro le fonti; distingui risultati reali, esempi e ipotesi. Per la ricerca usa termini naturali senza ripetizioni artificiali.",
+            "Leggi ad alta voce e nel formato finale, anche da telefono. Controlla paragrafi, spazi, enfasi e CTA senza mettere tutto in evidenza.",
+            "Chiedi a una persona pertinente cosa ha capito e dove si è fermata; correggi e salva la versione pronta con ciò che il revisore deve ancora verificare."
+          ],
+          "intermediate": [
+            "Allinea apertura, tono e ordine a persona, bisogno e azione attesa; chiarisci gergo e frasi vaghe.",
+            "Riduci ripetizioni mantenendo prove, condizioni ed esempi; verifica ogni claim contro le fonti.",
+            "Prova lettura e comprensione nel formato reale, correggi e consegna versione e questioni aperte al revisore."
+          ],
+          "advanced": [
+            "Consegna un testo che renda trovabili risposta, prova e prossimo passo; voce del brand e termini necessari devono risultare comprensibili.",
+            "Accetta claim, cifre e citazioni solo con una fonte verificata e condizioni esplicite; conserva esempi e limiti quando elimini parole.",
+            "Valida gerarchia, lettura mobile e comprensione con una persona pertinente, registrando riscontro e questioni ancora da approvare."
+          ]
+        },
+        "checks": [
+          "Messaggio e tono comprensibili al destinatario",
+          "Claim verificati e condizioni conservate",
+          "Risposta, prova e prossimo passo trovabili nel formato reale",
+          "Riscontro di comprensione considerato"
+        ],
+        "strategies": [],
+        "links": [],
+        "sourceRefs": [
+          {
+            "lessonId": "l-032",
+            "sectionId": "concept-3-the-five-c-s-of-content-writing-the-formula-for-compelling-content"
+          },
+          {
+            "lessonId": "l-034",
+            "sectionId": "framework-4-pre-send-quality-checklist"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "framework-0-content-design-methodology-foundation-before-writing"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "the-content-structure-framework-universal"
+          }
+        ],
+        "recommendedFor": [
+          "email"
+        ]
+      }
+    },
+    {
+      "canonicalId": "content-copy-draft",
+      "mergedIds": [
+        "content-copy-draft",
+        "strategy-apertura-struttura"
+      ],
+      "rationale": "Entrambe producono la bozza dal brief: apertura, sviluppo, esempi, prova e CTA. La procedura unica conserva alternative di apertura e strutture applicabili, lasciando la revisione editoriale come azione successiva.",
+      "operation": {
+        "id": "content-copy-draft",
+        "title": "Scrivi una bozza che mantiene la promessa",
+        "phase": "production",
+        "summary": "Dal brief a un testo con apertura pertinente, struttura utile, prova e prossimo passo.",
+        "when": "Il brief del contenuto è confermato e le prove sono disponibili.",
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "scope": "client",
+        "kind": "strategy",
+        "inputs": [
+          {
+            "key": "field1",
+            "label": "Apertura, struttura e bozza",
+            "type": "textarea",
+            "required": true,
+            "help": "Alternative di apertura, scelta, passaggi, esempio, prova e chiusura."
+          },
+          {
+            "key": "field2",
+            "label": "Controlli e questioni aperte",
+            "type": "textarea",
+            "required": true,
+            "help": "Corrispondenza con il brief, fonti, destinazione e punti da verificare prima della revisione."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Rileggi destinatario, problema, beneficio e azione del brief e tieni visibili le prove raccolte.",
+            "Scegli una struttura utile: procedura, confronto, problema e soluzione oppure storia documentata.",
+            "Scrivi più aperture coerenti: domanda concreta, osservazione, errore da evitare o risultato reale. Scegline una comprensibile senza conoscere il brand.",
+            "Prepara una scaletta con pochi punti applicabili, esempio, prova e conclusione. Elimina argomenti che non servono allo scopo.",
+            "Scrivi la prima bozza con parole del pubblico e dettagli del cliente, separando stesura e correzione.",
+            "Collega una CTA proporzionata alla destinazione prevista e controlla che lo sviluppo consegni ciò che l’apertura promette.",
+            "Confronta la bozza con brief e fonti, segna fatti o dettagli da verificare e passa alla revisione editoriale."
+          ],
+          "intermediate": [
+            "Scegli struttura e apertura dal problema del brief, usando solo una promessa sostenibile.",
+            "Stendi punti applicabili, esempi e prove con un prossimo passo coerente.",
+            "Confronta sviluppo e apertura, registra dubbi e fonti e consegna la bozza alla revisione editoriale."
+          ],
+          "advanced": [
+            "Consegna una bozza con apertura scelta fra alternative, sviluppo coerente, applicazione, prova e CTA; non aggiungere promesse assenti dal brief.",
+            "Verifica che la struttura risolva il compito: una procedura deve essere eseguibile, un confronto equo e una storia documentata.",
+            "Passa alla revisione con fonte dei claim, destinazione e questioni aperte esplicite; non chiamare finale una bozza non verificata."
+          ]
+        },
+        "checks": [
+          "Apertura comprensibile e promessa mantenuta",
+          "Struttura pertinente al compito del lettore",
+          "Esempi, prove e CTA coerenti con il brief",
+          "Questioni aperte segnalate prima della revisione"
+        ],
+        "strategies": [
+          {
+            "id": "howto",
+            "name": "Procedura pratica",
+            "when": "La persona deve riuscire a fare qualcosa.",
+            "steps": [
+              "Indica preparazione e passaggi ordinati.",
+              "Mostra errore frequente, controllo finale e prossima azione."
+            ]
+          },
+          {
+            "id": "comparison",
+            "name": "Confronto di opzioni",
+            "when": "La persona deve scegliere.",
+            "steps": [
+              "Usa criteri coerenti e limiti verificati per ogni opzione.",
+              "Spiega quale opzione è adatta a quale situazione."
+            ]
+          },
+          {
+            "id": "story",
+            "name": "Storia documentata",
+            "when": "Un caso reale mostra il cambiamento.",
+            "steps": [
+              "Descrivi situazione, ostacolo, intervento e risultato reale.",
+              "Rendi chiaro cosa è trasferibile e cosa dipende dal caso."
+            ]
+          }
+        ],
+        "links": [],
+        "sourceRefs": [
+          {
+            "lessonId": "l-032",
+            "sectionId": "concept-4-the-content-writing-process-how-professional-writers-actually-write"
+          },
+          {
+            "lessonId": "l-035",
+            "sectionId": "concept-3-article-formats-and-when-to-use-each"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "framework-1-the-content-hook-framework"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "the-content-structure-framework-universal"
+          },
+          {
+            "lessonId": "l-008",
+            "sectionId": "concept-2-content-performance-depends-on-hook-structure-and-credibility"
+          }
+        ],
+        "recommendedFor": []
+      }
+    }
+  ],
+  "distinct": [
+    {
+      "operationIds": [
+        "content-audience-listening",
+        "strategy-pubblico-riscontri"
+      ],
+      "rationale": "L’ascolto produce un repertorio di parole, dubbi e temi da contenuti e conversazioni; la ricerca del pubblico produce un profilo di segmento e un processo di acquisto. Possono procedere in parallelo e condividere riscontri senza sostituirsi."
+    },
+    {
+      "operationIds": [
+        "content-creative-test",
+        "strategy-esperimento"
+      ],
+      "rationale": "Il primo prepara il confronto fra esecuzioni creative e ne verifica qualità del traffico; il secondo è un protocollo generale anche per percorso o prezzo. Applicabilità e output specifici differiscono; riusare il protocollo invece di chiedere due test della stessa ipotesi."
+    },
+    {
+      "operationIds": [
+        "content-scarcity-offer",
+        "strategy-promozione"
+      ],
+      "rationale": "La strategia sceglie l’incentivo in base a ostacolo ed economia; l’azione content verifica che condizioni, disponibilità e termine siano reali e coerenti prima di comunicarle. Scelta e controllo della promessa sono passaggi complementari."
+    },
+    {
+      "operationIds": [
+        "content-dm-conversion",
+        "strategy-passaggio-commerciale"
+      ],
+      "rationale": "La prima guida una singola conversazione in DM a un prossimo passo; la seconda definisce il sistema di ricezione, seguito e misura fra marketing e vendita. Output individuale e processo complessivo restano distinti."
+    },
+    {
+      "operationIds": [
+        "content-copy-five-cs",
+        "content-creative-qa"
+      ],
+      "rationale": "La revisione editoriale corregge testo, tono, prove e comprensione; il controllo creativo valida la versione finale dell’asset, diritti, resa, destinazione e approvazione. Non sono due revisioni dello stesso output."
+    },
+    {
+      "operationIds": [
+        "content-seo-audit",
+        "strategy-audit-presenza"
+      ],
+      "rationale": "L’audit di presenza inventaria canali e coerenza; l’audit SEO raccoglie evidenze tecniche e ostacoli di scansione, indicizzazione e fruizione del sito."
+    },
+    {
+      "operationIds": [
+        "content-influencer-selection",
+        "strategy-partner-mappa"
+      ],
+      "rationale": "La selezione influencer appartiene alla campagna del cliente; la mappa partner sviluppa la rete commerciale dell’agenzia. Lo scope è diverso e il contesto non va mescolato."
+    },
+    {
+      "operationIds": [
+        "content-product-catalog",
+        "strategy-canale-distribuzione"
+      ],
+      "rationale": "La strategia sceglie l’architettura commerciale diretta o tramite intermediari; la scheda prodotto verifica materiali, condizioni, disponibilità e funzionamento della destinazione scelta."
+    }
+  ]
+}

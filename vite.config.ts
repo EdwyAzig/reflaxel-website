@@ -2,6 +2,7 @@ import path from 'path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
+import {rebitesManagementPlugin} from './server/rebites-management.mjs';
 
 const projectDirectory = fileURLToPath(new URL('.', import.meta.url));
 
@@ -10,7 +11,8 @@ const env=loadEnv(mode,projectDirectory,'VITE_');
 const siteUrl=process.env.VITE_SITE_URL||env.VITE_SITE_URL||'https://reflaxel.com';
 return {
   define:{'import.meta.env.VITE_SITE_URL':JSON.stringify(siteUrl),'import.meta.env.VITE_NOINDEX':JSON.stringify(['deploy-preview','branch-deploy'].includes(process.env.CONTEXT??''))},
-  plugins: [react()],
+  plugins: [react(),rebitesManagementPlugin(()=>({...loadEnv(mode,projectDirectory,''),...process.env}))],
+  optimizeDeps: { include: ['react-dom/server', 'fflate', '@supabase/supabase-js'] },
   resolve: {
     alias: {
       '@': path.resolve(projectDirectory, './src'),

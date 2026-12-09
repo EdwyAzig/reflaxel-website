@@ -1,0 +1,573 @@
+[
+  {
+    "id": "construction",
+    "name": "Construction & Renovation",
+    "description": "Interventi, lavorazioni e relazioni con il cliente: strutture per raccontare un progetto con fotografie e informazioni reali.",
+    "templates": [
+      {
+        "id": "construction-before-after",
+        "name": "Prima e dopo",
+        "postType": "before-after",
+        "structure": "before-after",
+        "headline": "Lo stesso spazio, una nuova lettura",
+        "description": "Affianca le immagini di un intervento e racconta che cosa è cambiato.",
+        "required": [
+          "two-images"
+        ],
+        "hint": "Usa fotografie dello stesso ambiente con inquadratura confrontabile. Indica quale immagine è precedente."
+      },
+      {
+        "id": "construction-project-hero",
+        "name": "Progetto completato",
+        "postType": "completed-project",
+        "structure": "hero",
+        "headline": "Un progetto, nei suoi dettagli",
+        "description": "Dai spazio alla fotografia principale e alle scelte del lavoro.",
+        "required": [],
+        "hint": "Scegli una fotografia finale del progetto e mantieni breve la descrizione dell’intervento."
+      },
+      {
+        "id": "construction-progress",
+        "name": "Avanzamento lavori",
+        "postType": "work-progress",
+        "structure": "timeline",
+        "headline": "Il lavoro, passo dopo passo",
+        "description": "Organizza le fasi documentate di un intervento in una sequenza chiara.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Indica date e stato effettivo delle fasi. Non presentare un’attività programmata come già completata."
+      },
+      {
+        "id": "construction-material",
+        "name": "Materiale in primo piano",
+        "postType": "material-focus",
+        "structure": "specification",
+        "headline": "Una scelta di materiale",
+        "description": "Presenta una superficie con dettagli tecnici utili alla scelta.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Inserisci caratteristiche da schede tecniche e limita i dati a quelli rilevanti per il progetto."
+      },
+      {
+        "id": "construction-services",
+        "name": "Ambiti di intervento",
+        "postType": "service-overview",
+        "structure": "grid",
+        "headline": "Da dove possiamo cominciare",
+        "description": "Raccogli i servizi disponibili in una griglia leggibile.",
+        "required": [],
+        "hint": "Usa categorie concrete e fotografie pertinenti. Evita un elenco di servizi che l’azienda non offre."
+      },
+      {
+        "id": "construction-site-visit",
+        "name": "Richiesta sopralluogo",
+        "postType": "site-visit",
+        "structure": "contact",
+        "headline": "Parliamo del tuo spazio",
+        "description": "Invita a descrivere l’intervento e concordare un primo contatto.",
+        "required": [],
+        "hint": "Specifica area servita e modalità di contatto. Prezzo e gratuità vanno indicati solo se confermati."
+      },
+      {
+        "id": "construction-testimonial",
+        "name": "Voce del cliente",
+        "postType": "testimonial",
+        "structure": "quote",
+        "headline": "La parola a chi ci ha scelto",
+        "description": "Dedica una composizione al riscontro reale di un cliente.",
+        "required": [
+          "consent"
+        ],
+        "hint": "Usa una citazione autorizzata e fedele. Non inventare nome, recensione o valutazione."
+      },
+      {
+        "id": "construction-team",
+        "name": "Le persone del progetto",
+        "postType": "team-story",
+        "structure": "collage",
+        "headline": "Le persone dietro il lavoro",
+        "description": "Accosta immagini del team e dei momenti di lavorazione.",
+        "required": [
+          "consent"
+        ],
+        "hint": "Verifica l’autorizzazione delle persone riconoscibili e usa immagini con pratiche di lavoro appropriate."
+      },
+      {
+        "id": "construction-method",
+        "name": "Metodo di lavoro",
+        "postType": "working-method",
+        "structure": "split",
+        "headline": "Dalle esigenze alle scelte",
+        "description": "Affianca un’immagine del progetto a una spiegazione del metodo.",
+        "required": [],
+        "hint": "Descrivi un passaggio concreto del lavoro dell’azienda, senza garanzie generiche su tempi o risultati."
+      },
+      {
+        "id": "construction-comparison",
+        "name": "Confronto delle soluzioni",
+        "postType": "solution-comparison",
+        "structure": "comparison",
+        "headline": "Due soluzioni, a confronto",
+        "description": "Confronta alternative utilizzando gli stessi criteri.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa unità e condizioni omogenee. Indica la fonte dei dati e le differenze che influenzano il confronto."
+      },
+      {
+        "id": "construction-project-fact",
+        "name": "Un dato del progetto",
+        "postType": "project-fact",
+        "structure": "statistic",
+        "headline": "Un dato che racconta il lavoro",
+        "description": "Metti in evidenza un’informazione misurata sul progetto.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Inserisci un numero verificato con unità, periodo e contesto. Lascia il dato vuoto se non è disponibile."
+      },
+      {
+        "id": "construction-case-summary",
+        "name": "Scheda dell’intervento",
+        "postType": "project-summary",
+        "structure": "dashboard",
+        "headline": "Il progetto, in sintesi",
+        "description": "Riunisci obiettivo, lavorazioni e materiali in una scheda ordinata.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa i dati del progetto reale. Evita nomi, indirizzi o dettagli riservati senza autorizzazione."
+      }
+    ]
+  },
+  {
+    "id": "showroom",
+    "name": "Showroom & Retail",
+    "description": "Collezioni, materiali e ambientazioni: composizioni per aiutare a scegliere prodotti e abbinamenti senza perdere l’identità del negozio.",
+    "templates": [
+      {
+        "id": "showroom-collection",
+        "name": "Copertina collezione",
+        "postType": "collection-launch",
+        "structure": "hero",
+        "headline": "Una collezione da scoprire",
+        "description": "Presenta una selezione con una fotografia protagonista e un titolo essenziale.",
+        "required": [],
+        "hint": "Scegli un’immagine rappresentativa della collezione e rendi riconoscibile il nome del prodotto."
+      },
+      {
+        "id": "showroom-product-spec",
+        "name": "Scheda prodotto",
+        "postType": "product-specification",
+        "structure": "specification",
+        "headline": "Il prodotto, in chiaro",
+        "description": "Organizza fotografia, formato, finitura e informazioni commerciali.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Riporta dimensioni e caratteristiche dalla scheda del produttore. Non nascondere condizioni legate al prezzo."
+      },
+      {
+        "id": "showroom-texture",
+        "name": "Macro e materia",
+        "postType": "texture-focus",
+        "structure": "split",
+        "headline": "Da vicino, la materia",
+        "description": "Affianca una macrofotografia del materiale a un dettaglio descrittivo.",
+        "required": [],
+        "hint": "Mantieni una resa cromatica fedele e chiarisci che il campione fisico può apparire diverso sullo schermo."
+      },
+      {
+        "id": "showroom-pairings",
+        "name": "Abbinamenti di materiali",
+        "postType": "material-pairings",
+        "structure": "grid",
+        "headline": "Trova il tuo abbinamento",
+        "description": "Riunisci superfici e colori in una composizione a campioni.",
+        "required": [],
+        "hint": "Limita gli abbinamenti e mostra il nome dei materiali. Lascia spazio fra campioni e didascalie."
+      },
+      {
+        "id": "showroom-room",
+        "name": "Ambientazione",
+        "postType": "room-inspiration",
+        "structure": "collage",
+        "headline": "Immagina il tuo ambiente",
+        "description": "Combina una scena d’insieme e alcuni dettagli della proposta.",
+        "required": [],
+        "hint": "Indica se la scena è una fotografia, un render o un’immagine illustrativa. Non attribuirla a un lavoro non realizzato."
+      },
+      {
+        "id": "showroom-offer",
+        "name": "Proposta commerciale",
+        "postType": "commercial-offer",
+        "structure": "contact",
+        "headline": "La proposta del momento",
+        "description": "Presenta un’offerta con condizioni e invito a chiedere informazioni.",
+        "required": [
+          "validity"
+        ],
+        "hint": "Inserisci periodo, prodotti inclusi e condizioni effettive. Chiarisci IVA, unità di vendita e disponibilità."
+      },
+      {
+        "id": "showroom-availability",
+        "name": "Disponibilità",
+        "postType": "stock-update",
+        "structure": "statistic",
+        "headline": "Disponibilità, da verificare insieme",
+        "description": "Evidenzia un dato aggiornato sul prodotto e invita a confermarlo.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa un dato di magazzino aggiornato con data di verifica. Non garantire disponibilità non confermate."
+      },
+      {
+        "id": "showroom-moodboard",
+        "name": "Palette di ambiente",
+        "postType": "room-moodboard",
+        "structure": "dashboard",
+        "headline": "Un ambiente, più scelte",
+        "description": "Organizza palette, superficie principale e dettagli in un pannello coordinato.",
+        "required": [],
+        "hint": "Dai una gerarchia ai campioni e lascia riconoscibili codici e nomi dei materiali."
+      },
+      {
+        "id": "showroom-finishes",
+        "name": "Confronto finiture",
+        "postType": "finish-comparison",
+        "structure": "comparison",
+        "headline": "Quale finitura ti rappresenta",
+        "description": "Confronta due finiture dello stesso prodotto o della stessa categoria.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa luce e scala confrontabili. Le differenze tecniche devono provenire da informazioni verificate."
+      },
+      {
+        "id": "showroom-renovated-room",
+        "name": "Ambiente prima e dopo",
+        "postType": "room-before-after",
+        "structure": "before-after",
+        "headline": "Prima e dopo, lo stesso ambiente",
+        "description": "Mostra come una scelta di materiali ha cambiato uno spazio.",
+        "required": [
+          "two-images"
+        ],
+        "hint": "Usa due immagini dello stesso progetto e distingui fotografie da simulazioni. Non creare risultati fittizi."
+      },
+      {
+        "id": "showroom-customer-voice",
+        "name": "Scelta raccontata dal cliente",
+        "postType": "customer-story",
+        "structure": "quote",
+        "headline": "La scelta, raccontata da chi la vive",
+        "description": "Lascia spazio a un riscontro autorizzato sull’esperienza in showroom.",
+        "required": [
+          "consent"
+        ],
+        "hint": "Riporta parole reali e autorizzate. Non trasformare un commento su un prodotto in una garanzia generale."
+      },
+      {
+        "id": "showroom-open-day",
+        "name": "Appuntamento in showroom",
+        "postType": "showroom-event",
+        "structure": "timeline",
+        "headline": "Ci vediamo in showroom",
+        "description": "Presenta un appuntamento con orari, attività e modalità di partecipazione.",
+        "required": [
+          "validity"
+        ],
+        "hint": "Controlla data, indirizzo, orari e necessità di prenotazione prima di esportare."
+      }
+    ]
+  },
+  {
+    "id": "saas",
+    "name": "Technology & SaaS",
+    "description": "Funzioni, schermate e casi d’uso: strutture per spiegare un software con esempi, dati e condizioni verificabili.",
+    "templates": [
+      {
+        "id": "saas-feature",
+        "name": "Funzione protagonista",
+        "postType": "feature-highlight",
+        "structure": "hero",
+        "headline": "Una funzione, da vicino",
+        "description": "Metti a fuoco un compito e la funzione che lo supporta.",
+        "required": [],
+        "hint": "Descrivi un uso preciso del prodotto. Evita superlativi e funzionalità non ancora disponibili."
+      },
+      {
+        "id": "saas-dashboard",
+        "name": "Schermata e contesto",
+        "postType": "dashboard-showcase",
+        "structure": "dashboard",
+        "headline": "Il lavoro, in un colpo d’occhio",
+        "description": "Mostra una schermata leggibile accompagnata dal suo contesto d’uso.",
+        "required": [],
+        "hint": "Usa dati dimostrativi riconoscibili o schermate autorizzate. Nascondi informazioni riservate."
+      },
+      {
+        "id": "saas-workflow",
+        "name": "Percorso in tre passi",
+        "postType": "workflow",
+        "structure": "timeline",
+        "headline": "Un percorso, passo dopo passo",
+        "description": "Spiega un’operazione attraverso passaggi brevi e ordinati.",
+        "required": [],
+        "hint": "Mantieni nomi e passaggi coerenti con l’interfaccia attuale del software."
+      },
+      {
+        "id": "saas-comparison",
+        "name": "Confronto di soluzioni",
+        "postType": "product-comparison",
+        "structure": "comparison",
+        "headline": "Confronta ciò che ti serve",
+        "description": "Allinea criteri e caratteristiche per una valutazione trasparente.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa dati verificati e datati. Non inventare limiti dei concorrenti o equivalenze fra piani diversi."
+      },
+      {
+        "id": "saas-metric",
+        "name": "Risultato documentato",
+        "postType": "verified-metric",
+        "structure": "statistic",
+        "headline": "Un risultato, con il suo contesto",
+        "description": "Dai spazio a un dato rilevato e alla sua fonte.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Indica periodo, campione e modalità di misurazione. Un risultato passato non è una garanzia futura."
+      },
+      {
+        "id": "saas-integrations",
+        "name": "Ecosistema di integrazioni",
+        "postType": "integrations",
+        "structure": "grid",
+        "headline": "I tuoi strumenti, collegati",
+        "description": "Raggruppa le integrazioni disponibili per area di lavoro.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Distingui integrazioni attive, connessioni manuali e funzionalità in preparazione. Verifica l’uso dei loghi."
+      },
+      {
+        "id": "saas-plans",
+        "name": "Piani e condizioni",
+        "postType": "pricing-plan",
+        "structure": "specification",
+        "headline": "Scegli il piano adatto",
+        "description": "Rendi leggibili contenuti del piano e condizioni economiche.",
+        "required": [
+          "validity"
+        ],
+        "hint": "Esplicita periodicità, IVA, limiti e durata delle condizioni. Evita funzioni incluse solo in altri piani."
+      },
+      {
+        "id": "saas-case-study",
+        "name": "Caso cliente",
+        "postType": "customer-case",
+        "structure": "split",
+        "headline": "Un caso d’uso, raccontato bene",
+        "description": "Affianca il problema affrontato alla soluzione utilizzata.",
+        "required": [
+          "evidence",
+          "consent"
+        ],
+        "hint": "Usa un caso autorizzato con informazioni verificabili. Se è un esempio ipotetico, dichiaralo."
+      },
+      {
+        "id": "saas-testimonial",
+        "name": "Voce dell’utilizzatore",
+        "postType": "user-testimonial",
+        "structure": "quote",
+        "headline": "L’esperienza di chi lo usa",
+        "description": "Presenta un riscontro reale con un contesto d’uso chiaro.",
+        "required": [
+          "consent"
+        ],
+        "hint": "Conserva il significato della citazione e l’autorizzazione. Non inventare nomi, ruoli o valutazioni."
+      },
+      {
+        "id": "saas-data-process",
+        "name": "Dati e processi",
+        "postType": "data-practices",
+        "structure": "collage",
+        "headline": "Come lavoriamo sui tuoi dati",
+        "description": "Organizza i controlli e i processi effettivamente documentati.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Non mostrare certificazioni, livelli di sicurezza o conformità non dimostrati dalla documentazione."
+      },
+      {
+        "id": "saas-demo",
+        "name": "Invito alla demo",
+        "postType": "demo-request",
+        "structure": "contact",
+        "headline": "Guardiamolo insieme",
+        "description": "Invita a una dimostrazione centrata sulle esigenze dell’azienda.",
+        "required": [],
+        "hint": "Chiarisci modalità, durata indicativa e passaggio successivo solo quando sono concordati."
+      },
+      {
+        "id": "saas-interface-update",
+        "name": "Evoluzione dell’interfaccia",
+        "postType": "interface-before-after",
+        "structure": "before-after",
+        "headline": "L’interfaccia, prima e dopo",
+        "description": "Confronta due versioni dello stesso flusso o della stessa schermata.",
+        "required": [
+          "two-images"
+        ],
+        "hint": "Etichetta le versioni e usa lo stesso compito come riferimento. Il nuovo aspetto non prova un aumento di produttività."
+      }
+    ]
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty & Products",
+    "description": "Prodotti, routine e dettagli: composizioni per presentare una proposta beauty con fotografie autentiche e informazioni controllate.",
+    "templates": [
+      {
+        "id": "beauty-spotlight",
+        "name": "Prodotto protagonista",
+        "postType": "product-spotlight",
+        "structure": "hero",
+        "headline": "Il prodotto, da vicino",
+        "description": "Lascia spazio al prodotto e a un messaggio essenziale.",
+        "required": [],
+        "hint": "Usa una fotografia fedele al prodotto e rendi riconoscibili confezione e formato."
+      },
+      {
+        "id": "beauty-routine",
+        "name": "Routine in sequenza",
+        "postType": "routine-steps",
+        "structure": "timeline",
+        "headline": "Una routine, passo dopo passo",
+        "description": "Organizza i passaggi di utilizzo in una sequenza leggibile.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Segui le istruzioni dei prodotti e non suggerire combinazioni o frequenze non documentate."
+      },
+      {
+        "id": "beauty-ingredient",
+        "name": "Dentro la formula",
+        "postType": "ingredient-focus",
+        "structure": "specification",
+        "headline": "Dentro la formula",
+        "description": "Presenta un ingrediente e le informazioni disponibili sul prodotto.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa etichetta e documentazione del produttore. Non attribuire al prodotto effetti dimostrati soltanto sull’ingrediente."
+      },
+      {
+        "id": "beauty-texture",
+        "name": "Texture del prodotto",
+        "postType": "texture-detail",
+        "structure": "split",
+        "headline": "Una texture da osservare",
+        "description": "Affianca la confezione a una fotografia ravvicinata della texture.",
+        "required": [],
+        "hint": "Mostra il prodotto reale e mantieni colori coerenti. Non alterare l’immagine per suggerire qualità non presenti."
+      },
+      {
+        "id": "beauty-bundle",
+        "name": "Prodotti coordinati",
+        "postType": "product-bundle",
+        "structure": "grid",
+        "headline": "Una selezione da comporre",
+        "description": "Riunisci prodotti della stessa proposta con nomi e formati leggibili.",
+        "required": [],
+        "hint": "Indica quali prodotti sono inclusi e verifica che l’immagine non faccia presumere omaggi non previsti."
+      },
+      {
+        "id": "beauty-offer",
+        "name": "Proposta del periodo",
+        "postType": "product-offer",
+        "structure": "contact",
+        "headline": "La proposta del momento",
+        "description": "Presenta prodotto, condizioni e invito a scoprire i dettagli.",
+        "required": [
+          "validity"
+        ],
+        "hint": "Inserisci periodo e condizioni reali, compresi formati e prodotti inclusi. Non creare urgenza o scarsità fittizie."
+      },
+      {
+        "id": "beauty-review",
+        "name": "Recensione autorizzata",
+        "postType": "customer-review",
+        "structure": "quote",
+        "headline": "La parola a chi lo ha scelto",
+        "description": "Dai risalto a un’esperienza reale con il prodotto.",
+        "required": [
+          "consent"
+        ],
+        "hint": "Usa una citazione autorizzata e non presentare un’esperienza personale come risultato garantito."
+      },
+      {
+        "id": "beauty-comparison",
+        "name": "Confronto di prodotti",
+        "postType": "product-comparison",
+        "structure": "comparison",
+        "headline": "Due proposte, a confronto",
+        "description": "Presenta differenze di formato, texture e modalità d’uso documentate.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Mantieni gli stessi criteri per ogni prodotto. Non dedurre efficacia o idoneità da caratteristiche non equivalenti."
+      },
+      {
+        "id": "beauty-seasonal",
+        "name": "Storia di stagione",
+        "postType": "seasonal-story",
+        "structure": "collage",
+        "headline": "Una selezione per questo momento",
+        "description": "Accosta prodotto, dettagli e colori per raccontare una proposta stagionale.",
+        "required": [],
+        "hint": "Usa asset di proprietà o con licenza. Le scelte visive non devono diventare promesse di effetti stagionali."
+      },
+      {
+        "id": "beauty-packaging",
+        "name": "Evoluzione del packaging",
+        "postType": "packaging-before-after",
+        "structure": "before-after",
+        "headline": "Il packaging, prima e dopo",
+        "description": "Confronta due confezioni distinguendo le versioni del prodotto.",
+        "required": [
+          "two-images"
+        ],
+        "hint": "Mostra soltanto versioni reali. Non trasformare questo layout in una dimostrazione di efficacia sulla pelle."
+      },
+      {
+        "id": "beauty-formula-fact",
+        "name": "Un dato della formula",
+        "postType": "verified-product-fact",
+        "structure": "statistic",
+        "headline": "La formula, in chiaro",
+        "description": "Metti in evidenza un’informazione verificata con unità e contesto.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Inserisci percentuali o quantità soltanto se documentate. Non inventare test, certificazioni o risultati clinici."
+      },
+      {
+        "id": "beauty-routine-map",
+        "name": "Mappa della selezione",
+        "postType": "routine-overview",
+        "structure": "dashboard",
+        "headline": "La tua selezione, organizzata",
+        "description": "Riunisci prodotti, passaggi e rimandi alle istruzioni in un pannello chiaro.",
+        "required": [
+          "evidence"
+        ],
+        "hint": "Usa indicazioni del produttore. Non proporre diagnosi, trattamenti o sostituzioni di consigli professionali."
+      }
+    ]
+  }
+]

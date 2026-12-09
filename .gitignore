@@ -35,3 +35,6 @@ tmp/
 .env.*
 !.env.example
 .ssr/
+
+# Optional locally generated Fabric/OpenCV bundles (setup:studio-tools)
+public/studio-vendor/

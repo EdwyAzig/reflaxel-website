@@ -1,0 +1,6 @@
+/* Keep the original composition and 2D tilt; avoid nested 3D text resampling. */
+.rb-hero-depth,.rb-hero-depth .rb-depth-float,.rb-hero-depth .rb-depth-tilt{perspective:none;transform-style:flat;transform:none!important;animation:none!important}
+.rb-shot-button{position:relative}
+.rb-shot-zoom{position:absolute;bottom:10px;left:10px;display:inline-flex;align-items:center;gap:6px;max-width:calc(100% - 20px);padding:7px 10px;border:1px solid #d5c9df;border-radius:8px;background:#fffc;color:#53386c;font-size:13px;font-weight:600;line-height:1.4;box-shadow:0 2px 6px #30223d0c}
+.rb-phone .rb-shot-zoom{left:5px;bottom:6px;padding:5px;border-radius:6px}.rb-phone .rb-shot-zoom>span{display:none}
+@media(max-width:600px){.rb-shot-zoom{font-size:12px;bottom:6px;left:6px;padding:5px 7px}.rb-shot-zoom>svg{width:14px;height:14px}}

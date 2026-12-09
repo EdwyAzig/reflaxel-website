@@ -8,9 +8,9 @@ Implementazione del 3 dicembre 2026. La presentazione usa lo stile Reflaxel con 
 - `/rebites/demo`: demo incorporata a schermo intero, separata dalla demo RE: Showroom già presente in `/demo`.
 - Le varianti `/it/rebites`, `/en/rebites` e `/ro/rebites` funzionano con le traduzioni esistenti. L’indirizzo breve `/rebites` resta utilizzabile senza essere riscritto.
 - `https://nomeazienda.bites.reflaxel.com/`: link pubblico del menù, da aggiungere anche alla scheda Google Maps.
-- `https://nomeazienda.bites.reflaxel.com/gestione`: gestione riservata, con il login reale del backend.
+- `https://bites.reflaxel.com`: ingresso diretto al gestionale REBITES.
 
-La pagina commerciale chiede soltanto il nome breve ricevuto all’attivazione. Email e password vengono inserite sul sito del locale. Il nome è validato e non può generare collegamenti verso domini arbitrari.
+I pulsanti di accesso nella pagina commerciale, nell’header, nella barra mobile e nella sezione REBITES del gestionale studio aprono direttamente `https://bites.reflaxel.com`. Il sito commerciale non chiede il nome del locale e non costruisce sottodomini per l’accesso.
 
 ## Collegamento alla piattaforma
 
@@ -42,7 +42,7 @@ La header ha due menu principali: **Web & Comunicazione** e **Software**. Il pri
 
 Le schermate si aprono in un dialogo nativo con dimensione originale, adattamento, apertura del file e chiusura da tastiera. Le immagini dei telefoni e dell’esempio del dominio sono intere: nessun ritaglio in basso. I contenuti rimangono visibili anche prima dell’animazione di ingresso.
 
-I prezzi riportano le due proposte richieste: 30 euro/mese più 50 euro per il sito, oppure 50 euro/mese più 100 euro per il sito. Inclusioni, IVA e condizioni restano da specificare. La pagina non incassa pagamenti né dichiara attivi conti business non collaudati.
+Lil Bites propone l’asporto a 30 euro/mese con 50 euro di attivazione una tantum. ReBites propone asporto più sala a 50 euro/mese con 100 euro di attivazione una tantum: ordini e QR al tavolo sono chiaramente In arrivo e non vengono attivati o venduti dal sito. IVA e condizioni restano da specificare. La pagina non incassa pagamenti né dichiara attivi conti business non collaudati.
 
 ## Verifiche
 
@@ -60,4 +60,14 @@ Verificati nel browser il ciclo delle tre viste, le quattro funzioni, selezione 
 
 ## Demo pubblica collegata
 
-La demo comunicata dall’utente è https://rebites.netlify.app/demo. /rebites/demo la apre automaticamente a schermo intero, conservando invito e area collaboratore. Il dominio Netlify è diverso dal sito commerciale: la navigazione diretta conserva la sessione SameSite=Lax anche nei browser mobili che limitano i cookie incorporati. Il percorso iframe resta disponibile per backend nello stesso sito, dopo il collegamento dei domini. Nessun cookie di autenticazione viene reso meno restrittivo.
+La demo definitiva indicata dall’utente è https://bites.reflaxel.com/demo. Il vecchio indirizzo Netlify viene normalizzato al dominio definitivo anche se rimane in una variabile di hosting. /rebites/demo la apre automaticamente a schermo intero, conservando invito e area collaboratore. Il dominio Netlify è diverso dal sito commerciale: la navigazione diretta conserva la sessione SameSite=Lax anche nei browser mobili che limitano i cookie incorporati. Il percorso iframe resta disponibile per backend nello stesso sito, dopo il collegamento dei domini. Nessun cookie di autenticazione viene reso meno restrittivo.
+
+## Richiesta di prova dedicata (4 dicembre 2026)
+
+La CTA Voglio provarlo nel mio locale affianca Prova la demo e raggiunge #prova-locale, nella pagina REBITES. Le schede precompilano il piano di interesse. Il modulo breve chiede locale, nome, email, telefono facoltativo e consenso; la nota è facoltativa ed espandibile. Non è un acquisto né una promessa di prova gratuita con durata definita.
+
+Usa submitContact e il trasporto già configurato: in produzione Netlify Forms (reflaxel-projects), oppure l’endpoint contatti opzionale. source=rebites-trial, program=REBITES, nome del piano e messaggio dedicato distinguono queste richieste dalle altre. Il messaggio ricorda che il servizio al tavolo è futuro. L’anteprima locale salva nel dispositivo e lo dichiara prima e dopo l’invio; successo pubblico soltanto dopo risposta remota positiva. Le prove automatiche simulano il trasporto e non inviano messaggi.
+
+## Ingresso animato e nitidezza (9 dicembre 2026)
+
+L’ingresso usa un’illustrazione vettoriale animata: menù sul telefono, ordine, confezione e comanda in cucina, con una versione statica per movimento ridotto. La navigazione a schermo intero conserva invito e area collaboratore. La hero mantiene dimensioni, inclinazione delle schermate e telefono sovrapposto originali; elimina soltanto le trasformazioni 3D annidate e le dissolvenze sovrapposte che riducevano la leggibilità. Le immagini usano le loro proporzioni reali e hanno un comando di ingrandimento visibile.

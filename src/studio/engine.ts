@@ -1,5 +1,9 @@
 // i18n: explicit source copy
 import { translate as tr } from '@/i18n/core';
+import { textLines, wrapText } from './textLayout';
+export { wrapText } from './textLayout';
+import { layerBounds } from './geometry';
+import industryContent from './industry-content.json';
 import { formats, type Asset, type Brand, type CardStyle, type DesignIssue, type Format, type Layer, type Layout, type Project, type Style } from './types';
 
 export const styles: { id: Style; label: string; note: string; background: string; ink: string; accent: string }[] = [
@@ -77,34 +81,20 @@ export function createProject(brand: Brand, style: Style, layout: Layout, format
   return project;
 }
 
-export function wrapText(text: string, width: number, fontSize: number, serif = false): string[] {
-  // Conservative glyph budget; keeps long words and explicit line breaks within the editable box.
-  const limit = Math.max(2, Math.floor(width / (fontSize * (serif ? .55 : .57))));
-  return text.split('\n').flatMap(paragraph => {
-    const words = paragraph.split(/\s+/).filter(Boolean), lines: string[] = [];
-    let current = '';
-    for (let word of words) {
-      if (current && (current + ' ' + word).length > limit) { lines.push(current); current = ''; }
-      while (word.length > limit) { if (current) { lines.push(current); current = ''; } lines.push(word.slice(0, limit)); word = word.slice(limit); }
-      current = current ? current + ' ' + word : word;
-    }
-    lines.push(current);
-    return lines;
-  });
-}
 
 function rgb(hex: string) { return [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255); }
 function luminance(hex: string) { const [r, g, b] = rgb(hex).map(c => c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; }
 export function contrast(a: string, b: string) { const x = luminance(a), y = luminance(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
 export function readableInk(background: string) { return contrast('#24262b', background) > contrast('#ffffff', background) ? '#24262b' : '#ffffff'; }
-export function guardian(project: Project): DesignIssue[] {
+export function guardian(project: Project, brand?: Brand): DesignIssue[] {
   const issues: DesignIssue[] = [], { width, height } = formats[project.format];
   for (const l of project.layers.filter(l => !l.hidden)) {
     if (l.role === 'halo') continue;
-    if (l.x < 0 || l.y < 0 || l.x + l.width > width + 1 || l.y + l.height > height + 1) issues.push({ id: l.id + '-bounds', level: 'warning', title: (tr("") + (l.name) + tr(": fuori dall’area")), detail: tr("Parte dell’elemento verrà tagliata in esportazione."), layerId: l.id, fix: 'bounds' });
+    const bounds=layerBounds(l);
+    if (bounds.x < -.01 || bounds.y < -.01 || bounds.right > width + 1 || bounds.bottom > height + 1) issues.push({ id: l.id + '-bounds', level: 'warning', title: (tr("") + (l.name) + tr(": fuori dall’area")), detail: tr("Parte dell’elemento verrà tagliata in esportazione."), layerId: l.id, fix: l.groupId?undefined:'bounds' });
     if (l.type === 'text' && l.text) {
-      const lines = wrapText(l.text, l.width, l.fontSize ?? 28, l.fontFamily === 'Georgia');
-      if (lines.length * (l.fontSize ?? 28) * 1.12 > l.height) issues.push({ id: l.id + '-type', level: 'warning', title: (tr("") + (l.name) + tr(": testo troppo lungo")), detail: tr("Riduci il carattere o allarga la casella per mostrare tutto il testo."), layerId: l.id, fix: 'type' });
+      const lines = textLines(l);
+      if (lines.length * (l.fontSize ?? 28) * (l.lineHeight??1.12) > l.height) issues.push({ id: l.id + '-type', level: 'warning', title: (tr("") + (l.name) + tr(": testo troppo lungo")), detail: tr("Riduci il carattere o allarga la casella per mostrare tutto il testo."), layerId: l.id, fix: 'type' });
       if ((l.fontSize ?? 28) < 22 * width / 1080) issues.push({ id: l.id + '-small', level: 'tip', title: (tr("") + (l.name) + tr(": leggibilità")), detail: tr("Un carattere più grande sarà più leggibile su uno smartphone."), layerId: l.id });
       const under = project.layers.slice(0, project.layers.indexOf(l)).filter(a => !a.hidden && a.type === 'rect' && a.opacity >= .9 && a.x <= l.x && a.y <= l.y && a.x + a.width >= l.x + l.width && a.y + a.height >= l.y + l.height).at(-1);
       const onPhoto = project.layers.slice(0, project.layers.indexOf(l)).some(image => image.type === 'image' && !image.hidden && image.opacity > 0 && l.x < image.x + image.width && l.x + l.width > image.x && l.y < image.y + image.height && l.y + l.height > image.y && (!under || project.layers.indexOf(image) > project.layers.indexOf(under)));
@@ -115,21 +105,40 @@ export function guardian(project: Project): DesignIssue[] {
         if (contrast(l.fill, bg) < threshold) issues.push({ id: l.id + '-contrast', level: 'warning', title: (tr("") + (l.name) + tr(": poco contrasto")), detail: (tr("Rapporto ") + (contrast(l.fill, bg).toFixed(1)) + tr(":1. Obiettivo ") + (threshold) + tr(":1 sul fondo uniforme.")), layerId: l.id, fix: 'contrast' });
       }
       const safe = project.format === 'story' ? height * .12 : height * .035;
-      if (l.y < safe || l.y + l.height > height - safe) issues.push({ id: l.id + '-safe', level: 'tip', title: (tr("") + (l.name) + tr(": margine social")), detail: tr("Avvicina il testo al centro: l’interfaccia social può coprire i bordi."), layerId: l.id });
+      if (l.y < safe || l.y + l.height > height - safe) issues.push({ id: l.id + '-safe', level: 'tip', title: (tr("") + (l.name) + tr(": margine social")), detail: tr("Avvicina il testo al centro: l’interfaccia social può coprire i bordi."), layerId: l.id, fix: 'safe' });
     }
   }
+  const title = project.layers.find(l => l.role === 'title' && !l.hidden), price = project.layers.find(l => l.role === 'price' && !l.hidden);
+  if (title && price && (price.fontSize ?? 0) > (title.fontSize ?? 28) * 1.3 && project.purpose !== 'offer') issues.push({ id: 'hierarchy', level: 'tip', title: 'Gerarchia: il prezzo domina il titolo', detail: 'Se il prezzo non è il messaggio principale, riduci la sua dimensione.', layerId: price.id, fix: 'hierarchy' });
+  if (title && Math.abs(title.x - Math.round(title.x / 8) * 8) > 1) issues.push({ id: 'alignment', level: 'tip', title: 'Allineamento alla griglia', detail: 'Puoi allineare il titolo alla griglia di 8 px.', layerId: title.id, fix: 'align' });
+  const product = project.layers.find(l => l.role === 'image' && !l.hidden);
+  if (product && !product.shadow && project.layout === 'floating') issues.push({ id: 'visibility', level: 'tip', title: 'Dai profondità al prodotto', detail: 'Un’ombra morbida può aiutare a distinguerlo dal fondale.', layerId: product.id, fix: 'visibility' });
+  if (brand && (project.background !== brand.background || project.accent !== brand.accent)) issues.push({ id: 'brand-colours', level: 'tip', title: 'Palette diversa dal Brand Kit', detail: 'Controlla che la variante sia coerente con le linee guida del cliente. Puoi applicare il Brand Kit dal pannello Stile.' });
+  if (project.layers.filter(l => !l.hidden && !['halo', 'backdrop', 'fx-shadow', 'fx-pedestal', 'fx-reflection'].includes(l.role)).length > 14) issues.push({ id: 'density', level: 'tip', title: 'Composizione ricca di elementi', detail: 'Prova a nascondere i livelli secondari per dare più spazio al messaggio.' });
+  if(!project.layers.some(l=>!l.hidden&&l.opacity>0))issues.push({id:'empty-document',level:'warning',title:'Il documento è vuoto',detail:'Aggiungi almeno un elemento visibile prima della consegna.'});
+  const template=industryContent.flatMap(pack=>pack.templates).find(t=>t.id===project.structureId),required=template?.required??[];
+  const placeholder=project.layers.find(l=>!l.hidden&&l.type==='text'&&/\[[^\]]+\]/.test(l.text??''));if(placeholder)issues.push({id:'industry-placeholders',level:'warning',title:'Completa i contenuti del template',detail:'Sostituisci i campi tra parentesi con informazioni del cliente verificate.',layerId:placeholder.id});
+  if(required.includes('two-images')&&new Set(project.layers.filter(l=>!l.hidden&&l.type==='image'&&/^image$|^industry-image-/.test(l.role)).map(l=>l.src).filter(Boolean)).size<2)issues.push({id:'industry-images',level:'warning',title:'Servono due fotografie diverse',detail:'Inserisci immagini distinte per raccontare il confronto o il prima/dopo.'});
+  if(required.includes('evidence')&&!(project.creativeEvidence??'').trim())issues.push({id:'industry-evidence',level:'warning',title:'Indica la fonte dei dati',detail:'Registra fonte, periodo e riferimento dei risultati o delle affermazioni.'});
+  if(required.includes('validity')&&!(project.offerValidity??'').trim())issues.push({id:'industry-validity',level:'warning',title:'Completa la validità dell’offerta',detail:'Registra il periodo e le condizioni commerciali confermate dal cliente.'});
+  if(required.includes('consent')&&!(project.testimonialConsent??'').trim())issues.push({id:'industry-consent',level:'warning',title:'Registra l’autorizzazione della testimonianza',detail:'Indica il riferimento all’autorizzazione del cliente e dell’autore.'});
   return issues;
 }
 export function fixIssue(project: Project, issue: DesignIssue): Project {
   const { width, height } = formats[project.format];
   return { ...project, layers: project.layers.map(l => {
     if (l.id !== issue.layerId) return l;
+    if (l.locked) return l;
+    if (issue.fix === 'safe') { const safe = project.format === 'story' ? height * .12 : height * .035; return { ...l, y: Math.max(safe, Math.min(l.y, height - safe - l.height)) }; }
+    if (issue.fix === 'align') return { ...l, x: Math.round(l.x / 8) * 8, y: Math.round(l.y / 8) * 8 };
+    if (issue.fix === 'hierarchy') { const title = project.layers.find(a => a.role === 'title'); return { ...l, fontSize: Math.min((l.fontSize ?? 48) * .85, title?.fontSize ?? 48) }; }
+    if (issue.fix === 'visibility') return { ...l, shadow: true, shadowOpacity: .32, shadowBlur: 18 };
     if (issue.fix === 'contrast') {
       const bg = project.layers.filter(a => !a.hidden && a.type === 'rect' && a.opacity >= .9 && a.x <= l.x && a.y <= l.y && a.x + a.width >= l.x + l.width && a.y + a.height >= l.y + l.height).at(-1)?.fill ?? project.background;
       return { ...l, fill: readableInk(bg) };
     }
-    if (issue.fix === 'bounds') return { ...l, width: Math.min(l.width, width), height: Math.min(l.height, height), x: Math.max(0, Math.min(l.x, width - Math.min(l.width, width))), y: Math.max(0, Math.min(l.y, height - Math.min(l.height, height))) };
-    if (issue.fix === 'type') { let size = l.fontSize ?? 28; while (size > 12 && wrapText(l.text ?? '', l.width, size, l.fontFamily === 'Georgia').length * size * 1.12 > l.height) size -= 1; return { ...l, fontSize: size }; }
+    if(issue.fix==='bounds'){const b=layerBounds(l),scale=Math.min(1,width/b.width,height/b.height),next={...l,scaleX:(l.scaleX??1)*scale,scaleY:(l.scaleY??1)*scale},box=layerBounds(next);return{...next,x:next.x+Math.max(0,-box.x)+Math.min(0,width-box.right),y:next.y+Math.max(0,-box.y)+Math.min(0,height-box.bottom)};}
+    if (issue.fix === 'type') { let size = l.fontSize ?? 28; while (size > 12 && textLines({...l,fontSize:size}).length * size * (l.lineHeight??1.12) > l.height) size -= 1; return { ...l, fontSize: size }; }
     return l;
   }) };
 }

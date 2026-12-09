@@ -1,24 +1,31 @@
 import { translate as tr, localizeHref } from '@/i18n/core';
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { ChevronDown, Lightbulb, Globe2, Megaphone, PanelsTopLeft, Factory, UtensilsCrossed, Menu, X } from 'lucide-react';
+import { ChevronDown, Lightbulb, Globe2, Megaphone, PanelsTopLeft, Factory, UtensilsCrossed, Menu, X, UserRound, LayoutDashboard, Palette, ChartNoAxesCombined, type LucideIcon } from 'lucide-react';
 import { BrandMark } from '@/components/marketing/BrandMark';
 import { getAppUrl } from '@/config/appUrl';
+import { rebitesManagementUrl } from '@/config/rebites';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import './header-navigation.css';
 
-const groups = [
+type NavigationItem={href:string;label:string;description:string;icon:LucideIcon;tone:string;eyebrow?:string};
+const groups: {id:string;label:string;note:string;items:NavigationItem[]}[] = [
   {id:'web', label:'Web & Comunicazione', note:'Dall’idea alle persone giuste.', items:[
-    {href:'/idee-realta',label:'Idee → realtà',description:'Diamo una direzione al tuo progetto.',icon:Lightbulb},
-    {href:'/siti-web',label:'Siti web',description:'Il tuo spazio online, fatto su misura.',icon:Globe2},
-    {href:'/marketing',label:'Marketing',description:'Contenuti e campagne che ti raccontano.',icon:Megaphone},
+    {href:'/idee-realta',label:'Idee → realtà',description:'Diamo una direzione al tuo progetto.',icon:Lightbulb,tone:'violet'},
+    {href:'/siti-web',label:'Siti web',description:'Il tuo spazio online, fatto su misura.',icon:Globe2,tone:'blue'},
+    {href:'/marketing',label:'Marketing',description:'Contenuti e campagne che ti raccontano.',icon:Megaphone,tone:'coral'},
   ]},
-  {id:'software', label:'Software', note:'Strumenti per il lavoro di ogni giorno.', items:[
-    {href:'/software',label:'RE: Showroom',description:'Vendite, clienti e magazzino collegati.',icon:PanelsTopLeft},
-    {href:'/fabbriche',label:'RE: Fabbriche',description:'Reparti, commesse e produzione.',icon:Factory},
-    {href:'/rebites',label:'REBITES',description:'Il menù e gli ordini del tuo locale.',icon:UtensilsCrossed},
+  {id:'software', label:'Software', note:'Il software giusto, per il tuo lavoro.', items:[
+    {href:'/software',label:'RE: Showroom',eyebrow:'VENDITE E MAGAZZINO',description:'Preventivi, clienti e prodotti. Tutto collegato.',icon:PanelsTopLeft,tone:'blue'},
+    {href:'/fabbriche',label:'RE: Fabbriche',eyebrow:'COMMESSE E PRODUZIONE',description:'Dalla commessa ai reparti, segui ogni fase.',icon:Factory,tone:'green'},
+    {href:'/rebites',label:'REBITES',eyebrow:'MENÙ E ORDINI',description:'Il cliente ordina. La cucina si mette al lavoro.',icon:UtensilsCrossed,tone:'coral'},
   ]},
-] as const;
+];
+const workspaces=[
+  {href:'/gestionale',label:'Gestionale studio',description:'Clienti, progetti e attività dello studio.',icon:LayoutDashboard},
+  {href:'/studio',label:'Creative Studio',description:'Grafiche, contenuti e consegne ai clienti.',icon:Palette},
+  {href:'/ads-manager',label:'Ads Manager',description:'Campagne, materiali e piano marketing.',icon:ChartNoAxesCombined},
+];
 
 export function Header() {
   const [open,setOpen]=useState(false);
@@ -37,15 +44,16 @@ export function Header() {
   function groupNavigation(mobile=false) {return groups.map(group=>{
     const id=(mobile?'mobile-':'desktop-')+group.id,expanded=active===id;
     const selected=group.items.some(item=>location.pathname===item.href||location.pathname.startsWith(item.href+'/'));
-    return <div key={id} className={'rf-nav-group'+(expanded?' is-open':'')+(selected?' is-current':'')} onPointerEnter={event=>{if(!mobile&&event.pointerType==='mouse'){hoverOpened.current=id;setActive(id);}}} onPointerLeave={event=>{if(!mobile&&event.pointerType==='mouse'&&!event.currentTarget.contains(document.activeElement))setActive(null);}} onBlur={event=>{if(!mobile&&!event.currentTarget.contains(event.relatedTarget as Node))setActive(current=>current===id?null:current);}}>
+    return <div key={id} className={'rf-nav-group rf-nav-group--'+group.id+(expanded?' is-open':'')+(selected?' is-current':'')} onPointerEnter={event=>{if(!mobile&&event.pointerType==='mouse'){hoverOpened.current=id;setActive(id);}}} onPointerLeave={event=>{if(!mobile&&event.pointerType==='mouse'&&!event.currentTarget.contains(document.activeElement))setActive(null);}} onBlur={event=>{if(!mobile&&!event.currentTarget.contains(event.relatedTarget as Node))setActive(current=>current===id?null:current);}}>
       <button type="button" className="rf-nav-group-toggle" data-nav-group={id} aria-expanded={expanded} aria-controls={'nav-'+id} onClick={()=>{if(hoverOpened.current===id){hoverOpened.current=null;setActive(id);}else setActive(expanded?null:id);}}>{tr(group.label)}<ChevronDown size={16} aria-hidden="true"/></button>
-      <div id={'nav-'+id} className="rf-nav-panel" hidden={!expanded}><p>{tr(group.note)}</p>{group.items.map(item=>{const content=<><span className={'rf-nav-item-icon'+(item.href==='/rebites'?' is-rebites':'')}><item.icon size={22} aria-hidden="true"/></span><span><strong>{tr(item.label)}</strong><small>{tr(item.description)}</small></span></>;return item.href==='/rebites'?<a key={item.href} href="/rebites" aria-current={location.pathname.startsWith('/rebites')?'page':undefined}>{content}</a>:<NavLink key={item.href} to={item.href}>{content}</NavLink>;})}</div>
+      <div id={'nav-'+id} className="rf-nav-panel" hidden={!expanded}><p>{tr(group.note)}</p>{group.items.map(item=>{const content=<><span className="rf-nav-item-icon"><item.icon size={24} aria-hidden="true"/></span><span>{item.eyebrow&&<span className="rf-nav-item-eyebrow">{tr(item.eyebrow)}</span>}<strong>{tr(item.label)}</strong><small>{tr(item.description)}</small></span></>;const className='rf-nav-card rf-nav-card--'+item.tone;return item.href==='/rebites'?<a className={className} key={item.href} href="/rebites" aria-current={location.pathname.startsWith('/rebites')?'page':undefined}>{content}</a>:<NavLink className={className} key={item.href} to={item.href}>{content}</NavLink>;})}</div>
     </div>;
   });}
+  function accessLinks(){return <><p className="rf-access-label">{tr('Il tuo spazio di lavoro')}</p><a href={localizeHref(getAppUrl())}><UserRound size={20}/><span><strong>{tr('Area clienti')}</strong><small>{tr('Progetti e aggiornamenti con lo studio.')}</small></span></a><a href={rebitesManagementUrl} className="rf-access-rebites"><UtensilsCrossed size={20}/><span><strong>{tr('Accedi al gestionale REBITES')}</strong><small>{tr('Entra nella gestione del tuo locale.')}</small></span></a>{import.meta.env.DEV&&<><p className="rf-access-label rf-access-divider">{tr('Workspace dello studio')}</p>{workspaces.map(item=><Link key={item.href} to={item.href}><item.icon size={20}/><span><strong>{tr(item.label)}</strong><small>{tr(item.description)}</small></span></Link>)}</>}</>;}
   return <header className="rf-header" ref={root}><div className="rf-header-inner">
     <Link to="/" className="rf-home-link" aria-label={tr('RE: Flaxel — Home')}><BrandMark/></Link>
     <nav className="rf-desktop-nav rf-grouped-nav" aria-label={tr('Navigazione principale')}>{groupNavigation()}<NavLink to="/partners">Growth Hub</NavLink><NavLink to="/chi-siamo">{tr('Chi siamo')}</NavLink></nav>
-    <div className="rf-header-actions"><LanguageSwitcher/><a className="rf-area" href={localizeHref(getAppUrl())}>{tr('Area clienti')}</a><Link className="rf-button rf-button-dark rf-header-cta" to="/#contatti">{tr('Parliamone')}</Link></div>
+    <div className="rf-header-actions"><LanguageSwitcher/><div className={'rf-nav-group rf-access-nav'+(active==='desktop-access'?' is-open':'')} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget as Node))setActive(current=>current==='desktop-access'?null:current);}}><button type="button" className="rf-nav-group-toggle rf-access-toggle" data-nav-group="desktop-access" aria-expanded={active==='desktop-access'} aria-controls="nav-desktop-access" onClick={()=>setActive(current=>current==='desktop-access'?null:'desktop-access')}><UserRound size={17}/>{tr('Accedi')}<ChevronDown size={15}/></button><div className="rf-nav-panel rf-access-panel" id="nav-desktop-access" hidden={active!=='desktop-access'}>{accessLinks()}</div></div><Link className="rf-button rf-button-dark rf-header-cta" to="/#contatti">{tr('Parliamone')}</Link></div>
     <button ref={toggle} type="button" className="rf-menu-toggle" aria-expanded={open} aria-controls="rf-mobile-menu" aria-label={open?tr('Chiudi menu'):tr('Apri menu')} onClick={()=>{setOpen(!open);setActive(null);}}>{open?<X/>:<Menu/>}</button>
-  </div>{open&&<nav id="rf-mobile-menu" className="rf-mobile-nav rf-grouped-mobile" aria-label={tr('Menu mobile')}>{groupNavigation(true)}<NavLink to="/partners">Growth Hub</NavLink><NavLink to="/chi-siamo">{tr('Chi siamo')}</NavLink><a href={localizeHref(getAppUrl())}>{tr('Area clienti')}</a><div className="rf-mobile-language"><LanguageSwitcher/></div><Link className="rf-button rf-button-dark" to="/#contatti">{tr('Raccontaci il tuo progetto')}</Link></nav>}</header>;
+  </div>{open&&<nav id="rf-mobile-menu" className="rf-mobile-nav rf-grouped-mobile" aria-label={tr('Menu mobile')}>{groupNavigation(true)}<NavLink to="/partners">Growth Hub</NavLink><NavLink to="/chi-siamo">{tr('Chi siamo')}</NavLink><section className="rf-mobile-access" aria-label={tr('Accedi')}>{accessLinks()}</section><Link className="rf-button rf-button-dark" to="/#contatti">{tr('Raccontaci il tuo progetto')}</Link></nav>}</header>;
 }

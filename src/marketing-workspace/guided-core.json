@@ -1,0 +1,650 @@
+{
+  "brief": {
+    "it": {
+      "title": "Scegli il risultato da raggiungere",
+      "goal": "Concorda una priorità chiara con il cliente.",
+      "steps": [
+        "Apri servizi, zona e materiali del cliente.",
+        "Scegli un risultato, come richieste o prenotazioni, con numero iniziale e scadenza.",
+        "Conferma offerta, costi e persona che risponde alle richieste."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quale risultato e per quando?",
+          "hint": "Indica cosa conti, situazione iniziale e data da concordare.",
+          "example": "Esempio: contare richieste di sopralluogo utili, partendo dai dati del mese precedente."
+        },
+        {
+          "key": "answer1",
+          "label": "Cosa offriamo e chi risponde?",
+          "hint": "Conferma inclusioni, costi, disponibilità e referente.",
+          "example": "Esempio: sopralluoghi in zona; Sara controlla le richieste ogni giorno lavorativo."
+        }
+      ],
+      "checks": [
+        "L’obiettivo è confermato dal cliente.",
+        "Lavoro incluso e materiali necessari sono verificati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Choose the result to aim for",
+      "goal": "Agree one clear priority with the client.",
+      "steps": [
+        "Open the client’s services, area and materials.",
+        "Choose one result, such as enquiries or bookings, with a starting number and deadline.",
+        "Confirm the offer, costs and who replies to enquiries."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which result, and by when?",
+          "hint": "State what you count, the starting point and a date to agree.",
+          "example": "Example: count relevant site-visit enquiries, starting from last month’s data."
+        },
+        {
+          "key": "answer1",
+          "label": "What do we offer, and who replies?",
+          "hint": "Confirm inclusions, costs, availability and contact person.",
+          "example": "Example: local site visits; Sara checks enquiries each working day."
+        }
+      ],
+      "checks": [
+        "The goal is confirmed by the client.",
+        "Included work and required materials are checked."
+      ],
+      "strategies": []
+    }
+  },
+  "brand": {
+    "it": {
+      "title": "Prepara lo stile del cliente",
+      "goal": "Usa materiali riconoscibili e approvati dal cliente.",
+      "steps": [
+        "Raccogli logo, colori, caratteri e un esempio che piace al cliente.",
+        "Controlla leggibilità, contatti e permessi delle immagini.",
+        "Fai confermare lo stile e salva i materiali nel Brand Hub."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quale stile ha approvato il cliente?",
+          "hint": "Indica materiali da usare, esempio approvato e cose da evitare.",
+          "example": "Esempio: logo originale, colori blu e bianco, foto dei lavori; evitare immagini generiche."
+        }
+      ],
+      "checks": [
+        "Stile e permessi dei materiali sono confermati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Prepare the client’s style",
+      "goal": "Use recognisable materials approved by the client.",
+      "steps": [
+        "Collect the logo, colours, fonts and an example the client likes.",
+        "Check readability, contact details and image permissions.",
+        "Get the style confirmed and save the materials in the Brand Hub."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which style did the client approve?",
+          "hint": "State which materials to use, an approved example and things to avoid.",
+          "example": "Example: original logo, blue and white colours, project photos; avoid generic images."
+        }
+      ],
+      "checks": [
+        "The style and permissions for materials are confirmed."
+      ],
+      "strategies": []
+    }
+  },
+  "social-create": {
+    "it": {
+      "title": "Prepara i profili che mancano",
+      "goal": "Completa i profili del cliente prima dei contenuti.",
+      "steps": [
+        "Cerca con il titolare i profili esistenti per evitare doppioni.",
+        "Se un profilo manca, aiutalo a crearlo dalla piattaforma ufficiale.",
+        "Completa contatti e logo, poi chiedi il tuo accesso personale."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quali profili e accessi sono pronti?",
+          "hint": "Registra link e permessi assegnati, senza password o codici.",
+          "example": "Esempio: Pagina Facebook confermata; Instagram creato dal titolare; accesso nominativo assegnato."
+        }
+      ],
+      "checks": [
+        "Proprietà del cliente e accessi personali sono controllati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Set up the missing profiles",
+      "goal": "Complete the client’s profiles before preparing content.",
+      "steps": [
+        "Search for existing profiles with the owner to avoid duplicates.",
+        "If a profile is missing, help them create it in the official platform.",
+        "Complete contact details and logo, then request your individual access."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which profiles and permissions are ready?",
+          "hint": "Record links and assigned permissions, without passwords or codes.",
+          "example": "Example: Facebook Page confirmed; Instagram created by the owner; individual access assigned."
+        }
+      ],
+      "checks": [
+        "The client’s ownership and individual access are checked."
+      ],
+      "strategies": []
+    }
+  },
+  "social-access": {
+    "it": {
+      "title": "Prova gli accessi ai profili",
+      "goal": "Controlla di lavorare sui profili giusti.",
+      "steps": [
+        "Apri i link confermati dal cliente.",
+        "Controlla con il titolare collegamenti e permessi.",
+        "Apri gli strumenti necessari senza pubblicare contenuti di prova."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "A quali profili e strumenti accedi?",
+          "hint": "Indica link, attività riconosciuta e strumenti che hai aperto.",
+          "example": "Esempio: Pagina e Instagram della stessa attività; calendario e libreria accessibili."
+        }
+      ],
+      "checks": [
+        "Ho provato l’accesso senza condividere password."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Test access to the profiles",
+      "goal": "Check that you are working on the correct profiles.",
+      "steps": [
+        "Open the links confirmed by the client.",
+        "Check connections and permissions with the owner.",
+        "Open the required tools without publishing test content."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which profiles and tools can you access?",
+          "hint": "State the links, confirmed business and tools you opened.",
+          "example": "Example: the same business’s Page and Instagram; calendar and library accessible."
+        }
+      ],
+      "checks": [
+        "I tested access without sharing passwords."
+      ],
+      "strategies": []
+    }
+  },
+  "tracking": {
+    "it": {
+      "title": "Prova come contare le richieste",
+      "goal": "Controlla la misurazione prima di spendere.",
+      "steps": [
+        "Conferma account e fatturazione del cliente nella piattaforma.",
+        "Esegui una richiesta di prova e controlla che venga contata una sola volta.",
+        "Prova pagina e contatti, poi annota dove leggerai i dati."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Cosa viene contato e dove?",
+          "hint": "Indica account, azione utile e prova eseguita; controlla anche i consensi necessari.",
+          "example": "Esempio: invio modulo della campagna; una richiesta di prova appare una sola volta nello strumento eventi."
+        }
+      ],
+      "checks": [
+        "L’azione di prova viene contata correttamente.",
+        "Pagina collegata e misurazione sono pronte."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Test how enquiries are counted",
+      "goal": "Check measurement before spending.",
+      "steps": [
+        "Confirm the client’s account and billing in the platform.",
+        "Submit a test enquiry and check that it is counted only once.",
+        "Test the page and contact details, then note where you will read the data."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "What is counted, and where?",
+          "hint": "State the account, useful action and completed test; also check required consent.",
+          "example": "Example: campaign form submission; one test enquiry appears once in the event tool."
+        }
+      ],
+      "checks": [
+        "The test action is counted correctly.",
+        "The linked page and measurement are ready."
+      ],
+      "strategies": []
+    }
+  },
+  "strategy": {
+    "it": {
+      "title": "Scegli pubblico e piano",
+      "goal": "Decidi a chi parlare e quale messaggio usare.",
+      "steps": [
+        "Riprendi pubblico, zona e offerta confermati dal cliente.",
+        "Scegli un problema da spiegare e una prova reale.",
+        "Prepara il piano: annunci da provare oppure tipi e quantità dei contenuti."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "A chi parliamo e cosa diciamo?",
+          "hint": "Descrivi persone, zona, bisogno e una differenza verificabile.",
+          "example": "Esempio: proprietari in zona con finestre vecchie; mostrare un montaggio reale."
+        },
+        {
+          "key": "answer1",
+          "label": "Quale piano seguiamo?",
+          "hint": "Annunci: prova, pagina e budget. Contenuti: tipi, formati e quantità concordate.",
+          "example": "Esempio: confrontare due foto con stesso pubblico; oppure pianificare post pratici e lavori reali."
+        }
+      ],
+      "checks": [
+        "Il messaggio rispetta l’offerta.",
+        "Pubblico e piano sono verificati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Choose the audience and plan",
+      "goal": "Decide whom to reach and which message to use.",
+      "steps": [
+        "Review the audience, area and offer confirmed by the client.",
+        "Choose one problem to explain and real evidence.",
+        "Prepare the plan: ads to test or content types and quantities."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Whom do we address, and what do we say?",
+          "hint": "Describe the people, area, need and one difference you can verify.",
+          "example": "Example: local homeowners with old windows; show a real installation."
+        },
+        {
+          "key": "answer1",
+          "label": "Which plan will we follow?",
+          "hint": "Ads: test, page and budget. Content: agreed types, formats and quantities.",
+          "example": "Example: compare two photos with the same audience; or plan practical posts and real projects."
+        }
+      ],
+      "checks": [
+        "The message matches the offer.",
+        "The audience and plan are checked."
+      ],
+      "strategies": []
+    }
+  },
+  "creative": {
+    "it": {
+      "title": "Crea il contenuto della campagna",
+      "goal": "Prepara materiali chiari usando lo stile del cliente.",
+      "steps": [
+        "Apri lo Studio dalla campagna e scegli materiali autorizzati del cliente.",
+        "Crea la grafica nello Studio; per un video usa gli strumenti di montaggio esterni.",
+        "Controlla testo, formato e link, poi collega il file finale alla campagna."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quali contenuti hai preparato?",
+          "hint": "Indica file, differenze tra versioni e dove porta il pulsante.",
+          "example": "Esempio: due post con foto diverse, stesso testo e pulsante verso il modulo sopralluogo."
+        }
+      ],
+      "checks": [
+        "Materiali e informazioni sono autorizzati e corretti.",
+        "Ho guardato il file nel formato finale."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Create the campaign content",
+      "goal": "Prepare clear materials using the client’s style.",
+      "steps": [
+        "Open the Studio from the campaign and choose the client’s permitted materials.",
+        "Create the graphic in the Studio; for video, use external editing tools.",
+        "Check text, format and links, then attach the final file to the campaign."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which content did you prepare?",
+          "hint": "State the files, differences between versions and where the button leads.",
+          "example": "Example: two posts with different photos, the same text and a button leading to the site-visit form."
+        }
+      ],
+      "checks": [
+        "Materials and information are permitted and correct.",
+        "I viewed the file in its final format."
+      ],
+      "strategies": []
+    }
+  },
+  "keywords": {
+    "it": {
+      "title": "Scegli le ricerche per gli annunci",
+      "goal": "Usa ricerche coerenti con servizio e zona.",
+      "steps": [
+        "Apri Keyword Planner nell’account del cliente e controlla zona e lingua.",
+        "Raggruppa ricerche simili e scegli la pagina adatta per ciascun gruppo.",
+        "Escludi ricerche inutili e confronta spese possibili senza promettere posizioni."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quali ricerche e quali pagine usiamo?",
+          "hint": "Raggruppa per bisogno; collega ogni gruppo a una pagina coerente.",
+          "example": "Esempio: “sostituzione finestre Torino” porta alla pagina sostituzione infissi in zona."
+        },
+        {
+          "key": "answer1",
+          "label": "Cosa escludiamo e quali stime abbiamo?",
+          "hint": "Annota esclusioni, data, fonte e ipotesi di costo dal planner attuale.",
+          "example": "Esempio: escludere ricerche di lavoro; annotare intervallo di costo e data letti nel planner."
+        }
+      ],
+      "checks": [
+        "Zona e significato delle ricerche sono controllati.",
+        "Il budget è confermato senza promettere posizioni."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Choose searches for the ads",
+      "goal": "Use searches matching the service and area.",
+      "steps": [
+        "Open Keyword Planner in the client’s account and check area and language.",
+        "Group similar searches and choose the right page for each group.",
+        "Exclude irrelevant searches and compare possible costs without promising positions."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which searches and pages will we use?",
+          "hint": "Group by need; link each group to a matching page.",
+          "example": "Example: “window replacement Turin” leads to the local window replacement page."
+        },
+        {
+          "key": "answer1",
+          "label": "What will we exclude, and which estimates do we have?",
+          "hint": "Record exclusions, date, source and cost assumptions from the current planner.",
+          "example": "Example: exclude job searches; record the cost range and date shown in the planner."
+        }
+      ],
+      "checks": [
+        "The area and meaning of the searches are checked.",
+        "The budget is confirmed without promising positions."
+      ],
+      "strategies": []
+    }
+  },
+  "seo-audit": {
+    "it": {
+      "title": "Controlla sito e scheda Google",
+      "goal": "Scegli un miglioramento usando problemi verificati.",
+      "steps": [
+        "Con il titolare verifica accessi, sito e scheda Google dell’attività.",
+        "Controlla contatti, orari, pagine trovabili e uso dal telefono.",
+        "Scegli un problema, assegna chi lo corregge e conserva la situazione iniziale."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quali accessi e problemi hai controllato?",
+          "hint": "Indica sito, Search Console, scheda Google e prove dei problemi trovati.",
+          "example": "Esempio: orari diversi tra sito e scheda Google, con link e schermate."
+        },
+        {
+          "key": "answer1",
+          "label": "Cosa correggiamo e chi lo fa?",
+          "hint": "Scegli una priorità e registra dato iniziale e controllo successivo.",
+          "example": "Esempio: titolare aggiorna gli orari; Sara ricontrolla sito e scheda venerdì."
+        }
+      ],
+      "checks": [
+        "Proprietà e informazioni locali sono verificate."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Check the website and Google listing",
+      "goal": "Choose an improvement using verified problems.",
+      "steps": [
+        "With the owner, check access, the website and the business’s Google listing.",
+        "Check contact details, hours, discoverable pages and phone usability.",
+        "Choose one problem, assign who fixes it and keep the starting evidence."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which access and problems did you check?",
+          "hint": "State the website, Search Console, Google listing and evidence of problems found.",
+          "example": "Example: different hours on the website and Google listing, with links and screenshots."
+        },
+        {
+          "key": "answer1",
+          "label": "What will we fix, and who will do it?",
+          "hint": "Choose a priority and record starting data and a follow-up check.",
+          "example": "Example: the owner updates opening hours; Sara rechecks the site and listing on Friday."
+        }
+      ],
+      "checks": [
+        "Ownership and local information are checked."
+      ],
+      "strategies": []
+    }
+  },
+  "email-setup": {
+    "it": {
+      "title": "Prepara destinatari e prova dell’email",
+      "goal": "Usa una lista adatta e un percorso funzionante.",
+      "steps": [
+        "Controlla account, mittente e provenienza della lista con il referente.",
+        "Scegli destinatari, messaggi e intervalli pertinenti.",
+        "Invia una prova e controlla visualizzazione, link e disiscrizione."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "A chi scriviamo e con quale percorso?",
+          "hint": "Registra provenienza, uso consentito, gruppo scelto e sequenza dei messaggi.",
+          "example": "Esempio: iscritti alla newsletter sul sito; primo messaggio con la risorsa richiesta."
+        },
+        {
+          "key": "answer1",
+          "label": "Cosa è successo nella prova?",
+          "hint": "Descrivi dove hai letto l’email e quali link hai provato.",
+          "example": "Esempio: email leggibile sul telefono, risorsa aperta e disiscrizione di prova riuscita."
+        }
+      ],
+      "checks": [
+        "Lista e mittente sono verificati.",
+        "Link e disiscrizione sono provati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Prepare recipients and test the email",
+      "goal": "Use a suitable list and a working message path.",
+      "steps": [
+        "Check the account, sender and list source with the contact.",
+        "Choose relevant recipients, messages and intervals.",
+        "Send a test and check display, links and unsubscribe."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Whom will we email, and through which path?",
+          "hint": "Record the source, permitted use, chosen group and message sequence.",
+          "example": "Example: website newsletter subscribers; first message with the requested resource."
+        },
+        {
+          "key": "answer1",
+          "label": "What happened in the test?",
+          "hint": "Describe where you read the email and which links you tested.",
+          "example": "Example: email readable on a phone, resource opened and test unsubscribe successful."
+        }
+      ],
+      "checks": [
+        "The list and sender are checked.",
+        "Links and unsubscribe are tested."
+      ],
+      "strategies": []
+    }
+  },
+  "approval": {
+    "it": {
+      "title": "Fai approvare prima di pubblicare",
+      "goal": "Raccogli una conferma sulla versione che userai.",
+      "steps": [
+        "Apri i file finali, i testi e le pagine collegate.",
+        "Chiedi al referente di confermare materiali, date e budget, quando previsto.",
+        "Registra persona, data e conferma; se chiede modifiche, correggi e richiedi approvazione."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Quale versione è stata approvata?",
+          "hint": "Indica contenuti, data, referente e prova della conferma.",
+          "example": "Esempio: post “Montaggio finestre”, file v2 e testo finale, approvati da Sara per venerdì; conferma collegata."
+        }
+      ],
+      "checks": [
+        "Testi, materiali e pagine collegate sono controllati.",
+        "Date e budget applicabile sono confermati."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Get approval before publishing",
+      "goal": "Get confirmation for the version you will use.",
+      "steps": [
+        "Open the final files, text and linked pages.",
+        "Ask the contact to confirm materials, dates and budget where applicable.",
+        "Record the person, date and confirmation; if changes are requested, fix them and request approval again."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Which version was approved?",
+          "hint": "State the content, date, contact and evidence of confirmation.",
+          "example": "Example: “Window installation” post, v2 file and final text, approved by Sara for Friday; confirmation linked."
+        }
+      ],
+      "checks": [
+        "Text, materials and linked pages are checked.",
+        "Dates and any applicable budget are confirmed."
+      ],
+      "strategies": []
+    }
+  },
+  "publish": {
+    "it": {
+      "title": "Pubblica e controlla sulla piattaforma",
+      "goal": "Registra ciò che è davvero online.",
+      "steps": [
+        "Dopo l’approvazione, programma o pubblica dalla piattaforma ufficiale: questa app non lo invia.",
+        "Apri il contenuto online e prova testo, immagini, collegamenti e contatti.",
+        "Registra data reale e link; per gli annunci controlla anche zona e spesa."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Dove e quando è stato pubblicato?",
+          "hint": "Incolla il link reale o riferimento della campagna e descrivi i controlli fatti.",
+          "example": "Esempio: post Instagram pubblicato venerdì alle 10; link salvato, testo leggibile e contatto provato."
+        }
+      ],
+      "checks": [
+        "Ho verificato la pubblicazione effettiva nella piattaforma."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Publish and check in the platform",
+      "goal": "Record what is actually live.",
+      "steps": [
+        "After approval, schedule or publish in the official platform: this app does not send it.",
+        "Open the live content and check text, images, links and contacts.",
+        "Record the actual date and link; for ads, also check the area and spending."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Where and when was it published?",
+          "hint": "Paste the actual link or campaign reference and describe the checks you made.",
+          "example": "Example: Instagram post published Friday at 10; link saved, readable text and contact tested."
+        }
+      ],
+      "checks": [
+        "I checked that it is actually published in the platform."
+      ],
+      "strategies": []
+    }
+  },
+  "report": {
+    "it": {
+      "title": "Decidi il prossimo miglioramento",
+      "goal": "Usa risultati reali per scegliere cosa fare dopo.",
+      "steps": [
+        "Raccogli date, spese e risultati dalla piattaforma e dalle richieste ricevute.",
+        "Confronta con l’obiettivo: guarda anche qualità delle richieste e tempi di risposta.",
+        "Scegli una modifica, assegna una persona e conserva i dati di questo periodo."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "Cosa è successo e cosa cambiamo?",
+          "hint": "Indica periodo, fonte, costi e richieste utili; separa i dati mancanti.",
+          "example": "Esempio: molte richieste fuori zona nel periodo; correggere la zona e ricontrollare nel prossimo ciclo."
+        }
+      ],
+      "checks": [
+        "Periodo e fonte dei dati sono verificati.",
+        "La prossima azione è scritta e assegnata."
+      ],
+      "strategies": []
+    },
+    "en": {
+      "title": "Choose the next improvement",
+      "goal": "Use actual results to choose what to do next.",
+      "steps": [
+        "Collect dates, spending and results from the platform and received enquiries.",
+        "Compare them with the goal: also check enquiry quality and response times.",
+        "Choose one change, assign a person and keep this period’s data."
+      ],
+      "fields": [
+        {
+          "key": "answer0",
+          "label": "What happened, and what will we change?",
+          "hint": "State the period, source, costs and relevant enquiries; mark missing data.",
+          "example": "Example: many enquiries from outside the area during the period; adjust the area and review next cycle."
+        }
+      ],
+      "checks": [
+        "The period and data source are checked.",
+        "The next action is written and assigned."
+      ],
+      "strategies": []
+    }
+  }
+}

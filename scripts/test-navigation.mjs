@@ -1,0 +1,84 @@
+import {installWorkspaceTestSession} from './workspace-test-session.mjs';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createServer} from 'vite';
+import {chromium} from 'playwright';
+
+const root=path.resolve(import.meta.dirname,'..');
+const out=path.join(root,'artifacts/navigation');
+await fs.mkdir(out,{recursive:true});
+const external=process.env.NAVIGATION_BASE_URL;
+const server=external?null:await createServer({root,cacheDir:path.join(root,'node_modules/.vite-navigation'),optimizeDeps:{noDiscovery:true,include:['react','react-dom','react-dom/client','react-router-dom','lucide-react','idb-keyval','framer-motion','fflate','@supabase/supabase-js']},server:{host:'127.0.0.1',port:0,strictPort:false,open:false},clearScreen:false});
+let browser,page;const errors=[];
+try{
+ await server?.listen();
+ browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHROMIUM_CHANNEL});
+ page=await browser.newPage({viewport:{width:1440,height:1000},locale:'it-IT',reducedMotion:'reduce'});
+ page.setDefaultTimeout(45000);await installWorkspaceTestSession(page);
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('response',response=>{if(response.status()>=500)console.error('HTTP',response.status(),response.url());});
+ const home=(external??server.resolvedUrls.local[0])+'it/';
+ await page.goto(home,{waitUntil:'domcontentloaded'});
+ const header=page.locator('.rf-header');
+ const software=header.locator('.rf-desktop-nav').getByRole('button',{name:'Software',exact:true});
+ await software.click();
+ const products=header.locator('#nav-desktop-software');
+ await products.waitFor({state:'visible'});
+ assert.equal(await products.locator('a').count(),3);
+ assert.equal(await products.getByRole('link',{name:/RE: Showroom/}).getAttribute('href'),'/it/software');
+ assert.equal(await products.getByRole('link',{name:/RE: Fabbriche/}).getAttribute('href'),'/it/fabbriche');
+ assert.equal(await products.getByRole('link',{name:/REBITES/}).getAttribute('href'),'/rebites');
+ const palette=await products.locator('a').evaluateAll(cards=>cards.map(card=>getComputedStyle(card).backgroundColor));
+ assert.equal(new Set(palette).size,3,'Each product has a distinct color');
+ await page.screenshot({path:path.join(out,'software-desktop.png')});
+ await page.keyboard.press('Escape');
+ await products.waitFor({state:'hidden'});
+ assert.equal(await software.evaluate(button=>button===document.activeElement),true);
+ await header.getByRole('button',{name:'Accedi',exact:true}).click();
+ const access=header.locator('#nav-desktop-access');
+ await access.waitFor({state:'visible'});
+ assert.equal(await access.getByRole('link',{name:/Accedi al gestionale REBITES/}).getAttribute('href'),'https://bites.reflaxel.com');
+ assert.equal(await access.getByRole('link',{name:/Creative Studio/}).getAttribute('href'),'/it/studio');
+ assert.equal(await access.getByRole('link',{name:/Ads Manager/}).getAttribute('href'),'/it/ads-manager');
+ await page.screenshot({path:path.join(out,'access-desktop.png')});
+ await access.getByRole('link',{name:/^Gestionale/}).click();
+ await page.locator('.rm-app').waitFor();
+ assert.equal(new URL(page.url()).pathname,'/it/gestionale');
+ await page.screenshot({path:path.join(out,'gestionale.png')});
+ await page.goto(home,{waitUntil:'domcontentloaded'});
+ await header.getByRole('button',{name:'Accedi',exact:true}).click();
+ await page.route('https://bites.reflaxel.com/**',route=>route.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Destinazione test</title><p>Destinazione gestionale di prova</p>'}));
+ await access.getByRole('link',{name:/Accedi al gestionale REBITES/}).click();
+ await page.waitForURL('https://bites.reflaxel.com/');
+ await page.goto(home.replace('it/','rebites'),{waitUntil:'domcontentloaded'});
+ const publicAccess=page.locator('.rb-access');
+ await publicAccess.waitFor();
+ assert.equal(await page.locator('#rb-company').count(),0,'No restaurant-name step before the central platform');
+ assert.equal(await publicAccess.getByRole('link',{name:'Accedi al gestionale',exact:true}).getAttribute('href'),'https://bites.reflaxel.com');
+ assert.equal(await page.locator('.rb-product-bar').getByRole('link',{name:'Accedi al gestionale',exact:true}).getAttribute('href'),'https://bites.reflaxel.com');
+ await publicAccess.scrollIntoViewIfNeeded();
+ await page.screenshot({path:path.join(out,'rebites-access.png')});
+ await page.setViewportSize({width:390,height:844});
+ assert.equal(await page.locator('.rf-mobile-cta').getByRole('link',{name:'Accedi al gestionale',exact:true}).getAttribute('href'),'https://bites.reflaxel.com');
+ for(const width of [960,390,320]){
+  await page.setViewportSize({width,height:844});
+  await page.goto(home,{waitUntil:'domcontentloaded'});
+  await header.getByRole('button',{name:'Apri menu',exact:true}).click();
+  const mobile=header.locator('.rf-mobile-nav');
+  await mobile.getByRole('button',{name:'Software',exact:true}).click();
+  assert.equal(await mobile.locator('.rf-nav-group--software .rf-nav-card').count(),3);
+  assert.equal(await mobile.getByRole('link',{name:/^Gestionale/}).getAttribute('href'),'/it/gestionale');
+  assert(await header.evaluate(node=>node.scrollWidth<=innerWidth+1),'Header fits at '+width+'px');
+  if(width===390)await page.screenshot({path:path.join(out,'software-mobile.png')});
+  await mobile.getByRole('link',{name:/RE: Fabbriche/}).click();
+  await page.waitForURL('**/it/fabbriche');
+  await mobile.waitFor({state:'hidden'});
+ }
+ assert.deepEqual(errors,[]);
+ console.log('PASS: three distinct product cards, localized routes, Escape/focus, real management entry, REBITES access and mobile navigation at 960/390/320 px.');
+}catch(error){
+ console.error({url:page?.url(),errors});
+ if(page){await page.screenshot({path:path.join(out,'failure.png')}).catch(()=>{});console.error((await page.locator('body').innerText()).slice(0,2000));}
+ throw error;
+}finally{await browser?.close();await server?.close();}

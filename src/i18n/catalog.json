@@ -20430,6 +20430,1796 @@
   "Operatori"
  ],
  [
+  "Creazioni collegate al Marketing Workspace",
+  "Creations linked to the Marketing Workspace",
+  "Creații conectate la Marketing Workspace"
+ ],
+ [
+  "Torna alla campagna ↗",
+  "Back to campaign ↗",
+  "Înapoi la campanie ↗"
+ ],
+ [
+  "Collega alla campagna",
+  "Link to campaign",
+  "Conectează la campanie"
+ ],
+ [
+  "Creazione collegata alla campagna.",
+  "Creation linked to the campaign.",
+  "Creația a fost conectată la campanie."
+ ],
+ [
+  "Collegamento non riuscito.",
+  "Linking failed.",
+  "Conectarea nu a reușit."
+ ],
+ [
+  "Marketing workspace",
+  "Marketing workspace",
+  "Spațiu de marketing"
+ ],
+ [
+  "PRODUCT STYLING STUDIO",
+  "PRODUCT STYLING STUDIO",
+  "STUDIO DE PREZENTARE A PRODUSELOR"
+ ],
+ [
+  "Scontorna il prodotto.",
+  "Isolate your product.",
+  "Decupează produsul."
+ ],
+ [
+  "Chiudi scontorno",
+  "Close background removal",
+  "Închide decuparea"
+ ],
+ [
+  "Magic Remove per fondi uniformi; estrazione guidata con rettangolo per gli altri casi. Rifinisci con Conserva e Rimuovi. L’originale resta in libreria. Anteprima fino a 1.000 px.",
+  "Use Magic Remove for plain backgrounds, or guided rectangle extraction for other images. Refine with Keep and Remove. The original stays in your library. Preview up to 1,000 px.",
+  "Folosește Magic Remove pentru fundaluri uniforme sau extragerea ghidată cu dreptunghi pentru celelalte imagini. Retușează cu Păstrează și Elimină. Originalul rămâne în bibliotecă. Previzualizare până la 1.000 px."
+ ],
+ [
+  "Immagine da scontornare",
+  "Image to isolate",
+  "Imagine de decupat"
+ ],
+ [
+  "Preparo lo scontorno…",
+  "Preparing the cutout…",
+  "Pregătesc decuparea…"
+ ],
+ [
+  "Correzione alone bianco",
+  "White fringe correction",
+  "Corectarea conturului alb"
+ ],
+ [
+  "Annulla tratto",
+  "Undo stroke",
+  "Anulează tușa"
+ ],
+ [
+  "Estrai dal rettangolo",
+  "Extract from rectangle",
+  "Extrage din dreptunghi"
+ ],
+ [
+  "Salva PNG e applica",
+  "Save PNG and apply",
+  "Salvează PNG și aplică"
+ ],
+ [
+  "L’estrazione usa modelli cromatici e graph cut a 128 px, poi ingrandisce la maschera. Rifinisci i bordi sulla foto: capelli, vetro e sfondi complessi richiedono correzioni.",
+  "Extraction uses colour models and graph cut at 128 px, then enlarges the mask. Refine the edges on the photo: hair, glass and complex backgrounds need corrections.",
+  "Extragerea folosește modele cromatice și graph cut la 128 px, apoi mărește masca. Retușează marginile pe fotografie: părul, sticla și fundalurile complexe necesită corecturi."
+ ],
+ [
+  "REFLAXEL STUDIO / CREATIVE WORKSPACES",
+  "REFLAXEL STUDIO / CREATIVE WORKSPACES",
+  "REFLAXEL STUDIO / SPAȚII CREATIVE"
+ ],
+ [
+  "Prima il cliente.",
+  "The client comes first.",
+  "Mai întâi, clientul."
+ ],
+ [
+  "Poi, le idee.",
+  "Then, the ideas.",
+  "Apoi, ideile."
+ ],
+ [
+  "Identità, prodotti, composizioni e consegne. Ogni azienda ha il suo spazio.",
+  "Identity, products, compositions and delivery. Every company has its own space.",
+  "Identitate, produse, compoziții și livrări. Fiecare companie are propriul spațiu."
+ ],
+ [
+  "Nuovo workspace",
+  "New workspace",
+  "Spațiu nou"
+ ],
+ [
+  "da rivedere",
+  "to review",
+  "de revizuit"
+ ],
+ [
+  "pronti",
+  "ready",
+  "pregătite"
+ ],
+ [
+  "Apri workspace",
+  "Open workspace",
+  "Deschide spațiul"
+ ],
+ [
+  "IL PERCORSO DEL CLIENTE ATTIVO",
+  "THE ACTIVE CLIENT’S WORKFLOW",
+  "PARCURSUL CLIENTULUI ACTIV"
+ ],
+ [
+  "SUPABASE / CLIENT WORKSPACES",
+  "SUPABASE / CLIENT WORKSPACES",
+  "SUPABASE / SPAȚII PENTRU CLIENȚI"
+ ],
+ [
+  "Un workspace.",
+  "One workspace.",
+  "Un spațiu de lucru."
+ ],
+ [
+  "Anche insieme.",
+  "Shared with your team.",
+  "Și împreună."
+ ],
+ [
+  "Archivi privati, accessi per azienda e riscontri con identità autenticata.",
+  "Private storage, company access and feedback from authenticated users.",
+  "Arhive private, acces pe companie și feedback de la utilizatori autentificați."
+ ],
+ [
+  "Predisposto per Supabase.",
+  "Ready to configure Supabase.",
+  "Pregătit pentru configurarea Supabase."
+ ],
+ [
+  "Lo Studio funziona con l’archivio locale. Per attivare il cloud applica lo schema dello Studio, configura Auth e le due variabili pubbliche, poi ricostruisci il sito.",
+  "Studio works with local storage. To enable the cloud, apply the Studio schema, configure Auth and the two public variables, then rebuild the site.",
+  "Studio funcționează cu arhiva locală. Pentru cloud, aplică schema Studio, configurează Auth și cele două variabile publice, apoi reconstruiește site-ul."
+ ],
+ [
+  "Configurazione completa in docs/studio-supabase.md. Nessun database è stato creato o modificato automaticamente. I dati locali non vengono inviati finché non scegli “Carica”.",
+  "Full setup: docs/studio-supabase.md. No database was automatically created or changed. Local data is sent only when you choose Upload.",
+  "Configurare completă în docs/studio-supabase.md. Nicio bază de date nu a fost creată sau modificată automat. Datele locale sunt trimise doar când alegi Încarcă."
+ ],
+ [
+  "Accedi al tuo spazio.",
+  "Sign in to your workspace.",
+  "Conectează-te la spațiul tău."
+ ],
+ [
+  "Email dell’account Supabase",
+  "Supabase account email",
+  "Emailul contului Supabase"
+ ],
+ [
+  "Codice ricevuto per email",
+  "Code received by email",
+  "Codul primit prin email"
+ ],
+ [
+  "Cambia email o richiedi di nuovo",
+  "Change email or request again",
+  "Schimbă emailul sau solicită din nou"
+ ],
+ [
+  "Solo utenti già creati in Supabase Auth. L’email deve usare il template OTP indicato nella guida. La sessione resta in memoria e si chiude ricaricando la pagina.",
+  "Only existing Supabase Auth users. Email must use the OTP template in the guide. Your session stays in memory and ends when the page reloads.",
+  "Doar utilizatori deja creați în Supabase Auth. Emailul trebuie să folosească șablonul OTP din ghid. Sesiunea rămâne în memorie și se închide la reîncărcarea paginii."
+ ],
+ [
+  "Salvataggi cloud manuali con controllo della versione.",
+  "Manual cloud saves with version checks.",
+  "Salvări manuale în cloud cu verificarea versiunii."
+ ],
+ [
+  "Aggiorna elenco",
+  "Refresh list",
+  "Actualizează lista"
+ ],
+ [
+  "Carica il cliente attivo",
+  "Upload active client",
+  "Încarcă clientul activ"
+ ],
+ [
+  "Esci",
+  "Sign out",
+  "Deconectare"
+ ],
+ [
+  "I tuoi workspace cloud",
+  "Your cloud workspaces",
+  "Spațiile tale din cloud"
+ ],
+ [
+  "Versione",
+  "Version",
+  "Versiune"
+ ],
+ [
+  "Carica un’azienda oppure chiedi al proprietario l’accesso al suo workspace.",
+  "Upload a company or ask the owner for workspace access.",
+  "Încarcă o companie sau cere proprietarului acces la spațiul său."
+ ],
+ [
+  "Versione cloud",
+  "Cloud version",
+  "Versiune cloud"
+ ],
+ [
+  "Apri nello Studio locale",
+  "Open in local Studio",
+  "Deschide în Studio local"
+ ],
+ [
+  "Sostituisce solo l’azienda con lo stesso ID. Prima viene scaricato un backup locale. I salvataggi successivi restano locali fino al prossimo caricamento cloud.",
+  "Replaces only the company with the same ID. A local backup is downloaded first. Further saves stay local until your next cloud upload.",
+  "Înlocuiește doar compania cu același ID. Mai întâi se descarcă o copie de siguranță locală. Salvările ulterioare rămân locale până la următoarea încărcare în cloud."
+ ],
+ [
+  "Assegna un accesso",
+  "Grant access",
+  "Acordă acces"
+ ],
+ [
+  "UUID utente già creato in Supabase Auth",
+  "UUID of an existing Supabase Auth user",
+  "UUID-ul unui utilizator existent în Supabase Auth"
+ ],
+ [
+  "Cliente · revisione e riscontri",
+  "Client · review and feedback",
+  "Client · revizuire și feedback"
+ ],
+ [
+  "Collaboratore · modifica e caricamento",
+  "Collaborator · edit and upload",
+  "Colaborator · editare și încărcare"
+ ],
+ [
+  "Assegna accesso",
+  "Grant access",
+  "Acordă acces"
+ ],
+ [
+  "Non invia email. Gli account si creano nel pannello Auth.",
+  "No email is sent. Create accounts in the Auth dashboard.",
+  "Nu trimite emailuri. Conturile se creează în panoul Auth."
+ ],
+ [
+  "Scegli un workspace per aprire la versione condivisa e i riscontri del cliente.",
+  "Choose a workspace to open the shared version and client feedback.",
+  "Alege un spațiu pentru a deschide versiunea partajată și feedbackul clientului."
+ ],
+ [
+  "Riscontro sulla versione condivisa",
+  "Feedback on the shared version",
+  "Feedback despre versiunea partajată"
+ ],
+ [
+  "Richiedi modifiche",
+  "Request changes",
+  "Solicită modificări"
+ ],
+ [
+  "Approva versione",
+  "Approve version",
+  "Aprobă versiunea"
+ ],
+ [
+  "· versione",
+  "· version",
+  "· versiune"
+ ],
+ [
+  "Utente",
+  "User",
+  "Utilizator"
+ ],
+ [
+  "Operazione in corso…",
+  "Working…",
+  "Operațiune în curs…"
+ ],
+ [
+  "CLIENT DELIVERY",
+  "CLIENT DELIVERY",
+  "LIVRARE CLIENT"
+ ],
+ [
+  "Dal riscontro,",
+  "From feedback,",
+  "De la feedback,"
+ ],
+ [
+  "al file pronto.",
+  "to the final file.",
+  "la fișierul final."
+ ],
+ [
+  "Rivedi la versione giusta e prepara una consegna ordinata per il cliente.",
+  "Review the right version and prepare an organised client handover.",
+  "Revizuiește versiunea corectă și pregătește o livrare ordonată pentru client."
+ ],
+ [
+  "Seleziona fino a 20 contenuti",
+  "Select up to 20 items",
+  "Selectează până la 20 de materiale"
+ ],
+ [
+  "selezionati",
+  "selected",
+  "selectate"
+ ],
+ [
+  "Consegna cliente ZIP",
+  "Client delivery ZIP",
+  "ZIP pentru client"
+ ],
+ [
+  "Il ZIP contiene anteprima HTML, PNG, caption, calendario CSV, diritti d’uso e composizioni modificabili. La consegna richiede una revisione attuale e diritti verificati.",
+  "The ZIP includes an HTML preview, PNGs, captions, a CSV calendar, usage rights and editable compositions. Delivery requires a current review and verified rights.",
+  "Arhiva ZIP include previzualizare HTML, PNG, descrieri, calendar CSV, drepturi de utilizare și compoziții editabile. Livrarea necesită o revizuire actuală și drepturi verificate."
+ ],
+ [
+  "Includi nel pacchetto",
+  "Include in package",
+  "Include în pachet"
+ ],
+ [
+  "Controlli di consegna completati.",
+  "Delivery checks complete.",
+  "Verificările de livrare sunt complete."
+ ],
+ [
+  "Registra riscontro",
+  "Record feedback",
+  "Înregistrează feedback"
+ ],
+ [
+  "Nome del revisore",
+  "Reviewer name",
+  "Numele persoanei care revizuiește"
+ ],
+ [
+  "Riscontro e riferimento (email, verbale, messaggio)",
+  "Feedback and reference (email, record, message)",
+  "Feedback și referință (email, proces-verbal, mesaj)"
+ ],
+ [
+  "Verbale locale inserito dall’operatore. Per un’identità verificata usa la revisione autenticata nel pannello Cloud.",
+  "Local record entered by the operator. For a verified identity, use authenticated review in the Cloud panel.",
+  "Înregistrare locală introdusă de operator. Pentru identitate verificată, folosește revizuirea autentificată din panoul Cloud."
+ ],
+ [
+  "Registra approvazione",
+  "Record approval",
+  "Înregistrează aprobarea"
+ ],
+ [
+  "Cronologia riscontri (",
+  "Feedback history (",
+  "Istoric feedback ("
+ ],
+ [
+  "La prossima consegna parte da una creazione.",
+  "Your next delivery starts with a design.",
+  "Următoarea livrare începe cu o creație."
+ ],
+ [
+  "Prepara una grafica nella galleria, poi torna qui per la revisione.",
+  "Prepare a design in the gallery, then return here for review.",
+  "Pregătește o grafică în galerie, apoi revino aici pentru revizuire."
+ ],
+ [
+  "GESTIONALE ↔ STUDIO ↔ ADS MANAGER",
+  "CRM ↔ STUDIO ↔ ADS MANAGER",
+  "GESTIUNE ↔ STUDIO ↔ ADS MANAGER"
+ ],
+ [
+  "Lo stesso cliente, lungo tutto il lavoro.",
+  "The same client, throughout the workflow.",
+  "Același client, pe tot parcursul lucrului."
+ ],
+ [
+  "Ads Manager",
+  "Ads Manager",
+  "Ads Manager"
+ ],
+ [
+  "Importa materiali del cliente",
+  "Import client materials",
+  "Importă materialele clientului"
+ ],
+ [
+  "creazioni collegate",
+  "linked designs",
+  "creații asociate"
+ ],
+ [
+  "Collega questo Brand Kit a un cliente del gestionale. Le campagne useranno la stessa identità e gli stessi progetti. Il collegamento non pubblica annunci.",
+  "Link this Brand Kit to a CRM client. Campaigns will use the same identity and projects. Linking does not publish ads.",
+  "Asociază acest Brand Kit unui client din gestiune. Campaniile vor folosi aceeași identitate și aceleași proiecte. Asocierea nu publică anunțuri."
+ ],
+ [
+  "Cliente da collegare",
+  "Client to link",
+  "Client de asociat"
+ ],
+ [
+  "Scegli un cliente…",
+  "Choose a client…",
+  "Alege un client…"
+ ],
+ [
+  "Collega al Brand Kit",
+  "Link to Brand Kit",
+  "Asociază cu Brand Kit"
+ ],
+ [
+  "Gestisci clienti ↗",
+  "Manage clients ↗",
+  "Gestionează clienții ↗"
+ ],
+ [
+  "Scontorna / rifinisci il prodotto",
+  "Isolate / refine product",
+  "Decupează / retușează produsul"
+ ],
+ [
+  "Sfondo uniforme, estrazione con rettangolo, pennelli e bordi morbidi. Salva una copia PNG in libreria.",
+  "Plain background, rectangle extraction, brushes and soft edges. Save a PNG copy to the library.",
+  "Fundal uniform, extragere cu dreptunghi, pensule și margini moi. Salvează o copie PNG în bibliotecă."
+ ],
+ [
+  "Product FX Studio",
+  "Product FX Studio",
+  "Product FX Studio"
+ ],
+ [
+  "Riflesso",
+  "Reflection",
+  "Reflexie"
+ ],
+ [
+  "Salva effetto come stile aziendale",
+  "Save effect as company style",
+  "Salvează efectul ca stil al companiei"
+ ],
+ [
+  "Fondali compatibili",
+  "Matching backgrounds",
+  "Fundaluri compatibile"
+ ],
+ [
+  "Ordinati per contrasto tra colori dominanti. Controlla il risultato sulla fotografia.",
+  "Sorted by dominant colour contrast. Check the result on your photo.",
+  "Ordonate după contrastul culorilor dominante. Verifică rezultatul pe fotografie."
+ ],
+ [
+  "Apro lo scontorno…",
+  "Opening background removal…",
+  "Deschid decuparea…"
+ ],
+ [
+  "Apro i collegamenti…",
+  "Opening connections…",
+  "Deschid conexiunile…"
+ ],
+ [
+  "Apro il pannello cloud…",
+  "Opening cloud panel…",
+  "Deschid panoul cloud…"
+ ],
+ [
+  "Tipo di comunicazione",
+  "Communication type",
+  "Tip de comunicare"
+ ],
+ [
+  "Email cliente",
+  "Client email",
+  "Email client"
+ ],
+ [
+  "Referente",
+  "Contact person",
+  "Persoană de contact"
+ ],
+ [
+  "Linee guida e tono di voce",
+  "Guidelines and tone of voice",
+  "Ghid și tonul comunicării"
+ ],
+ [
+  "Direzione preferita",
+  "Preferred direction",
+  "Direcție preferată"
+ ],
+ [
+  "Disponibilità",
+  "Availability",
+  "Disponibilitate"
+ ],
+ [
+  "Privato di questa azienda",
+  "Private to this company",
+  "Privat pentru această companie"
+ ],
+ [
+  "Globale · tutte le aziende",
+  "Global · all companies",
+  "Global · toate companiile"
+ ],
+ [
+  "Usa Globale solo per materiale riutilizzabile per ogni cliente.",
+  "Use Global only for material you can reuse for every client.",
+  "Folosește Global doar pentru materiale reutilizabile pentru fiecare client."
+ ],
+ [
+  "Diritti d’uso",
+  "Usage rights",
+  "Drepturi de utilizare"
+ ],
+ [
+  "Proprietà / autorizzazione del cliente",
+  "Client ownership / permission",
+  "Proprietate / autorizare din partea clientului"
+ ],
+ [
+  "Licenza commerciale verificata",
+  "Verified commercial licence",
+  "Licență comercială verificată"
+ ],
+ [
+  "Concept illustrativo · non consegnabile",
+  "Illustrative concept · not for delivery",
+  "Concept ilustrativ · nu poate fi livrat"
+ ],
+ [
+  "Licenza, fonte o riferimento all’autorizzazione",
+  "Licence, source or permission reference",
+  "Licență, sursă sau referință la autorizare"
+ ],
+ [
+  "Tag separati da virgola",
+  "Comma-separated tags",
+  "Etichete separate prin virgulă"
+ ],
+ [
+  "Clienti e workspace",
+  "Clients and workspaces",
+  "Clienți și spații de lucru"
+ ],
+ [
+  "Revisioni e consegne",
+  "Reviews and delivery",
+  "Revizuiri și livrări"
+ ],
+ [
+  "Cloud e accessi",
+  "Cloud and access",
+  "Cloud și acces"
+ ],
+ [
+  "Trasformazioni libere",
+  "Free transforms",
+  "Transformări libere"
+ ],
+ [
+  "Gli strumenti grafici avanzati devono essere attivati su questa installazione.",
+  "Advanced graphics tools must be activated for this installation.",
+  "Instrumentele grafice avansate trebuie activate pentru această instalare."
+ ],
+ [
+  "Editor non disponibile.",
+  "Editor unavailable.",
+  "Editor indisponibil."
+ ],
+ [
+  "Trascina gli oggetti, ridimensionali dagli angoli e usa la maniglia per ruotarli. Le modifiche si applicano ai livelli del progetto.",
+  "Drag objects, resize from the corners and use the handle to rotate. Changes apply to the project layers.",
+  "Trage obiectele, redimensionează din colțuri și folosește mânerul pentru rotire. Modificările se aplică straturilor proiectului."
+ ],
+ [
+  "Apro gli strumenti grafici…",
+  "Opening graphics tools…",
+  "Deschid instrumentele grafice…"
+ ],
+ [
+  "Applica trasformazioni",
+  "Apply transforms",
+  "Aplică transformările"
+ ],
+ [
+  "Revoca",
+  "Revoke",
+  "Revocă"
+ ],
+ [
+  "Accesso revocato.",
+  "Access revoked.",
+  "Acces revocat."
+ ],
+ [
+  "Apri la versione cloud e scegli se importarla oppure sostituirla con il lavoro locale.",
+  "Open the cloud version and choose whether to import it or replace it with your local work.",
+  "Deschide versiunea cloud și alege dacă o imporți sau o înlocuiești cu lucrul local."
+ ],
+ [
+  "La prossima operazione Carica sostituirà questa versione cloud con il lavoro locale.",
+  "The next Upload will replace this cloud version with your local work.",
+  "Următoarea încărcare va înlocui această versiune cloud cu lucrul local."
+ ],
+ [
+  "Mantieni locale e prepara sostituzione cloud",
+  "Keep local work and prepare cloud replacement",
+  "Păstrează lucrul local și pregătește înlocuirea în cloud"
+ ],
+ [
+  "LIBRERIA TESTI DEL CLIENTE",
+  "CLIENT COPY LIBRARY",
+  "BIBLIOTECA DE TEXTE A CLIENTULUI"
+ ],
+ [
+  "Le parole da ritrovare.",
+  "Your words, ready to reuse.",
+  "Cuvintele la care revii."
+ ],
+ [
+  "Salva un testo",
+  "Save copy",
+  "Salvează un text"
+ ],
+ [
+  "Elimina testo salvato",
+  "Delete saved copy",
+  "Șterge textul salvat"
+ ],
+ [
+  "Conserva titoli, testi commerciali, CTA e hashtag dell’azienda. Un click li riporta nella caption.",
+  "Save company headlines, sales copy, calls to action and hashtags. One click adds them to your caption.",
+  "Păstrează titluri, texte comerciale, îndemnuri și hashtaguri ale companiei. Un click le readuce în descriere."
+ ],
+ [
+  "Nome del testo",
+  "Copy name",
+  "Numele textului"
+ ],
+ [
+  "Salva nella libreria testi",
+  "Save to copy library",
+  "Salvează în biblioteca de texte"
+ ],
+ [
+  "CTA",
+  "CTA",
+  "CTA"
+ ],
+ [
+  "Il motore di scontorno non è disponibile. Riapri lo strumento.",
+  "Background removal is unavailable. Reopen the tool.",
+  "Decuparea nu este disponibilă. Redeschide instrumentul."
+ ],
+ [
+  "Fotografia non leggibile.",
+  "Unable to read the photo.",
+  "Fotografia nu poate fi citită."
+ ],
+ [
+  "Elaborazione interrotta. Riapri lo strumento e riprova.",
+  "Processing stopped. Reopen the tool and try again.",
+  "Procesare întreruptă. Redeschide instrumentul și încearcă din nou."
+ ],
+ [
+  "Scontorno non riuscito.",
+  "Background removal failed.",
+  "Decuparea a eșuat."
+ ],
+ [
+  "Il risultato è completamente trasparente. Annulla o ripristina il prodotto.",
+  "The result is fully transparent. Undo or restore the product.",
+  "Rezultatul este complet transparent. Anulează sau restaurează produsul."
+ ],
+ [
+  "Clicca sullo sfondo con Magic Remove oppure racchiudi il prodotto in un rettangolo. Con Conserva e Rimuovi puoi correggere il risultato e migliorare la selezione. L’originale resta in libreria.",
+  "Click the background with Magic Remove or draw a rectangle around the product. Use Keep and Remove to correct the result and improve the selection. The original stays in the library.",
+  "Apasă pe fundal cu Magic Remove sau încadrează produsul într-un dreptunghi. Folosește Păstrează și Elimină pentru a corecta rezultatul și a îmbunătăți selecția. Originalul rămâne în bibliotecă."
+ ],
+ [
+  "OpenCV GrabCut attivo",
+  "OpenCV GrabCut active",
+  "OpenCV GrabCut activ"
+ ],
+ [
+  "Estrazione guidata nativa",
+  "Native guided extraction",
+  "Extragere ghidată nativă"
+ ],
+ [
+  "Magic Remove applicato",
+  "Magic Remove applied",
+  "Magic Remove aplicat"
+ ],
+ [
+  "Scegli come separare il prodotto dallo sfondo.",
+  "Choose how to separate your product from the background.",
+  "Alege cum să separi produsul de fundal."
+ ],
+ [
+  "Tolleranza colore",
+  "Colour tolerance",
+  "Toleranță cromatică"
+ ],
+ [
+  "Pennello",
+  "Brush",
+  "Pensulă"
+ ],
+ [
+  "Bordi morbidi",
+  "Soft edges",
+  "Margini moi"
+ ],
+ [
+  "Migliora dai pennelli",
+  "Refine from brush strokes",
+  "Îmbunătățește după tușe"
+ ],
+ [
+  "I tratti verdi indicano cosa conservare, quelli rossi cosa eliminare. “Migliora dai pennelli” ricalcola il contorno seguendo queste indicazioni. Capelli, vetro e sfondi complessi possono richiedere più rifinitura.",
+  "Green strokes mark what to keep, red strokes what to remove. Refine from brush strokes recalculates the outline using your marks. Hair, glass and complex backgrounds may need more refinement.",
+  "Tușele verzi indică ce păstrezi, cele roșii ce elimini. Îmbunătățește după tușe recalculează conturul pe baza indicațiilor. Părul, sticla și fundalurile complexe pot necesita retușuri suplimentare."
+ ],
+ [
+  "Magic Remove",
+  "Magic Remove",
+  "Magic Remove"
+ ],
+ [
+  "Estrazione guidata",
+  "Guided extraction",
+  "Extragere ghidată"
+ ],
+ [
+  "Conserva",
+  "Keep",
+  "Păstrează"
+ ],
+ [
+  "Rimuovi",
+  "Remove",
+  "Elimină"
+ ],
+ [
+  "Tipo",
+  "Type",
+  "Tip"
+ ],
+ [
+  "Clicca sul prodotto con Seleziona soggetto: lo sfondo viene separato con OpenCV e i frammenti isolati vengono rimossi. Per i dettagli usa Conserva e Rimuovi. Magic Remove resta disponibile per gli sfondi di un solo colore.",
+  "Click the product with Select subject: OpenCV separates the background and removes isolated fragments. Use Keep and Remove to refine details. Magic Remove remains available for single-color backgrounds.",
+  "Fă clic pe produs cu Selectează subiectul: OpenCV separă fundalul și elimină fragmentele izolate. Pentru detalii, folosește Păstrează și Elimină. Magic Remove rămâne disponibil pentru fundalurile de o singură culoare."
+ ],
+ [
+  "Anteprima scontorno",
+  "Cutout preview",
+  "Previzualizare decupaj"
+ ],
+ [
+  "Trasparenza",
+  "Transparency",
+  "Transparență"
+ ],
+ [
+  "Fondo chiaro",
+  "Light background",
+  "Fundal deschis"
+ ],
+ [
+  "Fondo scuro",
+  "Dark background",
+  "Fundal închis"
+ ],
+ [
+  "Originale",
+  "Original",
+  "Original"
+ ],
+ [
+  "Clicca al centro del prodotto che vuoi conservare.",
+  "Click the center of the product you want to keep.",
+  "Fă clic în centrul produsului pe care vrei să îl păstrezi."
+ ],
+ [
+  "Clicca sul colore di sfondo da cancellare.",
+  "Click the background color to remove.",
+  "Fă clic pe culoarea de fundal pe care vrei să o elimini."
+ ],
+ [
+  "Traccia sul canvas per rifinire la selezione.",
+  "Paint on the canvas to refine the selection.",
+  "Pictează pe planșă pentru a rafina selecția."
+ ],
+ [
+  "Residui isolati rimossi",
+  "Isolated fragments removed",
+  "Fragmente izolate eliminate"
+ ],
+ [
+  "Selezione per colore applicata",
+  "Color selection applied",
+  "Selecție după culoare aplicată"
+ ],
+ [
+  "Elimina residui",
+  "Remove stray fragments",
+  "Elimină fragmentele izolate"
+ ],
+ [
+  "Seleziona soggetto",
+  "Select subject",
+  "Selectează subiectul"
+ ],
+ [
+  "BUSINESS DNA",
+  "BUSINESS DNA",
+  "ADN DE BRAND"
+ ],
+ [
+  "L’identità che guida il lavoro.",
+  "The identity that guides your work.",
+  "Identitatea care îți ghidează munca."
+ ],
+ [
+  "Settore creativo",
+  "Creative industry",
+  "Sector creativ"
+ ],
+ [
+  "Scegli il tuo settore",
+  "Choose your industry",
+  "Alege sectorul tău"
+ ],
+ [
+  "Font del brand",
+  "Brand font",
+  "Fontul brandului"
+ ],
+ [
+  "Personalità e tono",
+  "Personality and tone",
+  "Personalitate și ton"
+ ],
+ [
+  "Pubblico e contesto",
+  "Audience and context",
+  "Public și context"
+ ],
+ [
+  "Font aziendali e licenze",
+  "Company fonts and licenses",
+  "Fonturi ale companiei și licențe"
+ ],
+ [
+  "Carica WOFF2, TTF o OTF fino a 2 MB. Il font resta nel brand e viene utilizzato anche nei progetti salvati e nelle esportazioni.",
+  "Upload WOFF2, TTF or OTF files up to 2 MB. The font stays with the brand and is also used in saved projects and exports.",
+  "Încarcă fișiere WOFF2, TTF sau OTF de până la 2 MB. Fontul rămâne asociat brandului și este folosit și în proiectele salvate și la export."
+ ],
+ [
+  "In uso",
+  "In use",
+  "În uz"
+ ],
+ [
+  "Font caricato nel Business DNA.",
+  "Font uploaded to Business DNA.",
+  "Font încărcat în Business DNA."
+ ],
+ [
+  "Nome del font",
+  "Font name",
+  "Numele fontului"
+ ],
+ [
+  "File del font",
+  "Font file",
+  "Fișierul fontului"
+ ],
+ [
+  "Licenza o autorizzazione",
+  "License or authorization",
+  "Licență sau autorizație"
+ ],
+ [
+  "Caricamento…",
+  "Uploading…",
+  "Se încarcă…"
+ ],
+ [
+  "Aggiungi font aziendale",
+  "Add company font",
+  "Adaugă un font al companiei"
+ ],
+ [
+  "INDUSTRY PACKS / QUICK DESIGN",
+  "INDUSTRY PACKS / QUICK DESIGN",
+  "PACHETE SECTORIALE / DESIGN RAPID"
+ ],
+ [
+  "Il tuo settore.",
+  "Your industry.",
+  "Sectorul tău."
+ ],
+ [
+  "Strutture diverse, sul serio.",
+  "Truly different layouts.",
+  "Compoziții cu adevărat diferite."
+ ],
+ [
+  "48 composizioni originali: prima/dopo, schede, collage, confronti, timeline e campagne.",
+  "48 original compositions: before-and-after layouts, cards, collages, comparisons, timelines and campaigns.",
+  "48 de compoziții originale: înainte și după, fișe, colaje, comparații, cronologii și campanii."
+ ],
+ [
+  "Progetta da zero",
+  "Design from scratch",
+  "Creează de la zero"
+ ],
+ [
+  "strutture",
+  "layouts",
+  "compoziții"
+ ],
+ [
+  "Pack del brand attivo",
+  "Active brand pack",
+  "Pachetul activ al brandului"
+ ],
+ [
+  "Usa per questo brand",
+  "Use for this brand",
+  "Folosește pentru acest brand"
+ ],
+ [
+  "Formato del pack",
+  "Pack format",
+  "Formatul pachetului"
+ ],
+ [
+  "Struttura del post",
+  "Post layout",
+  "Compoziția postării"
+ ],
+ [
+  "Tutte le strutture",
+  "All layouts",
+  "Toate compozițiile"
+ ],
+ [
+  "Scena del pack",
+  "Pack scene",
+  "Scena pachetului"
+ ],
+ [
+  "Business DNA · fondale del brand",
+  "Business DNA · brand backdrop",
+  "Business DNA · fundalul brandului"
+ ],
+ [
+  "composizioni",
+  "compositions",
+  "compoziții"
+ ],
+ [
+  "Apri struttura",
+  "Open layout",
+  "Deschide compoziția"
+ ],
+ [
+  "Apri nel Pro Editor",
+  "Open in Pro Editor",
+  "Deschide în Pro Editor"
+ ],
+ [
+  "Livelli modificabili",
+  "Editable layers",
+  "Straturi editabile"
+ ],
+ [
+  "CREATIVE INTELLIGENCE LIBRARY",
+  "CREATIVE INTELLIGENCE LIBRARY",
+  "BIBLIOTECĂ DE REFERINȚE CREATIVE"
+ ],
+ [
+  "Ispirazioni, con una fonte.",
+  "Inspiration with a source.",
+  "Inspirație cu o sursă."
+ ],
+ [
+  "Il design resta tuo.",
+  "The design stays yours.",
+  "Designul îți aparține."
+ ],
+ [
+  "Riferimenti curati per settore e obiettivo. Principi da reinterpretare, non creatività da copiare.",
+  "References curated by industry and objective. Principles to reinterpret, not creative work to copy.",
+  "Referințe selectate după sector și obiectiv. Principii de reinterpretat, nu creații de copiat."
+ ],
+ [
+  "Salva riferimento",
+  "Save reference",
+  "Salvează referința"
+ ],
+ [
+  "Settore ispirazioni",
+  "Inspiration industry",
+  "Sectorul de inspirație"
+ ],
+ [
+  "Obiettivo ispirazioni",
+  "Inspiration objective",
+  "Obiectivul de inspirație"
+ ],
+ [
+  "Tutti gli obiettivi",
+  "All objectives",
+  "Toate obiectivele"
+ ],
+ [
+  "Notorietà",
+  "Awareness",
+  "Notorietate"
+ ],
+ [
+  "Vendite",
+  "Sales",
+  "Vânzări"
+ ],
+ [
+  "Fiducia",
+  "Trust",
+  "Încredere"
+ ],
+ [
+  "Aggiornamento editoriale: 01/11/2026",
+  "Editorial update: 01 Nov 2026",
+  "Actualizare editorială: 01.11.2026"
+ ],
+ [
+  "Inserisci un indirizzo HTTPS valido.",
+  "Enter a valid HTTPS address.",
+  "Introdu o adresă HTTPS validă."
+ ],
+ [
+  "Titolo del riferimento",
+  "Reference title",
+  "Titlul referinței"
+ ],
+ [
+  "URL della fonte",
+  "Source URL",
+  "URL-ul sursei"
+ ],
+ [
+  "Che cosa vuoi studiare o riutilizzare come principio?",
+  "What would you like to study or reuse as a principle?",
+  "Ce ai vrea să studiezi sau să reutilizezi ca principiu?"
+ ],
+ [
+  "Nel tuo progetto",
+  "In your project",
+  "În proiectul tău"
+ ],
+ [
+  "Apri fonte",
+  "Open source",
+  "Deschide sursa"
+ ],
+ [
+  "Verificato il",
+  "Verified on",
+  "Verificat la"
+ ],
+ [
+  "La moodboard del cliente",
+  "The client’s moodboard",
+  "Moodboardul clientului"
+ ],
+ [
+  "Esplora i pack originali",
+  "Explore original packs",
+  "Explorează pachetele originale"
+ ],
+ [
+  "Le raccolte non dimostrano l’efficacia di un annuncio. I riferimenti esterni non vengono importati come asset e non sono analizzati automaticamente.",
+  "These collections do not demonstrate an ad’s effectiveness. External references are not imported as assets or analyzed automatically.",
+  "Aceste colecții nu demonstrează eficiența unui anunț. Referințele externe nu sunt importate ca resurse și nu sunt analizate automat."
+ ],
+ [
+  "Esportazione pronta.",
+  "Export ready.",
+  "Exportul este gata."
+ ],
+ [
+  "Torna ai progetti",
+  "Back to projects",
+  "Înapoi la proiecte"
+ ],
+ [
+  "Nome progetto Pro",
+  "Pro project name",
+  "Numele proiectului Pro"
+ ],
+ [
+  "Modifiche al testo…",
+  "Text changes…",
+  "Modificări de text…"
+ ],
+ [
+  "Salvataggio automatico",
+  "Autosave",
+  "Salvare automată"
+ ],
+ [
+  "Strumenti Pro",
+  "Pro tools",
+  "Instrumente Pro"
+ ],
+ [
+  "Snapping",
+  "Snapping",
+  "Aliniere magnetică"
+ ],
+ [
+  "Guide",
+  "Guides",
+  "Ghidaje"
+ ],
+ [
+  "Varianti e sistema",
+  "Variants and system",
+  "Variante și sistem"
+ ],
+ [
+  "Preparo il canvas…",
+  "Preparing the canvas…",
+  "Pregătesc planșa…"
+ ],
+ [
+  "livelli selezionati",
+  "selected layers",
+  "straturi selectate"
+ ],
+ [
+  "Frecce: 1 px · Shift: 10 px · Alt: movimento libero",
+  "Arrow keys: 1 px · Shift: 10 px · Alt: free movement",
+  "Săgeți: 1 px · Shift: 10 px · Alt: mișcare liberă"
+ ],
+ [
+  "Riduci zoom",
+  "Zoom out",
+  "Micșorează"
+ ],
+ [
+  "Zoom percentuale",
+  "Zoom percentage",
+  "Procent de zoom"
+ ],
+ [
+  "Aumenta zoom",
+  "Zoom in",
+  "Mărește"
+ ],
+ [
+  "Adatta",
+  "Fit",
+  "Încadrează"
+ ],
+ [
+  "elementi",
+  "objects",
+  "obiecte"
+ ],
+ [
+  "Documento",
+  "Document",
+  "Document"
+ ],
+ [
+  "Duplica selezione",
+  "Duplicate selection",
+  "Duplică selecția"
+ ],
+ [
+  "Elimina selezione",
+  "Delete selection",
+  "Șterge selecția"
+ ],
+ [
+  "Seleziona un oggetto oppure aggiungi testo, forme e immagini dalla barra degli strumenti.",
+  "Select an object or add text, shapes and images from the toolbar.",
+  "Selectează un obiect sau adaugă text, forme și imagini din bara de instrumente."
+ ],
+ [
+  "Colore del documento",
+  "Document color",
+  "Culoarea documentului"
+ ],
+ [
+  "Nome livello",
+  "Layer name",
+  "Numele stratului"
+ ],
+ [
+  "Allinea e distribuisci",
+  "Align and distribute",
+  "Aliniază și distribuie"
+ ],
+ [
+  "Raggruppa",
+  "Group",
+  "Grupează"
+ ],
+ [
+  "Separa",
+  "Ungroup",
+  "Degrupează"
+ ],
+ [
+  "Colore selezione",
+  "Selection color",
+  "Culoarea selecției"
+ ],
+ [
+  "Opacità",
+  "Opacity",
+  "Opacitate"
+ ],
+ [
+  "Tipografia",
+  "Typography",
+  "Tipografie"
+ ],
+ [
+  "Testo Pro",
+  "Pro text",
+  "Text Pro"
+ ],
+ [
+  "Famiglia font",
+  "Font family",
+  "Familie de fonturi"
+ ],
+ [
+  "Dimensione font",
+  "Font size",
+  "Dimensiunea fontului"
+ ],
+ [
+  "Peso",
+  "Weight",
+  "Grosime"
+ ],
+ [
+  "Interlinea",
+  "Line height",
+  "Interlinie"
+ ],
+ [
+  "Spaziatura lettere (px)",
+  "Letter spacing (px)",
+  "Spațiere între litere (px)"
+ ],
+ [
+  "Allineamento testo",
+  "Text alignment",
+  "Alinierea textului"
+ ],
+ [
+  "Colore contorno",
+  "Stroke color",
+  "Culoarea conturului"
+ ],
+ [
+  "Spessore contorno",
+  "Stroke width",
+  "Grosimea conturului"
+ ],
+ [
+  "Text Styles",
+  "Text styles",
+  "Stiluri de text"
+ ],
+ [
+  "Immagine del livello",
+  "Layer image",
+  "Imaginea stratului"
+ ],
+ [
+  "Immagine attuale",
+  "Current image",
+  "Imaginea actuală"
+ ],
+ [
+  "Effetti e forma",
+  "Effects and shape",
+  "Efecte și formă"
+ ],
+ [
+  "Colore ombra",
+  "Shadow color",
+  "Culoarea umbrei"
+ ],
+ [
+  "Intensità ombra",
+  "Shadow intensity",
+  "Intensitatea umbrei"
+ ],
+ [
+  "File finale",
+  "Final file",
+  "Fișier final"
+ ],
+ [
+  "Formato file",
+  "File format",
+  "Formatul fișierului"
+ ],
+ [
+  "Il file usa lo stesso motore del canvas, con font e trasformazioni conservati.",
+  "The file uses the same rendering engine as the canvas, preserving fonts and transformations.",
+  "Fișierul folosește același motor de randare ca planșa, păstrând fonturile și transformările."
+ ],
+ [
+  "Gruppo",
+  "Group",
+  "Grup"
+ ],
+ [
+  "Shift o Ctrl per selezionare più livelli. Ctrl+G raggruppa; Ctrl+Shift+G separa.",
+  "Use Shift or Ctrl to select multiple layers. Ctrl+G groups; Ctrl+Shift+G ungroups.",
+  "Folosește Shift sau Ctrl pentru a selecta mai multe straturi. Ctrl+G grupează; Ctrl+Shift+G degrupează."
+ ],
+ [
+  "Libreria del cliente",
+  "Client library",
+  "Biblioteca clientului"
+ ],
+ [
+  "Inserisci immagini come oggetti indipendenti, poi posizionale sul canvas.",
+  "Insert images as independent objects, then position them on the canvas.",
+  "Inserează imaginile ca obiecte independente, apoi poziționează-le pe planșă."
+ ],
+ [
+  "Variation Engine 2.0",
+  "Variation Engine 2.0",
+  "Motor de variante 2.0"
+ ],
+ [
+  "Struttura, scena e tipografia sono controlli distinti. Il cambio struttura ricompone gli slot; puoi annullarlo.",
+  "Layout, scene and typography have separate controls. Changing the layout rearranges the slots; you can undo it.",
+  "Compoziția, scena și tipografia au controale separate. Schimbarea compoziției rearanjează zonele de conținut; poți anula modificarea."
+ ],
+ [
+  "Struttura della variante",
+  "Variant layout",
+  "Compoziția variantei"
+ ],
+ [
+  "Scegli una struttura…",
+  "Choose a layout…",
+  "Alege o compoziție…"
+ ],
+ [
+  "Scena",
+  "Scene",
+  "Scenă"
+ ],
+ [
+  "Fondale del brand",
+  "Brand backdrop",
+  "Fundalul brandului"
+ ],
+ [
+  "Direzione tipografica",
+  "Typographic direction",
+  "Direcție tipografică"
+ ],
+ [
+  "Titolo di impatto",
+  "Impactful headline",
+  "Titlu cu impact"
+ ],
+ [
+  "Centrata",
+  "Centered",
+  "Centrată"
+ ],
+ [
+  "Verticale",
+  "Vertical",
+  "Verticală"
+ ],
+ [
+  "Modifiche per famiglia",
+  "Edit by family",
+  "Modificări pe familii de elemente"
+ ],
+ [
+  "Trattamento di tutte le card",
+  "Style for all cards",
+  "Stilul tuturor cardurilor"
+ ],
+ [
+  "Glass",
+  "Glass",
+  "Sticlă"
+ ],
+ [
+  "Raggio di tutte le card",
+  "Corner radius for all cards",
+  "Raza colțurilor tuturor cardurilor"
+ ],
+ [
+  "Spaziatura interna",
+  "Padding",
+  "Spațiere interioară"
+ ],
+ [
+  "Ombre globali",
+  "Global shadows",
+  "Umbre globale"
+ ],
+ [
+  "Salva come stile aziendale",
+  "Save as company style",
+  "Salvează ca stil al companiei"
+ ],
+ [
+  "Design Guardian",
+  "Design Guardian",
+  "Design Guardian"
+ ],
+ [
+  "Controlli e consigli sul documento attuale. Le scelte creative restano libere.",
+  "Checks and suggestions for the current document. Creative choices remain yours.",
+  "Verificări și recomandări pentru documentul actual. Alegerile creative îți aparțin."
+ ],
+ [
+  "Fonte o evidenza dei dati",
+  "Data source or supporting evidence",
+  "Sursa datelor sau dovezi justificative"
+ ],
+ [
+  "Validità dell’offerta",
+  "Offer validity",
+  "Valabilitatea ofertei"
+ ],
+ [
+  "Autorizzazione testimonianza",
+  "Testimonial consent",
+  "Acord pentru mărturie"
+ ],
+ [
+  "Sposta vista",
+  "Pan view",
+  "Deplasează vizualizarea"
+ ],
+ [
+  "Immagini e asset",
+  "Images and assets",
+  "Imagini și resurse"
+ ],
+ [
+  "Aggiungi rettangolo",
+  "Add rectangle",
+  "Adaugă un dreptunghi"
+ ],
+ [
+  "Aggiungi ellisse",
+  "Add ellipse",
+  "Adaugă o elipsă"
+ ],
+ [
+  "Apri livelli",
+  "Open layers",
+  "Deschide straturile"
+ ],
+ [
+  "Scontorna prodotto",
+  "Cut out product",
+  "Decupează produsul"
+ ],
+ [
+  "Proprietà",
+  "Properties",
+  "Proprietăți"
+ ],
+ [
+  "Asset",
+  "Assets",
+  "Resurse"
+ ],
+ [
+  "Varianti",
+  "Variants",
+  "Variante"
+ ],
+ [
+  "Scala X",
+  "Scale X",
+  "Scalare X"
+ ],
+ [
+  "Scala Y",
+  "Scale Y",
+  "Scalare Y"
+ ],
+ [
+  "Allinea a sinistra",
+  "Align left",
+  "Aliniază la stânga"
+ ],
+ [
+  "Centra orizzontalmente",
+  "Center horizontally",
+  "Centrează orizontal"
+ ],
+ [
+  "Allinea a destra",
+  "Align right",
+  "Aliniază la dreapta"
+ ],
+ [
+  "Allinea in alto",
+  "Align top",
+  "Aliniază sus"
+ ],
+ [
+  "Centra verticalmente",
+  "Center vertically",
+  "Centrează vertical"
+ ],
+ [
+  "Allinea in basso",
+  "Align bottom",
+  "Aliniază jos"
+ ],
+ [
+  "Distribuisci orizzontalmente",
+  "Distribute horizontally",
+  "Distribuie orizontal"
+ ],
+ [
+  "Distribuisci verticalmente",
+  "Distribute vertically",
+  "Distribuie vertical"
+ ],
+ [
+  "Raggio angoli",
+  "Corner radius",
+  "Raza colțurilor"
+ ],
+ [
+  "Sfocatura ombra",
+  "Shadow blur",
+  "Estomparea umbrei"
+ ],
+ [
+  "Bold Commercial",
+  "Bold Commercial",
+  "Comercial cu impact"
+ ],
+ [
+  "Luxury Editorial",
+  "Luxury Editorial",
+  "Editorial de lux"
+ ],
+ [
+  "Neon / Futuristic",
+  "Neon / Futuristic",
+  "Neon / Futurist"
+ ],
+ [
+  "Minimal / Elegant",
+  "Minimal / Elegant",
+  "Minimalist / Elegant"
+ ],
+ [
+  "Magazine Display",
+  "Magazine Display",
+  "Titlu de revistă"
+ ],
+ [
+  "Corsivo",
+  "Italic",
+  "Cursiv"
+ ],
+ [
+  "Sottolineato",
+  "Underline",
+  "Subliniat"
+ ],
+ [
+  "Barrato",
+  "Strikethrough",
+  "Tăiat"
+ ],
+ [
+  "Forma",
+  "Shape",
+  "Formă"
+ ],
+ [
+  "Scrivi il tuo messaggio",
+  "Write your message",
+  "Scrie mesajul tău"
+ ],
+ [
+  "REFLAXEL / PRO EDITOR",
+  "REFLAXEL / PRO EDITOR",
+  "REFLAXEL / PRO EDITOR"
+ ],
+ [
+  "Salvato",
+  "Saved",
+  "Salvat"
+ ],
+ [
+  "Pannelli",
+  "Panels",
+  "Panouri"
+ ],
+ [
+  "Pack per settore",
+  "Industry packs",
+  "Pachete pe domenii"
+ ],
+ [
+  "Trend e ispirazioni",
+  "Trends and inspiration",
+  "Tendințe și inspirație"
+ ],
+ [
+  "Un font del brand non è leggibile. Controlla il Business DNA.",
+  "A brand font could not be loaded. Check the Business DNA.",
+  "Un font al brandului nu poate fi încărcat. Verifică Business DNA."
+ ],
+ [
+  "Quick Design",
+  "Quick Design",
+  "Quick Design"
+ ],
+ [
+  "Pro Editor",
+  "Pro Editor",
+  "Pro Editor"
+ ],
+ [
+  "Un progetto, due modi di lavorare.",
+  "One project, two ways to work.",
+  "Un proiect, două moduri de lucru."
+ ],
+ [
+  "Preparo il Pro Editor…",
+  "Preparing the Pro Editor…",
+  "Pregătesc Pro Editor…"
+ ],
+ [
+  "Protagonista",
+  "Hero",
+  "Element principal"
+ ],
+ [
+  "Divisa",
+  "Split",
+  "Împărțită"
+ ],
+ [
+  "Prima / dopo",
+  "Before / after",
+  "Înainte / după"
+ ],
+ [
+  "Griglia",
+  "Grid",
+  "Grilă"
+ ],
+ [
+  "Collage",
+  "Collage",
+  "Colaj"
+ ],
+ [
+  "Scheda tecnica",
+  "Specification sheet",
+  "Fișă tehnică"
+ ],
+ [
+  "Sequenza",
+  "Timeline",
+  "Cronologie"
+ ],
+ [
+  "Confronto",
+  "Comparison",
+  "Comparație"
+ ],
+ [
+  "Dato in evidenza",
+  "Featured statistic",
+  "Statistică evidențiată"
+ ],
+ [
+  "Trend",
+  "Trend",
+  "Tendință"
+ ],
+ [
+  "Raccolta",
+  "Collection",
+  "Colecție"
+ ],
+ [
+  "Metodo",
+  "Workflow",
+  "Metodă"
+ ],
+ [
+  "Sinistra",
+  "Left",
+  "Stânga"
+ ],
+ [
+  "Centro",
+  "Center",
+  "Centru"
+ ],
+ [
+  "Destra",
+  "Right",
+  "Dreapta"
+ ],
+ [
+  "Giustificato",
+  "Justified",
+  "Justificat"
+ ],
+ [
+  "Testimonianza",
+  "Testimonial",
+  "Mărturie"
+ ],
+ [
+  "Allinea alla tavola",
+  "Align to artboard",
+  "Aliniază la planșa de lucru"
+ ],
+ [
+  "Stile ispirazioni",
+  "Inspiration style",
+  "Stil de inspirație"
+ ],
+ [
+  "Tutti gli stili",
+  "All styles",
+  "Toate stilurile"
+ ],
+ [
   "Il cliente",
   "The customer",
   "Clientul"
@@ -21128,5 +22918,2040 @@
   "Tocca una schermata per ingrandirla.",
   "Tap a screenshot to enlarge it.",
   "Atinge o captură pentru a o mări."
+ ],
+ [
+  "Voglio provarlo nel mio locale",
+  "I want to try it in my restaurant",
+  "Vreau să îl încerc în localul meu"
+ ],
+ [
+  "UN PIANO PER IL TUO LOCALE",
+  "A PLAN FOR YOUR RESTAURANT",
+  "UN PLAN PENTRU LOCALUL TĂU"
+ ],
+ [
+  "Parti dall’asporto.",
+  "Start with takeaway.",
+  "Începe cu comenzile la pachet."
+ ],
+ [
+  "La sala è il prossimo passo.",
+  "Dine-in is the next step.",
+  "Comenzile la masă sunt următorul pas."
+ ],
+ [
+  "Due proposte, una differenza chiara: ordini da portare via, oppure anche al tavolo quando il servizio sarà disponibile.",
+  "Two plans, one clear difference: takeaway orders, or table orders too when the service becomes available.",
+  "Două planuri, o diferență clară: comenzi la pachet sau și la masă, când serviciul va fi disponibil."
+ ],
+ [
+  "Asporto",
+  "Takeaway",
+  "La pachet"
+ ],
+ [
+  "Asporto + sala",
+  "Takeaway + dine-in",
+  "La pachet + la masă"
+ ],
+ [
+  "Ricevi ordini d’asporto dal sito del tuo locale.",
+  "Receive takeaway orders through your restaurant’s website.",
+  "Primești comenzi la pachet prin site-ul localului tău."
+ ],
+ [
+  "Tutto Lil Bites, più gli ordini al tavolo in arrivo.",
+  "Everything in Lil Bites, plus table ordering coming soon.",
+  "Tot ce include Lil Bites, plus comenzi la masă în curând."
+ ],
+ [
+  "di attivazione una tantum",
+  "one-time setup fee",
+  "taxă unică de activare"
+ ],
+ [
+  "Sito con il nome e il menù del locale",
+  "Website with your restaurant’s name and menu",
+  "Site cu numele și meniul localului"
+ ],
+ [
+  "Ordini d’asporto e orari di ritiro",
+  "Takeaway orders and pickup times",
+  "Comenzi la pachet și ore de ridicare"
+ ],
+ [
+  "Comande in cucina e stato dell’ordine",
+  "Kitchen tickets and order status",
+  "Comenzi în bucătărie și starea comenzii"
+ ],
+ [
+  "Gestione di prodotti, prezzi e disponibilità",
+  "Manage products, prices and availability",
+  "Gestionarea produselor, prețurilor și disponibilității"
+ ],
+ [
+  "Tutto quello che include Lil Bites",
+  "Everything included in Lil Bites",
+  "Tot ce include Lil Bites"
+ ],
+ [
+  "Ordini al tavolo",
+  "Table ordering",
+  "Comenzi la masă"
+ ],
+ [
+  "Menù dal QR del tavolo",
+  "Menu via the table’s QR code",
+  "Meniu prin codul QR de la masă"
+ ],
+ [
+  "Il servizio al tavolo non è ancora disponibile. La demo attuale mostra l’asporto.",
+  "Table ordering is not available yet. The current demo shows takeaway.",
+  "Comenzile la masă nu sunt încă disponibile. Demo-ul actual prezintă comenzile la pachet."
+ ],
+ [
+  "Voglio provare Lil Bites",
+  "I want to try Lil Bites",
+  "Vreau să încerc Lil Bites"
+ ],
+ [
+  "Mi interessa ReBites",
+  "I’m interested in ReBites",
+  "Mă interesează ReBites"
+ ],
+ [
+  "PORTA REBITES NEL TUO LOCALE",
+  "BRING REBITES TO YOUR RESTAURANT",
+  "ADU REBITES ÎN LOCALUL TĂU"
+ ],
+ [
+  "Facciamolo sul tuo menù.",
+  "Let’s try it with your menu.",
+  "Hai să îl încercăm cu meniul tău."
+ ],
+ [
+  "Dicci chi sei e dove lavori. Ti contattiamo per preparare una prova adatta al tuo locale.",
+  "Tell us who you are and where you work. We’ll contact you to arrange a trial suited to your restaurant.",
+  "Spune-ne cine ești și unde lucrezi. Te contactăm pentru a pregăti o probă potrivită localului tău."
+ ],
+ [
+  "Partiamo dagli ordini d’asporto. Gli ordini al tavolo sono in arrivo.",
+  "We’ll start with takeaway orders. Table ordering is coming soon.",
+  "Începem cu comenzile la pachet. Comenzile la masă sunt în pregătire."
+ ],
+ [
+  "È una richiesta di contatto, senza acquisto né addebiti.",
+  "This is a contact request. No purchase or charge.",
+  "Este o cerere de contact, fără achiziție sau plată."
+ ],
+ [
+  "Richiesta inviata.",
+  "Request sent.",
+  "Cerere trimisă."
+ ],
+ [
+  "Richiesta salvata in anteprima.",
+  "Request saved in the preview.",
+  "Cerere salvată în previzualizare."
+ ],
+ [
+  "Ti contattiamo per parlare del tuo locale.",
+  "We’ll contact you to talk about your restaurant.",
+  "Te vom contacta pentru a discuta despre localul tău."
+ ],
+ [
+  "Nessun messaggio inviato: questa richiesta è salvata soltanto su questo dispositivo.",
+  "No message was sent: this request is saved on this device only.",
+  "Niciun mesaj nu a fost trimis: cererea este salvată doar pe acest dispozitiv."
+ ],
+ [
+  "Anteprima locale: la richiesta non viene inviata online.",
+  "Local preview: the request will not be sent online.",
+  "Previzualizare locală: cererea nu este trimisă online."
+ ],
+ [
+  "Quale piano ti interessa?",
+  "Which plan interests you?",
+  "Ce plan te interesează?"
+ ],
+ [
+  "Sala in arrivo",
+  "Dine-in coming soon",
+  "La masă în curând"
+ ],
+ [
+  "Da decidere",
+  "To be decided",
+  "De decis"
+ ],
+ [
+  "Nome del locale",
+  "Restaurant name",
+  "Numele localului"
+ ],
+ [
+  "Il tuo nome",
+  "Your name",
+  "Numele tău"
+ ],
+ [
+  "Telefono (facoltativo)",
+  "Phone (optional)",
+  "Telefon (opțional)"
+ ],
+ [
+  "Aggiungi una nota (facoltativo)",
+  "Add a note (optional)",
+  "Adaugă o notă (opțional)"
+ ],
+ [
+  "Ho letto l’informativa privacy e acconsento a essere ricontattato per questa richiesta.",
+  "I have read the privacy policy and agree to be contacted about this request.",
+  "Am citit politica de confidențialitate și sunt de acord să fiu contactat pentru această cerere."
+ ],
+ [
+  "Leggi la privacy",
+  "Read the privacy policy",
+  "Citește politica de confidențialitate"
+ ],
+ [
+  "Invio in corso…",
+  "Sending…",
+  "Se trimite…"
+ ],
+ [
+  "Invio non riuscito. Riprova tra poco.",
+  "Could not send. Please try again shortly.",
+  "Trimiterea nu a reușit. Încearcă din nou în curând."
+ ],
+ [
+  "IMMAGINE / RIMOZIONE SFONDO",
+  "IMAGE / BACKGROUND REMOVAL",
+  "IMAGINE / ELIMINAREA FUNDALULUI"
+ ],
+ [
+  "Il prodotto, al centro.",
+  "The product, center stage.",
+  "Produsul, în prim-plan."
+ ],
+ [
+  "Seleziona il soggetto",
+  "Select the subject",
+  "Selectează subiectul"
+ ],
+ [
+  "Rifinisci i bordi",
+  "Refine the edges",
+  "Rafinează marginile"
+ ],
+ [
+  "Applica al progetto",
+  "Apply to project",
+  "Aplică în proiect"
+ ],
+ [
+  "Riduci zoom scontorno",
+  "Zoom out of cutout",
+  "Micșorează decupajul"
+ ],
+ [
+  "Zoom scontorno",
+  "Cutout zoom",
+  "Zoom decupaj"
+ ],
+ [
+  "Aumenta zoom scontorno",
+  "Zoom in on cutout",
+  "Mărește decupajul"
+ ],
+ [
+  "Sposta vista scontorno",
+  "Pan cutout view",
+  "Deplasează vizualizarea decupajului"
+ ],
+ [
+  "Elaboro la selezione…",
+  "Processing the selection…",
+  "Procesez selecția…"
+ ],
+ [
+  "Selezione pronta da rifinire",
+  "Selection ready to refine",
+  "Selecția este pregătită pentru rafinare"
+ ],
+ [
+  "Clicca sul prodotto per iniziare",
+  "Click the product to start",
+  "Fă clic pe produs pentru a începe"
+ ],
+ [
+  "Un clic sul prodotto",
+  "One click on the product",
+  "Un clic pe produs"
+ ],
+ [
+  "Per fondali uniformi",
+  "For uniform backgrounds",
+  "Pentru fundaluri uniforme"
+ ],
+ [
+  "Racchiudi il soggetto",
+  "Frame the subject",
+  "Încadrează subiectul"
+ ],
+ [
+  "Rifinisci",
+  "Refine",
+  "Rafinează"
+ ],
+ [
+  "Clicca su una parte visibile del prodotto da tenere.",
+  "Click a visible part of the product you want to keep.",
+  "Fă clic pe o parte vizibilă a produsului pe care vrei să îl păstrezi."
+ ],
+ [
+  "Clicca sul colore di sfondo. Usa la tolleranza per ampliare la selezione.",
+  "Click the background color. Use tolerance to expand the selection.",
+  "Fă clic pe culoarea fundalului. Folosește toleranța pentru a extinde selecția."
+ ],
+ [
+  "Trascina un rettangolo attorno al prodotto, poi scegli Estrai dal rettangolo.",
+  "Drag a rectangle around the product, then choose Extract from rectangle.",
+  "Trasează un dreptunghi în jurul produsului, apoi alege Extrage din dreptunghi."
+ ],
+ [
+  "Dipingi in verde le parti da recuperare. Migliora dai pennelli aggiorna il contorno.",
+  "Paint the areas to restore in green. Use Refine from brush strokes to update the outline.",
+  "Pictează cu verde zonele de recuperat. Opțiunea Îmbunătățește după tușe actualizează conturul."
+ ],
+ [
+  "Dipingi in rosso le parti da eliminare. Usa lo zoom per lavorare sui bordi.",
+  "Paint the areas to remove in red. Zoom in to work on the edges.",
+  "Pictează cu roșu zonele de eliminat. Folosește zoomul pentru a lucra la margini."
+ ],
+ [
+  "Finitura dei bordi",
+  "Edge finishing",
+  "Finisarea marginilor"
+ ],
+ [
+  "L’originale è conservato. Puoi recuperare le aree eliminate anche riaprendo lo scontorno.",
+  "The original is preserved. You can restore removed areas even after reopening the cutout tool.",
+  "Originalul este păstrat. Poți recupera zonele eliminate chiar și după redeschiderea instrumentului de decupare."
+ ],
+ [
+  "Rivedi i contenuti",
+  "Review content",
+  "Revizuiește conținutul"
+ ],
+ [
+  "Completa l’identità",
+  "Complete the identity",
+  "Completează identitatea"
+ ],
+ [
+  "Scegli una composizione",
+  "Choose a layout",
+  "Alege o compoziție"
+ ],
+ [
+  "clienti nel tuo studio",
+  "clients in your studio",
+  "clienți în studioul tău"
+ ],
+ [
+  "contenuti da rivedere",
+  "items to review",
+  "materiale de revizuit"
+ ],
+ [
+  "progetti creati",
+  "projects created",
+  "proiecte create"
+ ],
+ [
+  "Cerca cliente nello studio",
+  "Search studio clients",
+  "Caută clienți în studio"
+ ],
+ [
+  "Trova il tuo cliente…",
+  "Find your client…",
+  "Găsește clientul…"
+ ],
+ [
+  "Prodotti e foto",
+  "Products and photos",
+  "Produse și fotografii"
+ ],
+ [
+  "Workspace cliente",
+  "Client workspace",
+  "Spațiul de lucru al clientului"
+ ],
+ [
+  "Completa il Brand Kit e carica il materiale del cliente.",
+  "Complete the Brand Kit and upload the client’s materials.",
+  "Completează kitul de brand și încarcă materialele clientului."
+ ],
+ [
+  "PROSSIMO PASSO",
+  "NEXT STEP",
+  "PASUL URMĂTOR"
+ ],
+ [
+  "Nessun cliente con questi filtri.",
+  "No clients match these filters.",
+  "Niciun client nu corespunde acestor filtre."
+ ],
+ [
+  "Ritaglia e inquadra",
+  "Crop and frame",
+  "Decupează și încadrează"
+ ],
+ [
+  "IMMAGINE / MODIFICA NON DISTRUTTIVA",
+  "IMAGE / NON-DESTRUCTIVE EDITING",
+  "IMAGINE / EDITARE NEDESTRUCTIVĂ"
+ ],
+ [
+  "Area di ritaglio",
+  "Crop area",
+  "Zona de decupare"
+ ],
+ [
+  "Scegli l’inquadratura",
+  "Choose the framing",
+  "Alege încadrarea"
+ ],
+ [
+  "Trascina il rettangolo e gli angoli. La fotografia originale resta intatta.",
+  "Drag the rectangle and its corners. The original photo stays intact.",
+  "Trage dreptunghiul și colțurile sale. Fotografia originală rămâne intactă."
+ ],
+ [
+  "Adatta la cornice al ritaglio",
+  "Fit frame to crop",
+  "Adaptează cadrul la decupaj"
+ ],
+ [
+  "Applica ritaglio",
+  "Apply crop",
+  "Aplică decuparea"
+ ],
+ [
+  "Esporta la tua creazione",
+  "Export your design",
+  "Exportă creația ta"
+ ],
+ [
+  "Dimensioni effettive del file",
+  "Actual file dimensions",
+  "Dimensiunile efective ale fișierului"
+ ],
+ [
+  "Risoluzione esportazione",
+  "Export resolution",
+  "Rezoluția exportului"
+ ],
+ [
+  "Alta risoluzione",
+  "High resolution",
+  "Rezoluție înaltă"
+ ],
+ [
+  "Massima risoluzione",
+  "Maximum resolution",
+  "Rezoluție maximă"
+ ],
+ [
+  "Qualità JPG",
+  "JPG quality",
+  "Calitate JPG"
+ ],
+ [
+  "Font, ritagli, maschere e trasformazioni vengono conservati. Le fotografie mantengono il dettaglio disponibile nell’originale.",
+  "Fonts, crops, masks and transformations are preserved. Photos retain the detail available in the original.",
+  "Fonturile, decupajele, măștile și transformările sunt păstrate. Fotografiile păstrează detaliul disponibil în original."
+ ],
+ [
+  "Un’idea, più formati",
+  "One idea, multiple formats",
+  "O idee, mai multe formate"
+ ],
+ [
+  "FORMATO / VARIANTI",
+  "FORMAT / VARIANTS",
+  "FORMAT / VARIANTE"
+ ],
+ [
+  "Scegli il formato",
+  "Choose the format",
+  "Alege formatul"
+ ],
+ [
+  "Adattamento del layout",
+  "Layout adaptation",
+  "Adaptarea compoziției"
+ ],
+ [
+  "Mantieni proporzioni e posizioni",
+  "Keep proportions and positions",
+  "Păstrează proporțiile și pozițiile"
+ ],
+ [
+  "Ricomponi la struttura",
+  "Rebuild the layout",
+  "Recompune structura"
+ ],
+ [
+  "Crea una variante e conserva l’originale",
+  "Create a variant and keep the original",
+  "Creează o variantă și păstrează originalul"
+ ],
+ [
+  "Crea variante",
+  "Create variant",
+  "Creează o variantă"
+ ],
+ [
+  "Applica formato",
+  "Apply format",
+  "Aplică formatul"
+ ],
+ [
+  "Prepara la consegna",
+  "Prepare delivery",
+  "Pregătește livrarea"
+ ],
+ [
+  "4 · Revisione e consegna",
+  "4 · Review and delivery",
+  "4 · Revizuire și livrare"
+ ],
+ [
+  "Grafica e testo, insieme.",
+  "Design and copy, together.",
+  "Grafică și text, împreună."
+ ],
+ [
+  "Caption del progetto",
+  "Project caption",
+  "Textul postării din proiect"
+ ],
+ [
+  "Scrivi il testo che accompagnerà la pubblicazione…",
+  "Write the text to accompany your post…",
+  "Scrie textul care va însoți postarea…"
+ ],
+ [
+  "Da completare prima della consegna",
+  "To complete before delivery",
+  "De completat înainte de livrare"
+ ],
+ [
+  "Rivedi i controlli del design",
+  "Review design checks",
+  "Revizuiește verificările designului"
+ ],
+ [
+  "Apri revisione e consegna",
+  "Open review and delivery",
+  "Deschide revizuirea și livrarea"
+ ],
+ [
+  "Registra il riscontro del cliente e prepara il pacchetto ZIP dalla schermata successiva.",
+  "Record the client’s feedback and prepare the ZIP package on the next screen.",
+  "Înregistrează feedbackul clientului și pregătește pachetul ZIP în ecranul următor."
+ ],
+ [
+  "Cronologia della sessione",
+  "Session history",
+  "Istoricul sesiunii"
+ ],
+ [
+  "Ripristina un passaggio di questa sessione. Il ripristino può essere annullato.",
+  "Restore a step from this session. You can undo the restoration.",
+  "Restabilește un pas din această sesiune. Restabilirea poate fi anulată."
+ ],
+ [
+  "Le modifiche appariranno qui mentre lavori.",
+  "Changes will appear here as you work.",
+  "Modificările vor apărea aici pe măsură ce lucrezi."
+ ],
+ [
+  "Scorciatoie e aiuto",
+  "Shortcuts and help",
+  "Scurtături și ajutor"
+ ],
+ [
+  "Aiuto",
+  "Help",
+  "Ajutor"
+ ],
+ [
+  "Cambia formato",
+  "Change format",
+  "Schimbă formatul"
+ ],
+ [
+  "Seleziona o aggiungi un elemento",
+  "Select or add an object",
+  "Selectează sau adaugă un obiect"
+ ],
+ [
+  "Ritaglia",
+  "Crop",
+  "Decupează"
+ ],
+ [
+  "IL TUO SPAZIO CREATIVO",
+  "YOUR CREATIVE SPACE",
+  "SPAȚIUL TĂU CREATIV"
+ ],
+ [
+  "Da qui, prende forma.",
+  "This is where it takes shape.",
+  "De aici prinde contur."
+ ],
+ [
+  "Aggiungi un titolo, scegli una foto o trascina qui i materiali del cliente.",
+  "Add a headline, choose a photo or drag the client’s materials here.",
+  "Adaugă un titlu, alege o fotografie sau trage aici materialele clientului."
+ ],
+ [
+  "Inizia dal testo",
+  "Start with text",
+  "Începe cu textul"
+ ],
+ [
+  "Scegli un’immagine",
+  "Choose an image",
+  "Alege o imagine"
+ ],
+ [
+  "Preparo le immagini…",
+  "Preparing the images…",
+  "Pregătesc imaginile…"
+ ],
+ [
+  "Rilascia le immagini sulla tavola",
+  "Drop images onto the artboard",
+  "Plasează imaginile pe planșa de lucru"
+ ],
+ [
+  "Verranno salvate nella libreria di questo cliente.",
+  "They will be saved in this client’s library.",
+  "Vor fi salvate în biblioteca acestui client."
+ ],
+ [
+  "Torna alla tavola",
+  "Back to artboard",
+  "Înapoi la planșa de lucru"
+ ],
+ [
+  "DOCUMENTO / BRIEF",
+  "DOCUMENT / BRIEF",
+  "DOCUMENT / BRIEF"
+ ],
+ [
+  "Brief e indicazioni",
+  "Brief and instructions",
+  "Brief și indicații"
+ ],
+ [
+  "Crea un altro formato",
+  "Create another format",
+  "Creează un alt format"
+ ],
+ [
+  "Posizione e dimensioni",
+  "Position and size",
+  "Poziție și dimensiuni"
+ ],
+ [
+  "Rifletti orizzontalmente",
+  "Flip horizontally",
+  "Răstoarnă orizontal"
+ ],
+ [
+  "Rifletti verticalmente",
+  "Flip vertically",
+  "Răstoarnă vertical"
+ ],
+ [
+  "Ruota di 90°",
+  "Rotate 90°",
+  "Rotește cu 90°"
+ ],
+ [
+  "Maschera immagine",
+  "Image mask",
+  "Masca imaginii"
+ ],
+ [
+  "Rettangolare",
+  "Rectangular",
+  "Dreptunghiulară"
+ ],
+ [
+  "Circolare / ellittica",
+  "Circular / elliptical",
+  "Circulară / eliptică"
+ ],
+ [
+  "Ripristina ritaglio",
+  "Reset crop",
+  "Resetează decuparea"
+ ],
+ [
+  "Cerca livelli",
+  "Search layers",
+  "Caută straturi"
+ ],
+ [
+  "Cerca un livello…",
+  "Find a layer…",
+  "Găsește un strat…"
+ ],
+ [
+  "MATERIALI / BRAND",
+  "MATERIALS / BRAND",
+  "MATERIALE / BRAND"
+ ],
+ [
+  "Cerca per nome o tag…",
+  "Search by name or tag…",
+  "Caută după nume sau etichetă…"
+ ],
+ [
+  "Inserisci logo del brand",
+  "Insert brand logo",
+  "Inserează sigla brandului"
+ ],
+ [
+  "Materiale del cliente",
+  "Client material",
+  "Material al clientului"
+ ],
+ [
+  "Diritti da verificare",
+  "Rights to verify",
+  "Drepturi de verificat"
+ ],
+ [
+  "Aggiungi i tuoi materiali",
+  "Add your materials",
+  "Adaugă materialele tale"
+ ],
+ [
+  "JPG, PNG e WebP · trascinali anche sul canvas",
+  "JPG, PNG and WebP · you can also drag them onto the canvas",
+  "JPG, PNG și WebP · le poți trage și pe planșă"
+ ],
+ [
+  "ELEMENTI / COMPOSIZIONE",
+  "ELEMENTS / COMPOSITION",
+  "ELEMENTE / COMPOZIȚIE"
+ ],
+ [
+  "Forme, spazio, carattere.",
+  "Shapes, space, character.",
+  "Forme, spațiu, caracter."
+ ],
+ [
+  "Elementi vettoriali modificabili. Colori, dimensioni, ombre e contorni restano liberi.",
+  "Editable vector elements. Freely adjust colors, sizes, shadows and strokes.",
+  "Elemente vectoriale editabile. Ajustează liber culorile, dimensiunile, umbrele și contururile."
+ ],
+ [
+  "Palette del cliente",
+  "Client palette",
+  "Paleta clientului"
+ ],
+ [
+  "Applica colore",
+  "Apply color",
+  "Aplică culoarea"
+ ],
+ [
+  "Aggiungi un titolo",
+  "Add a headline",
+  "Adaugă un titlu"
+ ],
+ [
+  "Font e Text Styles nel pannello Proprietà",
+  "Fonts and text styles in the Properties panel",
+  "Fonturi și stiluri de text în panoul Proprietăți"
+ ],
+ [
+  "Crea una variante indipendente",
+  "Create an independent variant",
+  "Creează o variantă independentă"
+ ],
+ [
+  "Azioni selezione",
+  "Selection actions",
+  "Acțiuni pentru selecție"
+ ],
+ [
+  "Più veloce, con la tastiera.",
+  "Work faster with the keyboard.",
+  "Lucrează mai rapid, cu tastatura."
+ ],
+ [
+  "SCORCIATOIE / EDITOR",
+  "SHORTCUTS / EDITOR",
+  "SCURTĂTURI / EDITOR"
+ ],
+ [
+  "Partiamo da una buona idea.",
+  "Let’s start with a good idea.",
+  "Să pornim de la o idee bună."
+ ],
+ [
+  "NUOVO PROGETTO",
+  "NEW PROJECT",
+  "PROIECT NOU"
+ ],
+ [
+  "Dai un nome al progetto.",
+  "Give your project a name.",
+  "Dă un nume proiectului."
+ ],
+ [
+  "Cliente attivo",
+  "Active client",
+  "Client activ"
+ ],
+ [
+  "Nome del progetto",
+  "Project name",
+  "Numele proiectului"
+ ],
+ [
+  "Es. Lancio prodotto",
+  "E.g. Product launch",
+  "Ex. Lansare de produs"
+ ],
+ [
+  "Dove verrà utilizzato?",
+  "Where will it be used?",
+  "Unde va fi folosit?"
+ ],
+ [
+  "Come vuoi iniziare?",
+  "How would you like to start?",
+  "Cum vrei să începi?"
+ ],
+ [
+  "Canvas libero",
+  "Blank canvas",
+  "Planșă goală"
+ ],
+ [
+  "Testi, immagini e forme. Ogni scelta è tua.",
+  "Text, images and shapes. Every choice is yours.",
+  "Text, imagini și forme. Fiecare alegere îți aparține."
+ ],
+ [
+  "Struttura per il tuo settore",
+  "Layout for your industry",
+  "Compoziție pentru sectorul tău"
+ ],
+ [
+  "Una composizione pronta da personalizzare.",
+  "A layout ready to customize.",
+  "O compoziție pregătită pentru personalizare."
+ ],
+ [
+  "Struttura iniziale",
+  "Starting layout",
+  "Compoziție inițială"
+ ],
+ [
+  "Il punto di partenza",
+  "The starting point",
+  "Punctul de plecare"
+ ],
+ [
+  "Obiettivo del contenuto",
+  "Content objective",
+  "Obiectivul conținutului"
+ ],
+ [
+  "Presenta un prodotto",
+  "Showcase a product",
+  "Prezintă un produs"
+ ],
+ [
+  "Comunica un’offerta",
+  "Promote an offer",
+  "Comunică o ofertă"
+ ],
+ [
+  "Annuncia una novità",
+  "Announce something new",
+  "Anunță o noutate"
+ ],
+ [
+  "Racconta una testimonianza",
+  "Share a testimonial",
+  "Prezintă o mărturie"
+ ],
+ [
+  "Fotografia iniziale",
+  "Starting photo",
+  "Fotografie inițială"
+ ],
+ [
+  "La aggiungo dopo",
+  "I’ll add it later",
+  "O adaug mai târziu"
+ ],
+ [
+  "Messaggio principale, pubblico, dettagli da ricordare…",
+  "Main message, audience, details to remember…",
+  "Mesaj principal, public, detalii de reținut…"
+ ],
+ [
+  "Il progetto resta nel workspace di questo cliente. Potrai creare altri formati senza perdere l’originale.",
+  "The project stays in this client’s workspace. You can create other formats without losing the original.",
+  "Proiectul rămâne în spațiul de lucru al acestui client. Poți crea alte formate fără să pierzi originalul."
+ ],
+ [
+  "Crea e apri nell’editor",
+  "Create and open in editor",
+  "Creează și deschide în editor"
+ ],
+ [
+  "Panoramica cliente",
+  "Client overview",
+  "Prezentarea clientului"
+ ],
+ [
+  "Crea progetto",
+  "Create project",
+  "Creează un proiect"
+ ],
+ [
+  "variante",
+  "variant",
+  "variantă"
+ ],
+ [
+  "IL TUO CLIENTE / IL TUO SPAZIO",
+  "YOUR CLIENT / YOUR SPACE",
+  "CLIENTUL TĂU / SPAȚIUL TĂU"
+ ],
+ [
+  "Un’identità chiara, materiali ordinati e spazio per creare.",
+  "A clear identity, organized materials and room to create.",
+  "O identitate clară, materiale organizate și spațiu pentru creație."
+ ],
+ [
+  "Crea un progetto",
+  "Create a project",
+  "Creează un proiect"
+ ],
+ [
+  "Workspace creativo",
+  "Creative workspace",
+  "Spațiu de lucru creativ"
+ ],
+ [
+  "Apri Business DNA",
+  "Open Business DNA",
+  "Deschide Business DNA"
+ ],
+ [
+  "Materiali del cliente",
+  "Client materials",
+  "Materialele clientului"
+ ],
+ [
+  "Contenuti pronti da consegnare",
+  "Content ready for delivery",
+  "Materiale gata de livrare"
+ ],
+ [
+  "Ci sono contenuti in attesa di un riscontro. Rivedili con il cliente e prepara i file finali.",
+  "Some content is awaiting feedback. Review it with the client and prepare the final files.",
+  "Există materiale care așteaptă feedback. Revizuiește-le cu clientul și pregătește fișierele finale."
+ ],
+ [
+  "Controlla i diritti dei materiali prima di preparare la consegna.",
+  "Check the material rights before preparing delivery.",
+  "Verifică drepturile asupra materialelor înainte de a pregăti livrarea."
+ ],
+ [
+  "Scegli il prossimo passo e continua il lavoro dal punto giusto.",
+  "Choose the next step and pick up where you need to.",
+  "Alege pasul următor și continuă lucrul din punctul potrivit."
+ ],
+ [
+  "Continua il lavoro",
+  "Continue working",
+  "Continuă lucrul"
+ ],
+ [
+  "LAVORI RECENTI",
+  "RECENT WORK",
+  "LUCRĂRI RECENTE"
+ ],
+ [
+  "Riprendi da qui.",
+  "Pick up here.",
+  "Continuă de aici."
+ ],
+ [
+  "Apri tutti i progetti",
+  "Open all projects",
+  "Deschide toate proiectele"
+ ],
+ [
+  "Il primo progetto è il prossimo passo.",
+  "Your first project is the next step.",
+  "Primul proiect este pasul următor."
+ ],
+ [
+  "Parti da un canvas libero oppure da una struttura pensata per il tuo settore.",
+  "Start with a blank canvas or a layout designed for your industry.",
+  "Pornește de la o planșă goală sau de la o compoziție concepută pentru sectorul tău."
+ ],
+ [
+  "Inizia a creare",
+  "Start creating",
+  "Începe să creezi"
+ ],
+ [
+  "Tutti i clienti",
+  "All clients",
+  "Toți clienții"
+ ],
+ [
+  "Materiali da preparare",
+  "Materials to prepare",
+  "Materiale de pregătit"
+ ],
+ [
+  "1. Brand Kit",
+  "1. Brand Kit",
+  "1. Kit de brand"
+ ],
+ [
+  "2. Materiali",
+  "2. Materials",
+  "2. Materiale"
+ ],
+ [
+  "3. Composizioni",
+  "3. Layouts",
+  "3. Compoziții"
+ ],
+ [
+  "4. Revisione e consegna",
+  "4. Review and delivery",
+  "4. Revizuire și livrare"
+ ],
+ [
+  "Business DNA",
+  "Business DNA",
+  "Business DNA"
+ ],
+ [
+  "Colori, font e personalità del cliente.",
+  "The client’s colors, fonts and personality.",
+  "Culorile, fonturile și personalitatea clientului."
+ ],
+ [
+  "Materiali",
+  "Materials",
+  "Materiale"
+ ],
+ [
+  "Foto, prodotti e licenze, nello stesso posto.",
+  "Photos, products and licenses, all in one place.",
+  "Fotografii, produse și licențe, în același loc."
+ ],
+ [
+  "Composizioni",
+  "Layouts",
+  "Compoziții"
+ ],
+ [
+  "Strutture originali per il tuo settore.",
+  "Original layouts for your industry.",
+  "Compoziții originale pentru sectorul tău."
+ ],
+ [
+  "Revisione e consegna",
+  "Review and delivery",
+  "Revizuire și livrare"
+ ],
+ [
+  "Grafiche, caption, riscontri e file finali.",
+  "Designs, captions, feedback and final files.",
+  "Grafică, texte de postare, feedback și fișiere finale."
+ ],
+ [
+  "Libero",
+  "Freeform",
+  "Liber"
+ ],
+ [
+  "Ritaglio X (%)",
+  "Crop X (%)",
+  "Decupare X (%)"
+ ],
+ [
+  "Ritaglio Y (%)",
+  "Crop Y (%)",
+  "Decupare Y (%)"
+ ],
+ [
+  "Larghezza ritaglio (%)",
+  "Crop width (%)",
+  "Lățimea decupajului (%)"
+ ],
+ [
+  "Altezza ritaglio (%)",
+  "Crop height (%)",
+  "Înălțimea decupajului (%)"
+ ],
+ [
+  "Forme e simboli",
+  "Shapes and symbols",
+  "Forme și simboluri"
+ ],
+ [
+  "Sposta",
+  "Pan",
+  "Deplasează"
+ ],
+ [
+  "Rettangolo",
+  "Rectangle",
+  "Dreptunghi"
+ ],
+ [
+  "Ellisse",
+  "Ellipse",
+  "Elipsă"
+ ],
+ [
+  "Forme",
+  "Shapes",
+  "Forme"
+ ],
+ [
+  "Scontorna",
+  "Cut out",
+  "Elimină fundalul"
+ ],
+ [
+  "Controlla",
+  "Check",
+  "Verifică"
+ ],
+ [
+  "Fondali",
+  "Backdrops",
+  "Fundaluri"
+ ],
+ [
+  "Triangolo",
+  "Triangle",
+  "Triunghi"
+ ],
+ [
+  "Stella",
+  "Star",
+  "Stea"
+ ],
+ [
+  "Linea",
+  "Line",
+  "Linie"
+ ],
+ [
+  "Porta in primo piano",
+  "Bring to front",
+  "Adu în prim-plan"
+ ],
+ [
+  "Porta in fondo",
+  "Send to back",
+  "Trimite în spate"
+ ],
+ [
+  "Rettangolo, ellisse, linea",
+  "Rectangle, ellipse, line",
+  "Dreptunghi, elipsă, linie"
+ ],
+ [
+  "Spazio",
+  "Space",
+  "Spațiu"
+ ],
+ [
+  "Sposta la vista temporaneamente",
+  "Temporarily pan the view",
+  "Deplasează temporar vizualizarea"
+ ],
+ [
+  "Sposta di 10 px",
+  "Move by 10 px",
+  "Deplasează cu 10 px"
+ ],
+ [
+  "Alt + trascina",
+  "Alt + drag",
+  "Alt + tragere"
+ ],
+ [
+  "Ignora lo snapping",
+  "Ignore snapping",
+  "Ignoră alinierea magnetică"
+ ],
+ [
+  "Cambio formato",
+  "Format change",
+  "Schimbare de format"
+ ],
+ [
+  "Aggiunta elementi",
+  "Objects added",
+  "Obiecte adăugate"
+ ],
+ [
+  "Eliminazione elementi",
+  "Objects deleted",
+  "Obiecte șterse"
+ ],
+ [
+  "Modifica testo",
+  "Text edit",
+  "Modificare de text"
+ ],
+ [
+  "Ritaglio immagine",
+  "Image crop",
+  "Decupare imagine"
+ ],
+ [
+  "Modifica progetto",
+  "Project edit",
+  "Modificare de proiect"
+ ],
+ [
+  "Contesto marketing non disponibile.",
+  "Marketing context unavailable.",
+  "Contextul de marketing nu este disponibil."
+ ],
+ [
+  " · scontornato",
+  " · background removed",
+  " · fără fundal"
+ ],
+ [
+  "PNG scontornato salvato e applicato. L’originale è conservato.",
+  "Cutout PNG saved and applied. The original is preserved.",
+  "PNG-ul fără fundal a fost salvat și aplicat. Originalul este păstrat."
+ ],
+ [
+  "Globale · ",
+  "Global · ",
+  "Global · "
+ ],
+ [
+  "Testo inserito nella caption.",
+  "Text added to the caption.",
+  "Text adăugat la descrierea postării."
+ ],
+ [
+  "Il software giusto, per il tuo lavoro.",
+  "The right software for your work.",
+  "Software-ul potrivit pentru munca ta."
+ ],
+ [
+  "VENDITE E MAGAZZINO",
+  "SALES & INVENTORY",
+  "VÂNZĂRI ȘI STOCURI"
+ ],
+ [
+  "Preventivi, clienti e prodotti. Tutto collegato.",
+  "Quotes, customers and products. All connected.",
+  "Oferte, clienți și produse. Totul conectat."
+ ],
+ [
+  "COMMESSE E PRODUZIONE",
+  "JOBS & PRODUCTION",
+  "COMENZI ȘI PRODUCȚIE"
+ ],
+ [
+  "Dalla commessa ai reparti, segui ogni fase.",
+  "Track every stage, from the job to the production floor.",
+  "Urmărește fiecare etapă, de la comandă la secțiile de producție."
+ ],
+ [
+  "MENÙ E ORDINI",
+  "MENU & ORDERS",
+  "MENIU ȘI COMENZI"
+ ],
+ [
+  "Il cliente ordina. La cucina si mette al lavoro.",
+  "The customer orders. The kitchen gets to work.",
+  "Clientul comandă. Bucătăria se pune pe treabă."
+ ],
+ [
+  "Il tuo spazio di lavoro",
+  "Your workspace",
+  "Spațiul tău de lucru"
+ ],
+ [
+  "Progetti e aggiornamenti con lo studio.",
+  "Your projects and updates from the studio.",
+  "Proiecte și noutăți de la studio."
+ ],
+ [
+  "Accedi a REBITES",
+  "Log in to REBITES",
+  "Intră în REBITES"
+ ],
+ [
+  "Entra nella gestione del tuo locale.",
+  "Open your restaurant management.",
+  "Intră în administrarea localului tău."
+ ],
+ [
+  "Workspace dello studio",
+  "Studio workspace",
+  "Spațiul de lucru al studioului"
+ ],
+ [
+  "Gestionale",
+  "Management",
+  "Gestiune"
+ ],
+ [
+  "Clienti, progetti e attività dello studio.",
+  "Clients, projects and studio operations.",
+  "Clienți, proiecte și activitățile studioului."
+ ],
+ [
+  "Grafiche, contenuti e consegne ai clienti.",
+  "Designs, content and client deliveries.",
+  "Grafică, conținut și livrări către clienți."
+ ],
+ [
+  "Campagne, materiali e piano marketing.",
+  "Campaigns, assets and marketing plans.",
+  "Campanii, materiale și planuri de marketing."
+ ],
+ [
+  "Include Lil Bites. Ordini al tavolo e menù dal QR del tavolo in arrivo, non ancora disponibili. Il servizio attuale copre l’asporto.",
+  "Includes Lil Bites. Table ordering and QR table menus are coming soon and are not yet available. The current service supports takeaway.",
+  "Include Lil Bites. Comenzile la masă și meniul prin QR-ul mesei sunt în pregătire și nu sunt încă disponibile. Serviciul actual acoperă comenzile la pachet."
+ ],
+ [
+  "Sito e menù del locale, ordini d’asporto e orari di ritiro, comande in cucina, gestione di prodotti, prezzi e disponibilità.",
+  "Restaurant website and menu, takeaway orders and pickup times, kitchen tickets, product, price and availability management.",
+  "Site-ul și meniul localului, comenzi la pachet și ore de ridicare, bonuri în bucătărie, gestionarea produselor, prețurilor și disponibilității."
+ ],
+ [
+  "Menù, asporto e comande. Tutto collegato.",
+  "Menu, takeaway and kitchen tickets. All connected.",
+  "Meniu, comenzi la pachet și bonuri de bucătărie. Totul conectat."
+ ],
+ [
+  "Accedi a un locale",
+  "Open a restaurant workspace",
+  "Intră în administrarea unui local"
+ ],
+ [
+  "Esplora REBITES sul sito",
+  "Explore REBITES on the website",
+  "Descoperă REBITES pe site"
+ ],
+ [
+  "Piani, proposte e accesso alla gestione del locale.",
+  "Plans, proposals and access to restaurant management.",
+  "Planuri, oferte și acces la administrarea localului."
+ ],
+ [
+  "Nuova proposta REBITES",
+  "New REBITES proposal",
+  "Ofertă REBITES nouă"
+ ],
+ [
+  "La proposta registra le condizioni concordate. L’attivazione del locale viene gestita separatamente.",
+  "The proposal records the agreed terms. Restaurant activation is handled separately.",
+  "Oferta înregistrează condițiile convenite. Activarea localului este gestionată separat."
+ ],
+ [
+  "Accedi al gestionale REBITES",
+  "Open REBITES management",
+  "Deschide gestiunea REBITES"
+ ],
+ [
+  "Gestionale studio",
+  "Studio management",
+  "Gestiunea studioului"
+ ],
+ [
+  "Accedi a REBITES per gestire il tuo locale.",
+  "Sign in to REBITES to manage your restaurant.",
+  "Intră în REBITES pentru a-ți administra localul."
+ ],
+ [
+  "Modifica anagrafica",
+  "Edit client details",
+  "Modifică datele clientului"
+ ],
+ [
+  "Preventivi aperti",
+  "Open quotes",
+  "Oferte în lucru"
+ ],
+ [
+  "Ultimo incasso",
+  "Latest receipt",
+  "Ultima încasare"
+ ],
+ [
+  "Sezioni della scheda cliente",
+  "Client record sections",
+  "Secțiunile fișei clientului"
+ ],
+ [
+  "Riepilogo",
+  "Overview",
+  "Rezumat"
+ ],
+ [
+  "Servizi e preventivi",
+  "Services and quotes",
+  "Servicii și oferte"
+ ],
+ [
+  "Account REBITES",
+  "REBITES account",
+  "Cont REBITES"
+ ],
+ [
+  "Account collegato",
+  "Account linked",
+  "Cont asociat"
+ ],
+ [
+  "Crea l’accesso del cliente",
+  "Create client access",
+  "Creează accesul clientului"
+ ],
+ [
+  "Crea l’account del cliente dalla sua scheda, poi consegnagli i dati per entrare su REBITES.",
+  "Create the client’s account from their record, then give them their REBITES sign-in details.",
+  "Creează contul clientului din fișa sa, apoi oferă-i datele de autentificare în REBITES."
+ ],
+ [
+  "Dati dell’account REBITES",
+  "REBITES account details",
+  "Datele contului REBITES"
+ ],
+ [
+  "Crea account REBITES",
+  "Create REBITES account",
+  "Creează un cont REBITES"
+ ],
+ [
+  "Prossime azioni",
+  "Next actions",
+  "Acțiuni următoare"
+ ],
+ [
+  "Scegli servizio, avvio e canone del cliente.",
+  "Choose the client’s service, setup fee and subscription fee.",
+  "Alege serviciul, taxa de activare și abonamentul clientului."
+ ],
+ [
+  "Registra un incasso",
+  "Record a receipt",
+  "Înregistrează o încasare"
+ ],
+ [
+  "Associa l’importo ricevuto al servizio corretto.",
+  "Link the amount received to the correct service.",
+  "Asociază suma încasată serviciului corect."
+ ],
+ [
+  "Conferma prima un accordo con questo cliente.",
+  "Confirm an agreement with this client first.",
+  "Confirmă mai întâi un acord cu acest client."
+ ],
+ [
+  "Aggiungi materiali",
+  "Add materials",
+  "Adaugă materiale"
+ ],
+ [
+  "Logo e documenti collegati al cliente.",
+  "Logo and documents linked to the client.",
+  "Sigla și documentele asociate clientului."
+ ],
+ [
+  "Ultimi movimenti",
+  "Recent transactions",
+  "Tranzacții recente"
+ ],
+ [
+  "Vedi tutti gli incassi",
+  "View all receipts",
+  "Vezi toate încasările"
+ ],
+ [
+  "Non hai ancora registrato incassi per questo cliente.",
+  "You haven’t recorded any receipts for this client yet.",
+  "Nu ai înregistrat încă încasări pentru acest client."
+ ],
+ [
+  "Progetti del cliente",
+  "Client projects",
+  "Proiectele clientului"
+ ],
+ [
+  "Il primo progetto viene collegato quando prepari una proposta.",
+  "The first project is linked when you prepare a proposal.",
+  "Primul proiect este asociat atunci când pregătești o propunere."
+ ],
+ [
+  "Avvio concordato",
+  "Agreed setup fee",
+  "Taxă de activare convenită"
+ ],
+ [
+  "Modifica preventivo",
+  "Edit quote",
+  "Modifică oferta"
+ ],
+ [
+  "Prepara il primo accordo del cliente.",
+  "Prepare the client’s first agreement.",
+  "Pregătește primul acord al clientului."
+ ],
+ [
+  "Incassi del cliente",
+  "Client receipts",
+  "Încasările clientului"
+ ],
+ [
+  "Mese dell’incasso",
+  "Receipt month",
+  "Luna încasării"
+ ],
+ [
+  "Totale visualizzato",
+  "Displayed total",
+  "Total afișat"
+ ],
+ [
+  "Nessun movimento per i filtri selezionati.",
+  "No transactions match the selected filters.",
+  "Nicio tranzacție nu corespunde filtrelor selectate."
+ ],
+ [
+  "Incassi inseriti manualmente, al netto degli storni. I canoni concordati restano separati dagli importi ricevuti.",
+  "Manually recorded receipts, net of reversals. Agreed subscription fees are kept separate from amounts received.",
+  "Încasări înregistrate manual, după deducerea anulărilor. Abonamentele convenite rămân separate de sumele încasate."
+ ],
+ [
+  "Account REBITES di",
+  "REBITES account for",
+  "Contul REBITES al"
+ ],
+ [
+  "Nuovo cliente REBITES",
+  "New REBITES client",
+  "Client REBITES nou"
+ ],
+ [
+  "Account REBITES collegato alla scheda cliente.",
+  "REBITES account linked to the client record.",
+  "Contul REBITES a fost asociat fișei clientului."
+ ],
+ [
+  "Crea anche l’account REBITES del cliente",
+  "Also create the client’s REBITES account",
+  "Creează și contul REBITES al clientului"
+ ],
+ [
+  "Il collegamento server a REBITES non è disponibile.",
+  "The server connection to REBITES is unavailable.",
+  "Conexiunea serverului cu REBITES nu este disponibilă."
+ ],
+ [
+  "Operazione non riuscita. Riprova.",
+  "Operation failed. Try again.",
+  "Operațiunea nu a reușit. Încearcă din nou."
+ ],
+ [
+  "Risposta REBITES non valida. Riprova per verificare l’account.",
+  "Invalid REBITES response. Try again to verify the account.",
+  "Răspuns REBITES nevalid. Încearcă din nou pentru a verifica contul."
+ ],
+ [
+  "Password iniziale",
+  "Initial password",
+  "Parolă inițială"
+ ],
+ [
+  "Copia email e password dai campi qui sopra.",
+  "Copy the email and password from the fields above.",
+  "Copiază emailul și parola din câmpurile de mai sus."
+ ],
+ [
+  "Account REBITES del cliente",
+  "Client’s REBITES account",
+  "Contul REBITES al clientului"
+ ],
+ [
+  "Anagrafica nello studio, accesso al gestionale REBITES.",
+  "Client record in the studio, access to the REBITES management system.",
+  "Fișa clientului în studio, acces în sistemul de gestiune REBITES."
+ ],
+ [
+  "Primo accesso",
+  "First sign-in",
+  "Prima autentificare"
+ ],
+ [
+  "Account creato su REBITES",
+  "Account created on REBITES",
+  "Cont creat în REBITES"
+ ],
+ [
+  "Account REBITES collegato",
+  "REBITES account linked",
+  "Cont REBITES asociat"
+ ],
+ [
+  "Email di accesso del cliente",
+  "Client sign-in email",
+  "Emailul de autentificare al clientului"
+ ],
+ [
+  "La password è mostrata solo adesso. Copiala prima di chiudere: non viene salvata nella scheda cliente o nei backup.",
+  "The password is shown only now. Copy it before closing: it is not saved in the client record or backups.",
+  "Parola este afișată doar acum. Copiaz-o înainte de a închide: nu este salvată în fișa clientului sau în copiile de siguranță."
+ ],
+ [
+  "Dati di accesso copiati",
+  "Sign-in details copied",
+  "Datele de autentificare au fost copiate"
+ ],
+ [
+  "Copia i dati di accesso",
+  "Copy sign-in details",
+  "Copiază datele de autentificare"
+ ],
+ [
+  "Il cliente può entrare con le credenziali ricevute o usare il recupero password su REBITES.",
+  "The client can sign in with the credentials provided or use password recovery on REBITES.",
+  "Clientul se poate autentifica folosind datele primite sau poate recupera parola în REBITES."
+ ],
+ [
+  "L’account esiste su REBITES, ma il collegamento non è stato salvato nella scheda cliente.",
+  "The account exists on REBITES, but the link was not saved in the client record.",
+  "Contul există în REBITES, dar asocierea nu a fost salvată în fișa clientului."
+ ],
+ [
+  "Riprova il salvataggio nella scheda",
+  "Retry saving to the record",
+  "Reîncearcă salvarea în fișă"
+ ],
+ [
+  "Apri l’accesso REBITES",
+  "Open REBITES sign-in",
+  "Deschide autentificarea REBITES"
+ ],
+ [
+  "Torna alla scheda cliente",
+  "Back to client record",
+  "Înapoi la fișa clientului"
+ ],
+ [
+  "Verifico il collegamento dello studio…",
+  "Checking the studio connection…",
+  "Verific conexiunea studioului…"
+ ],
+ [
+  "Collegamento server da completare",
+  "Server connection setup required",
+  "Conexiunea serverului trebuie configurată"
+ ],
+ [
+  "La configurazione del gestionale deve collegare il progetto REBITES prima di creare account.",
+  "The management system must be connected to the REBITES project before accounts can be created.",
+  "Sistemul de gestiune trebuie conectat la proiectul REBITES înainte de a putea crea conturi."
+ ],
+ [
+  "Accedi con il gestionale Reflaxel",
+  "Sign in with your Reflaxel management account",
+  "Autentifică-te cu contul de gestiune Reflaxel"
+ ],
+ [
+  "Usa l’account dello studio per autorizzare la creazione degli accessi dei clienti.",
+  "Use the studio account to authorize the creation of client access.",
+  "Folosește contul studioului pentru a autoriza crearea accesului clienților."
+ ],
+ [
+  "Email del gestionale Reflaxel",
+  "Reflaxel management account email",
+  "Emailul contului de gestiune Reflaxel"
+ ],
+ [
+  "Password del gestionale Reflaxel",
+  "Reflaxel management account password",
+  "Parola contului de gestiune Reflaxel"
+ ],
+ [
+  "Collego REBITES…",
+  "Connecting REBITES…",
+  "Conectez REBITES…"
+ ],
+ [
+  "Collega REBITES allo studio",
+  "Connect REBITES to the studio",
+  "Conectează REBITES la studio"
+ ],
+ [
+  "Studio collegato a REBITES",
+  "Studio connected to REBITES",
+  "Studio conectat la REBITES"
+ ],
+ [
+  "Disconnetti",
+  "Disconnect",
+  "Deconectează"
+ ],
+ [
+  "L’account viene creato nel progetto REBITES collegato allo studio. Il cliente accederà su bites.reflaxel.com.",
+  "The account is created in the REBITES project connected to the studio. The client will sign in at bites.reflaxel.com.",
+  "Contul este creat în proiectul REBITES conectat la studio. Clientul se va autentifica la bites.reflaxel.com."
+ ],
+ [
+  "Confermo che l’email appartiene al cliente e posso assegnargli l’accesso.",
+  "I confirm that the email belongs to the client and I can grant them access.",
+  "Confirm că emailul aparține clientului și îi pot acorda accesul."
+ ],
+ [
+  "Creo l’account…",
+  "Creating the account…",
+  "Creez contul…"
+ ],
+ [
+  "Contatti, accessi, accordi e incassi del cliente, nello stesso spazio.",
+  "Client contact details, accounts, agreements and receipts, all in one place.",
+  "Date de contact, conturi, acorduri și încasări ale clientului, în același loc."
+ ],
+ [
+  "Il collegamento a REBITES non è disponibile. Riprova.",
+  "The connection to REBITES is unavailable. Try again.",
+  "Conexiunea cu REBITES nu este disponibilă. Încearcă din nou."
+ ],
+ [
+  "Impossibile verificare l’account. Contatta l’amministrazione.",
+  "Unable to verify the account. Contact the administrator.",
+  "Contul nu poate fi verificat. Contactează administratorul."
+ ],
+ [
+  "Origine non autorizzata.",
+  "Unauthorized origin.",
+  "Origine neautorizată."
+ ],
+ [
+  "Metodo non disponibile.",
+  "Method not available.",
+  "Metodă indisponibilă."
+ ],
+ [
+  "Il collegamento server a REBITES deve essere configurato.",
+  "The server connection to REBITES must be configured.",
+  "Conexiunea serverului cu REBITES trebuie configurată."
+ ],
+ [
+  "Operazione non disponibile.",
+  "Operation not available.",
+  "Operațiune indisponibilă."
+ ],
+ [
+  "Richiesta troppo grande.",
+  "Request too large.",
+  "Cererea este prea mare."
+ ],
+ [
+  "Richiesta non valida.",
+  "Invalid request.",
+  "Cerere nevalidă."
+ ],
+ [
+  "Troppi tentativi. Riprova tra quindici minuti.",
+  "Too many attempts. Try again in fifteen minutes.",
+  "Prea multe încercări. Încearcă din nou peste cincisprezece minute."
+ ],
+ [
+  "Email o password non valide.",
+  "Invalid email or password.",
+  "Email sau parolă nevalide."
+ ],
+ [
+  "Le credenziali dello studio sono valide, ma REBITES non è raggiungibile. Riprova.",
+  "The studio credentials are valid, but REBITES cannot be reached. Try again.",
+  "Datele de autentificare ale studioului sunt valide, dar REBITES nu poate fi accesat. Încearcă din nou."
+ ],
+ [
+  "Accedi con l’account del gestionale Reflaxel.",
+  "Sign in with your Reflaxel management account.",
+  "Autentifică-te cu contul de gestiune Reflaxel."
+ ],
+ [
+  "Controlla nome ed email del cliente.",
+  "Check the client’s name and email.",
+  "Verifică numele și emailul clientului."
+ ],
+ [
+  "Conferma i dati del cliente prima di creare l’account.",
+  "Confirm the client’s details before creating the account.",
+  "Confirmă datele clientului înainte de a crea contul."
+ ],
+ [
+  "Esiste già un account con questa email. Nessuna credenziale è stata modificata.",
+  "An account with this email already exists. No credentials were changed.",
+  "Există deja un cont cu acest email. Datele de autentificare nu au fost modificate."
+ ],
+ [
+  "Esiste già un account con questa email. Controlla prima di riprovare.",
+  "An account with this email already exists. Check before trying again.",
+  "Există deja un cont cu acest email. Verifică înainte de a încerca din nou."
+ ],
+ [
+  "Creazione non riuscita. Riprova per verificare lo stato dell’account.",
+  "Creation failed. Try again to check the account status.",
+  "Crearea nu a reușit. Încearcă din nou pentru a verifica starea contului."
+ ],
+ [
+  "Collegamento non disponibile. Riprova.",
+  "Connection unavailable. Try again.",
+  "Conexiune indisponibilă. Încearcă din nou."
+ ],
+ [
+  "Clienti REBITES",
+  "REBITES clients",
+  "Clienți REBITES"
+ ],
+ [
+  "Anagrafica, account e accordi. Parti dal cliente.",
+  "Client details, accounts and agreements. Start with the client.",
+  "Datele clientului, conturi și acorduri. Începe cu clientul."
+ ],
+ [
+  "Completa l’email del cliente",
+  "Add the client’s email",
+  "Completează emailul clientului"
+ ],
+ [
+  "Account da creare",
+  "Account to create",
+  "Cont de creat"
+ ],
+ [
+  "Apri scheda cliente",
+  "Open client record",
+  "Deschide fișa clientului"
+ ],
+ [
+  "Il primo cliente REBITES parte da qui.",
+  "Start here with your first REBITES client.",
+  "Începe de aici cu primul tău client REBITES."
+ ],
+ [
+  "Aggiungi i suoi recapiti e crea l’accesso. Ritroverai qui account, proposte e incassi.",
+  "Add their contact details and set up access. You’ll find accounts, proposals and receipts here.",
+  "Adaugă datele de contact și creează accesul. Vei găsi aici conturi, propuneri și încasări."
+ ],
+ [
+  "Piani e listino REBITES",
+  "REBITES plans and pricing",
+  "Planuri și tarife REBITES"
+ ],
+ [
+  "Dati aggiuntivi (facoltativi)",
+  "Additional details (optional)",
+  "Date suplimentare (opționale)"
+ ],
+ [
+  "Questa anagrafica ha già un account con un’altra email. Nessun nuovo accesso è stato creato.",
+  "This client already has an account with another email address. No new account was created.",
+  "Acest client are deja un cont cu altă adresă de email. Nu a fost creat niciun cont nou."
+ ],
+ [
+  "Verifico l’accesso al gestionale…",
+  "Checking workspace access…",
+  "Verific accesul la gestiune…"
+ ],
+ [
+  "Accesso riservato al gestionale dello studio.",
+  "Private access to the studio workspace.",
+  "Acces privat la gestiunea studioului."
+ ],
+ [
+  "Clienti, account REBITES, preventivi e incassi. Il tuo spazio di lavoro.",
+  "Clients, REBITES accounts, quotes and receipts. Your workspace.",
+  "Clienți, conturi REBITES, oferte și încasări. Spațiul tău de lucru."
+ ],
+ [
+  "Il server del gestionale non è raggiungibile. Riprova.",
+  "The workspace server is unavailable. Try again.",
+  "Serverul gestiunii nu este disponibil. Încearcă din nou."
+ ],
+ [
+  "Accesso non riuscito. Riprova.",
+  "Login failed. Try again.",
+  "Autentificarea nu a reușit. Încearcă din nou."
+ ],
+ [
+  "Entra nel gestionale",
+  "Enter the workspace",
+  "Intră în gestiune"
+ ],
+ [
+  "L’accesso del gestionale Reflaxel deve essere configurato.",
+  "Reflaxel workspace access needs to be configured.",
+  "Accesul la gestiunea Reflaxel trebuie configurat."
+ ],
+ [
+  "Esci dal gestionale",
+  "Log out of the workspace",
+  "Ieși din gestiune"
+ ],
+ [
+  "Accesso dello studio verificato",
+  "Studio login verified",
+  "Autentificarea studioului a fost verificată"
+ ],
+ [
+  "I NOSTRI SOFTWARE",
+  "OUR SOFTWARE",
+  "SOLUȚIILE NOASTRE SOFTWARE"
+ ],
+ [
+  "Il software giusto, a portata di mano.",
+  "The right software, within reach.",
+  "Software-ul potrivit, la îndemână."
+ ],
+ [
+  "Per il tuo locale, lo showroom o la produzione. Scegli da dove partire.",
+  "For your restaurant, showroom or production floor. Choose where to start.",
+  "Pentru localul, showroom-ul sau producția ta. Alege de unde începi."
+ ],
+ [
+  "Per locali e ristorazione",
+  "For restaurants and food service",
+  "Pentru localuri și restaurante"
+ ],
+ [
+  "Per showroom e punti vendita",
+  "For showrooms and stores",
+  "Pentru showroom-uri și magazine"
+ ],
+ [
+  "Per chi produce",
+  "For manufacturers",
+  "Pentru producători"
+ ],
+ [
+  "Menù digitale, ordini d’asporto e comande in cucina. Tutto collegato.",
+  "Digital menus, takeaway orders and kitchen tickets. All connected.",
+  "Meniu digital, comenzi la pachet și bonuri de bucătărie. Totul conectat."
+ ],
+ [
+  "Clienti, preventivi, prodotti e magazzino in un unico spazio.",
+  "Customers, quotes, products and inventory in one place.",
+  "Clienți, oferte, produse și stocuri într-un singur loc."
+ ],
+ [
+  "Commesse, reparti e avanzamento della produzione sotto controllo.",
+  "Keep track of jobs, departments and production progress.",
+  "Comenzi, secții și progresul producției sub control."
+ ],
+ [
+  "Scopri Showroom",
+  "Discover Showroom",
+  "Descoperă Showroom"
+ ],
+ [
+  "Scopri Fabbriche",
+  "Discover Factories",
+  "Descoperă Fabbriche"
+ ],
+ [
+  "Accedi al gestionale Reflaxel",
+  "Sign in to Reflaxel management",
+  "Conectează-te la gestiunea Reflaxel"
+ ],
+ [
+  "Caricamento della demo REBITES",
+  "Loading the REBITES demo",
+  "Se încarcă demonstrația REBITES"
+ ],
+ [
+  "DEMO INTERATTIVA",
+  "INTERACTIVE DEMO",
+  "DEMONSTRAȚIE INTERACTIVĂ"
+ ],
+ [
+  "In cucina",
+  "In the kitchen",
+  "În bucătărie"
+ ],
+ [
+  "Nuova comanda",
+  "New kitchen ticket",
+  "Comandă nouă"
+ ],
+ [
+  "Si accende il tuo locale.",
+  "Your restaurant comes to life.",
+  "Localul tău prinde viață."
+ ],
+ [
+  "Un assaggio di REBITES.",
+  "A taste of REBITES.",
+  "Gustă experiența REBITES."
+ ],
+ [
+  "Menù, ordini e cucina. Tra poco puoi provare tutto.",
+  "Menu, orders and kitchen. You can try it all in a moment.",
+  "Meniu, comenzi și bucătărie. În curând poți încerca totul."
+ ],
+ [
+  "Solo dati di esempio. Nessun pagamento reale.",
+  "Sample data only. No real payments.",
+  "Doar date demonstrative. Nicio plată reală."
+ ],
+ [
+  "Il caricamento sta richiedendo un po’ più di tempo.",
+  "Loading is taking a little longer.",
+  "Încărcarea durează puțin mai mult."
+ ],
+ [
+  "Il tuo ordine",
+  "Your order",
+  "Comanda ta"
+ ],
+ [
+  "Cucina",
+  "Kitchen",
+  "Bucătărie"
  ]
 ]

@@ -14,10 +14,12 @@ assert.equal(await portalAuth.getSession(),null);
 
 const assets=new URL('../dist/assets/',import.meta.url),files=await fs.readdir(assets);
 assert.ok(files.some(f=>/^ClientAccessPage-.*\.js$/.test(f)),'The public entrance must be present in the build.');
-assert.ok(!files.some(f=>/ManagementPage|workspace-experience/.test(f)),'The local workspace must not ship in the public build.');
+assert.ok(!files.some(f=>/ManagementPage|MarketingWorkspacePage|marketing-workspace|knowledge-index|workspace-experience|^\d{3}-/.test(f)),'Local workspaces and original knowledge must not ship in the public build.');
 for(const file of files.filter(f=>f.endsWith('.js'))){
  const content=await fs.readFile(new URL(file,assets),'utf8');
  assert.ok(!content.includes('rm-app rm-redesign'),'Local studio/client UI leaked into '+file);
+ assert.ok(!content.includes('reflaxel-marketing-v1'),'Local marketing data adapter leaked into '+file);
+ assert.ok(!content.includes('TANTA CONOSCENZA. UN’AZIONE ALLA VOLTA.'),'Local operational knowledge leaked into '+file);
 }
 assert.ok((await fs.readFile(new URL('../dist/_redirects',import.meta.url),'utf8')).includes('/index.html'),'Direct public URLs need the SPA fallback.');
 console.log('PASS: dormant auth rejects sign-in/reset and never creates a session.');

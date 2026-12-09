@@ -3,9 +3,16 @@ import {ExternalLink,X,ZoomIn,ZoomOut} from 'lucide-react';
 import {translate as tr} from '@/i18n/core';
 type Screenshot={image:string;alt:string;width:number;height:number};
 const OpenScreenshot=createContext<(image:Screenshot)=>void>(()=>{});
+const screenshotSizes:Record<string,[number,number]>={
+  'menu-desktop.webp':[1610,868],'menu-mobile.webp':[406,779],
+  'orders-desktop.webp':[1901,867],'orders-mobile.webp':[406,828],
+  'catalog-desktop.webp':[1903,868],'configurator-mobile.webp':[408,827],
+  'settings-desktop.webp':[1425,930],'payments-desktop.webp':[1903,868],
+};
 export function RebitesScreenshot({image,alt,width=1440,height=940,eager=false}:{image:string;alt:string;width?:number;height?:number;eager?:boolean}){
   const open=useContext(OpenScreenshot);
-  return <button type="button" className="rb-shot-button" aria-label={tr('Ingrandisci la schermata')+': '+tr(alt)} onClick={()=>open({image,alt,width,height})}><img src={'/rebites/screens/'+image} alt={tr(alt)} width={width} height={height} loading={eager?'eager':'lazy'} decoding="async"/></button>;
+  const [imageWidth,imageHeight]=screenshotSizes[image]??[width,height];
+  return <button type="button" className="rb-shot-button" aria-label={tr('Ingrandisci la schermata')+': '+tr(alt)} onClick={()=>open({image,alt,width:imageWidth,height:imageHeight})}><img src={'/rebites/screens/'+image} alt={tr(alt)} width={imageWidth} height={imageHeight} loading={eager?'eager':'lazy'} fetchPriority={eager?'high':'auto'} decoding="async"/>{eager&&<span className="rb-shot-zoom" aria-hidden="true"><ZoomIn size={16}/><span>{tr('Ingrandisci')}</span></span>}</button>;
 }
 function ScreenshotDialog({image,onClose}:{image:Screenshot;onClose:()=>void}){
   const dialog=useRef<HTMLDialogElement>(null),[zoom,setZoom]=useState(false);

@@ -1,0 +1,109 @@
+{
+  "reviewedAt": "2026-10-31",
+  "principle": "Le fonti interne vengono analizzate, fuse e riscritte in procedure originali. Aneddoti, percentuali e istruzioni datate non diventano regole automatiche.",
+  "gaps": [
+    {
+      "topic": "Content strategy",
+      "lessonIds": [
+        "l-008"
+      ],
+      "note": "La fonte termina con un segnaposto per esercizi, caso, riepilogo e schede: queste parti non sono presenti e non vengono inventate."
+    },
+    {
+      "topic": "LinkedIn",
+      "lessonIds": [
+        "l-028"
+      ],
+      "note": "La fonte contiene parti dichiarate da completare. Le procedure usano solo il contenuto disponibile."
+    },
+    {
+      "topic": "Advertising architecture",
+      "lessonIds": [
+        "l-048"
+      ],
+      "note": "Le sezioni finali sono indicate come placeholder. Non si attribuiscono alla fonte contenuti assenti."
+    },
+    {
+      "topic": "TikTok e Facebook Marketplace",
+      "lessonIds": [],
+      "note": "Non ci sono lezioni dedicate e complete nei 67 originali. I principi trasversali sono utilizzabili; le istruzioni specifiche di piattaforma richiedono documentazione ufficiale aggiuntiva."
+    }
+  ],
+  "cautions": [
+    {
+      "lessonIds": [
+        "l-009",
+        "l-010",
+        "l-011",
+        "l-012",
+        "l-014",
+        "l-015"
+      ],
+      "note": "Semplificazioni finanziarie e formule da verificare. Le operazioni raccolgono dati e scenari, senza valutazioni professionali automatiche."
+    },
+    {
+      "lessonIds": [
+        "l-026",
+        "l-027"
+      ],
+      "note": "Strumenti, tariffe, tecniche di follow/unfollow e promesse di crescita non sono ereditati come istruzioni attuali."
+    },
+    {
+      "lessonIds": [
+        "l-044"
+      ],
+      "note": "Le indicazioni sugli incentivi alle recensioni e i pesi di ranking non sono trasferiti al metodo operativo."
+    },
+    {
+      "lessonIds": [
+        "l-049"
+      ],
+      "note": "Tipi di corrispondenza e formula semplificata dell’Ad Rank richiedono correzione. Il Quality Score è diagnostico e non un input diretto dell’asta."
+    },
+    {
+      "lessonIds": [
+        "l-050"
+      ],
+      "note": "Regola del testo al 20% e vincoli creativi storici non vengono applicati automaticamente."
+    },
+    {
+      "lessonIds": [
+        "l-056",
+        "l-058",
+        "l-063",
+        "l-065",
+        "l-066",
+        "l-067"
+      ],
+      "note": "Esempi economici, percentuali e formule non verificate restano esempi. Niente benchmark garantiti o prescrizioni fisse di attribuzione."
+    },
+    {
+      "lessonIds": [
+        "l-066"
+      ],
+      "note": "Linkbuilding artificiale e domini anziani come scorciatoia non diventano attività suggerite."
+    }
+  ],
+  "officialChecks": [
+    {
+      "label": "Google Ads — corrispondenza delle parole chiave",
+      "url": "https://support.google.com/google-ads/answer/7478529"
+    },
+    {
+      "label": "Google Ads — Quality Score",
+      "url": "https://support.google.com/google-ads/answer/6167118"
+    },
+    {
+      "label": "Google Analytics — attribuzione",
+      "url": "https://support.google.com/analytics/answer/10596866"
+    },
+    {
+      "label": "Google Search — norme antispam",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "Mailchimp — permesso e liste",
+      "url": "https://mailchimp.com/help/the-importance-of-permission/"
+    }
+  ]
+}

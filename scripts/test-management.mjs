@@ -70,3 +70,32 @@ console.log('PASS: website request conversion preserves the selected offer and i
 console.log('PASS: client/project lifecycle, five-client promotion and exhaustion, 60-day paired credits, duplicate prevention, credit spending and cancellation reversals.');
 console.log('PASS: 15% net recurring receipts, setup excluded, 12-month window, 45-day maturity, payouts, refunds, late validation and self-referral rejection.');
 console.log('PASS: money in cents, backup validation, referential integrity and client export redaction.');
+
+const {catalog}=await module('../src/management/catalog.ts'),{rebitesPlans}=await module('../src/data/rebitesOffer.ts');
+const restaurantWorkspace=e.emptyWorkspace();
+const restaurant=e.addClient(restaurantWorkspace,{name:'Locale QA',email:'restaurant@example.invalid',phone:'',website:'',notes:''});
+const restaurantServices=catalog(restaurantWorkspace).filter(service=>service.category==='REBITES');
+assert.equal(restaurantServices.length,2,'Both restaurant plans are available for proposals');
+assert.equal(new Set(catalog(restaurantWorkspace).map(service=>service.id)).size,catalog(restaurantWorkspace).length,'Catalog IDs remain unique');
+for(const plan of rebitesPlans){
+ const offered=restaurantServices.find(service=>service.id==='rebites-'+plan.id);
+ assert(offered);
+ assert.equal(offered.setupCents,plan.setupCents,'Setup matches the public website');
+ assert.equal(offered.monthlyCents,plan.monthlyCents,'Monthly fee matches the public website');
+ const agreement=e.addSale(restaurantWorkspace,restaurant.id,offered,'2026-01-01');
+ assert.equal(agreement.status,'quote');
+ e.updateSaleStatus(restaurantWorkspace,agreement.id,'active');
+ e.addReceipt(restaurantWorkspace,{saleId:agreement.id,amountCents:offered.monthlyCents,date:'2026-01-01',kind:'recurring',period:'2026-01'});
+}
+assert.match(restaurantServices.find(service=>service.id==='rebites-rebites').scope,/in arrivo, non ancora disponibili/,'Planned table ordering is clearly disclosed');
+assert.equal(e.summary(restaurantWorkspace).mrr,8000);
+assert.equal(e.summary(restaurantWorkspace).received,8000);
+assert.equal(restaurantWorkspace.projects.length,2,'Restaurant agreements participate in the project workflow');
+const restaurantBackup=v.validateWorkspace(JSON.parse(JSON.stringify(restaurantWorkspace)));
+assert.deepEqual(restaurantBackup.sales.map(s=>s.serviceId),['rebites-lil-bites','rebites-rebites']);
+assert.equal(v.clientSnapshot(restaurantBackup,restaurant.id).sales.length,2);
+console.log('PASS: REBITES catalog matches public plans; proposal, recurring receipts, projects, backup and client agreements preserve restaurant services.');
+restaurantBackup.clients[0].rebitesAccount={userId:crypto.randomUUID(),email:'restaurant@example.invalid',createdAt:new Date().toISOString()};
+assert.doesNotThrow(()=>v.validateWorkspace(restaurantBackup));
+const unsafeAccount=structuredClone(restaurantBackup);unsafeAccount.clients[0].rebitesAccount.initialPassword='fixture-only';
+assert.throws(()=>v.validateWorkspace(unsafeAccount),'Generated credentials must never be accepted in a client backup');

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "pomelli-business-dna",
+    "title": "Business DNA: identità prima della campagna",
+    "source": "Google Labs",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli/",
+    "publishedAt": "2025-10-28",
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "saas",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "trust"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal",
+      "neon",
+      "bold",
+      "minimal"
+    ],
+    "principle": "Il profilo del brand riunisce tono, font, immagini e palette prima di lavorare sulle campagne.",
+    "application": "Mantieni identità e materiali del cliente accessibili sia nella galleria sia nell’editor.",
+    "caution": "Riferimento di flusso. Reflaxel usa dati salvati e regole; non dichiara analisi automatica dei siti o generazione AI.",
+    "kind": "workflow"
+  },
+  {
+    "id": "pomelli-photoshoot",
+    "title": "Photoshoot: partire dal prodotto",
+    "source": "Google Labs",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-photoshoot/",
+    "publishedAt": "2026-02-19",
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "showroom",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "sales"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal",
+      "minimal"
+    ],
+    "principle": "Un prodotto può essere il punto di partenza per confrontare scene curate e rifinire la presentazione.",
+    "application": "Mostra il prodotto originale in scene modulari diverse, mantenendo separati fondale, luci e oggetto.",
+    "caution": "Photoshoot di Google è generativo. Qui il riferimento è il percorso di scelta, non una promessa di trasformazioni fotografiche automatiche.",
+    "kind": "workflow"
+  },
+  {
+    "id": "pomelli-brand-guide",
+    "title": "Identità riutilizzabile e guida del brand",
+    "source": "Google Labs",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-agentic-capabilities/",
+    "publishedAt": "2026-05-19",
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "saas",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "trust"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal",
+      "neon",
+      "bold",
+      "minimal"
+    ],
+    "principle": "Una guida del brand rende riutilizzabili immagini, colori e scelte tipografiche in progetti diversi.",
+    "application": "Associa le regole aziendali a preset e composizioni salvate senza bloccare le modifiche del designer.",
+    "caution": "Il riferimento descrive capacità di Pomelli. Non attiva agenti, creazione di siti o generazione automatica in Reflaxel.",
+    "kind": "workflow"
+  },
+  {
+    "id": "canva-texture-check-2026",
+    "title": "Texture Check: dare spazio alla materia",
+    "source": "Canva Design Trends 2026",
+    "sourceUrl": "https://www.canva.com/newsroom/news/design-trends-2026/",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "showroom",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "sales"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal"
+    ],
+    "principle": "Texture visibili e superfici traslucide possono guidare la direzione artistica della composizione.",
+    "application": "Accosta macrofotografie originali, campioni e card leggere; lascia contrasto sufficiente ai testi.",
+    "caution": "È un orientamento stilistico pubblicato da Canva, non una prova di efficacia pubblicitaria né una licenza sugli asset.",
+    "kind": "trend"
+  },
+  {
+    "id": "canva-notes-app-chic-2026",
+    "title": "Notes App Chic: collage e racconto del lavoro",
+    "source": "Canva Design Trends 2026",
+    "sourceUrl": "https://www.canva.com/newsroom/news/design-trends-2026/",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "trust"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "bold"
+    ],
+    "principle": "Appunti, fotografie e ritagli possono dare un’impronta personale al racconto visivo.",
+    "application": "Usa fotografie autorizzate, didascalie brevi e una griglia leggibile anche nelle composizioni a collage.",
+    "caution": "L’aspetto spontaneo non giustifica testo illeggibile o documentazione inventata. Le creatività di esempio restano riferimenti.",
+    "kind": "trend"
+  },
+  {
+    "id": "canva-opt-out-era-2026",
+    "title": "Opt-Out Era: ridurre il rumore visivo",
+    "source": "Canva Design Trends 2026",
+    "sourceUrl": "https://www.canva.com/newsroom/news/design-trends-2026/",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "saas",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "trust"
+    ],
+    "styles": [
+      "editorial",
+      "minimal"
+    ],
+    "principle": "Palette contenute, caratteri serif e gerarchie essenziali mettono a fuoco pochi elementi.",
+    "application": "Scegli un messaggio, un’immagine principale e un invito all’azione; conserva spazi liberi.",
+    "caution": "Una tendenza non sostituisce il Brand Kit o i test con il pubblico del cliente.",
+    "kind": "trend"
+  },
+  {
+    "id": "pinterest-neo-deco-2026",
+    "title": "Neo Deco: geometrie e accenti metallici",
+    "source": "Pinterest Predicts 2026",
+    "sourceUrl": "https://business.pinterest.com/pdf/pinterest-predicts/2026-trend-report/",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "showroom",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "sales"
+    ],
+    "styles": [
+      "royal",
+      "editorial",
+      "bold"
+    ],
+    "principle": "Archi, geometrie Deco e accenti di ottone o cromo suggeriscono una direzione per materiali e ambienti.",
+    "application": "Crea cornici e composizioni originali, usando fotografie dei prodotti del cliente e dettagli metallici discreti.",
+    "caution": "Pinterest presenta una previsione basata sulle ricerche della piattaforma, non dati di rendimento delle campagne.",
+    "kind": "trend"
+  },
+  {
+    "id": "tiktok-top-ads",
+    "title": "Top Ads: ricerca per settore e obiettivo",
+    "source": "TikTok Creative Center",
+    "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "saas",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "leads",
+      "sales"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal",
+      "neon",
+      "bold",
+      "minimal"
+    ],
+    "principle": "Settore, obiettivo, regione e formato aiutano a selezionare riferimenti pertinenti per lo studio di una campagna.",
+    "application": "Registra il collegamento, la data e la struttura osservata; traduci il principio in un layout originale.",
+    "caution": "Accesso e risultati possono richiedere login. Le metriche di altri annunci non garantiscono risultati per il cliente.",
+    "kind": "library"
+  },
+  {
+    "id": "ads-of-the-world",
+    "title": "Campagne selezionate: studiare la direzione artistica",
+    "source": "Ads of the World · Clio Network",
+    "sourceUrl": "https://www.adsoftheworld.com/",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-01",
+    "industries": [
+      "construction",
+      "showroom",
+      "saas",
+      "beauty"
+    ],
+    "objectives": [
+      "awareness",
+      "trust"
+    ],
+    "styles": [
+      "editorial",
+      "soft",
+      "royal",
+      "neon",
+      "bold",
+      "minimal"
+    ],
+    "principle": "Una raccolta editoriale di campagne permette di osservare gerarchia, rapporto fra immagine e testo e direzione artistica.",
+    "application": "Annota una tecnica compositiva e progettane una versione originale con materiali propri o con licenza.",
+    "caution": "La selezione editoriale non certifica performance. Non importare fotografie, loghi o creatività altrui come asset del cliente.",
+    "kind": "library"
+  }
+]

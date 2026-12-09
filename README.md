@@ -47,6 +47,7 @@ La CI verifica il nuovo modulo, le regole economiche, i moduli contatto e il pac
 - [Gestionale locale e salvataggio nel browser](docs/management/README.md)
 - [Area clienti e futuro adapter Supabase](docs/management/supabase-portal.md)
 - [Creative Studio](docs/creative-studio.md)
+- [Studio: accessi clienti e attivazione Supabase](docs/studio-supabase.md)
 - [Riferimento storico dello sviluppo](docs/development-reference.md)
 
 Prezzi e offerte: `src/data/websiteOffers.ts`, `marketing.ts`, `marketingInvestment.ts`, `pricing.ts`. Portfolio: `src/data/projects.ts`, senza compensi dei clienti. Metadati: `src/data/seo.ts`.

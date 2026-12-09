@@ -9,7 +9,7 @@
 [build.environment]
   NODE_VERSION = "22"
   VITE_CONTACT_DELIVERY = "netlify"
-  VITE_REBITES_DEMO_URL = "https://rebites.netlify.app/demo"
+  VITE_REBITES_DEMO_URL = "https://bites.reflaxel.com/demo"
 
 [context.deploy-preview]
   command = "npm run build"

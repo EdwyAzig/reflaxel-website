@@ -1,0 +1,632 @@
+{
+  "overrides": [
+    {
+      "canonicalId": "strategy-obiettivo-kpi",
+      "mergedIds": [
+        "strategy-obiettivo-kpi",
+        "paid-kpi-contract"
+      ],
+      "rationale": "Entrambe definiscono il risultato della stessa campagna e il relativo contratto di misura. Separarle obbligherebbe a riscrivere obiettivo, periodo e responsabili. La procedura unica sceglie un esito, ne definisce il conteggio, aggiunge pochi indicatori diagnostici e stabilisce il riesame.",
+      "operation": {
+        "id": "strategy-obiettivo-kpi",
+        "title": "Scegli un risultato e come misurarlo",
+        "phase": "brief",
+        "scope": "client",
+        "kind": "strategy",
+        "summary": "Concorda un esito utile, poche misure leggibili e una regola per decidere al prossimo controllo.",
+        "when": "Prima di scegliere messaggi, canali e investimento; da aggiornare quando cambia l’obiettivo.",
+        "inputs": [
+          {
+            "key": "outcome",
+            "label": "Risultato del ciclo",
+            "type": "textarea",
+            "required": true,
+            "help": "Una priorità, cosa conta come risultato, base disponibile, traguardo o intervallo motivato e periodo. Se manca la base, dichiaralo."
+          },
+          {
+            "key": "measurement",
+            "label": "Misure e fonti",
+            "type": "textarea",
+            "required": true,
+            "help": "Per la misura finale e pochi indicatori: nome, conteggio o formula, fonte, finestra e persona che registra. Riutilizza la definizione di contatto qualificato già concordata."
+          },
+          {
+            "key": "review",
+            "label": "Controllo e decisioni",
+            "type": "textarea",
+            "required": true,
+            "help": "Responsabile del riesame, data o cadenza e segnali che portano a mantenere, indagare o modificare il lavoro. Esplicita limiti e dati mancanti."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Riprendi il brief e chiedi quale cambiamento utile deve produrre questo ciclo: conoscenza del marchio, richieste adatte, appuntamenti, vendite o ritorno dei clienti.",
+            "Scegli una sola priorità e un esito finale osservabile. Tieni le altre misure come spiegazione del percorso, senza trasformarle in obiettivi concorrenti.",
+            "Definisci cosa conta e cosa resta escluso. Per richieste e vendite riutilizza le regole di qualifica e il registro commerciale, evitando di chiamare ogni messaggio un cliente.",
+            "Recupera valore iniziale, periodo e fonte con definizioni compatibili. Se non esiste una base attendibile, indica che il primo ciclo deve anche costruirla.",
+            "Concorda un traguardo o un intervallo sostenibile e una data, usando dati e capacità del cliente. Scrivi le ipotesi e non presentarle come una promessa.",
+            "Scegli pochi indicatori che aiutano a capire il percorso. Per ciascuno registra formula o regola di conteggio, fonte, finestra temporale e responsabile dei dati.",
+            "Distingui attenzione, azioni utili e valore commerciale; annota ritardi di vendita, duplicati possibili e parti del percorso non osservabili.",
+            "Concorda chi rivede il lavoro, quando e quali segnali richiedono mantenimento, indagine o modifica. Salva una versione condivisa di obiettivo, misure e regole."
+          ],
+          "intermediate": [
+            "Scegli un esito prioritario e definisci inclusioni, esclusioni, baseline, intervallo e periodo senza promettere il risultato.",
+            "Abbina una misura finale e pochi indicatori diagnostici con formula, fonte, finestra e proprietario; riutilizza qualifica e registro commerciale.",
+            "Conferma limiti dei dati e capacità del cliente, poi versiona cadenza, responsabile e regole di decisione."
+          ],
+          "advanced": [
+            "Definisci un contratto di misura con un esito prioritario, baseline verificabile o sua assenza esplicita, target motivato e periodo. Separa indicatori di attenzione da risultati commerciali.",
+            "Consegna il dizionario minimo delle misure: evento o formula, inclusioni, esclusioni, fonte, finestra, owner e compatibilità con qualifica e registro vendite.",
+            "Prima di approvare, verifica coerenza dei conteggi, limiti di attribuzione e ritardi; assegna riesame e decisioni condizionali, conservando versione e ipotesi."
+          ]
+        },
+        "checks": [
+          "Esito prioritario e definizione di risultato confermati dal cliente",
+          "Baseline o assenza di dati dichiarata; traguardo motivato e non garantito",
+          "Ogni misura ha conteggio o formula, fonte, finestra e responsabile",
+          "Qualifica, clienti e valore commerciale non confusi con click o messaggi",
+          "Responsabile, prossimo controllo e regole di decisione registrati"
+        ],
+        "strategies": [
+          {
+            "id": "outcome-awareness",
+            "name": "Far conoscere il marchio al pubblico adatto",
+            "when": "Il ciclo serve alla scoperta e il cliente accetta una misura intermedia, senza attribuirle vendite non osservate.",
+            "steps": [
+              "Definisci quale pubblico deve essere raggiunto e in quale area o contesto.",
+              "Scegli una misura disponibile di copertura pertinente e un segnale di interesse coerente con il percorso.",
+              "Controlla pertinenza e qualità dell’attenzione; tratta richieste e vendite come riscontri aggiuntivi quando osservabili."
+            ]
+          },
+          {
+            "id": "outcome-qualified-leads",
+            "name": "Ottenere richieste o appuntamenti adatti",
+            "when": "La vendita richiede un confronto, un preventivo o una prenotazione.",
+            "steps": [
+              "Riprendi la definizione condivisa di richiesta qualificata.",
+              "Misura passaggio a contatto gestito, appuntamento o opportunità con lo stesso periodo e le relative latenze.",
+              "Valuta costo e qualità, collegando l’esito finale al registro commerciale."
+            ]
+          },
+          {
+            "id": "outcome-sales",
+            "name": "Generare vendite sostenibili",
+            "when": "Ordini o clienti sono verificabili e il ciclo permette di collegarli al lavoro.",
+            "steps": [
+              "Definisci ordine o nuovo cliente valido, gestendo annullamenti e rimborsi.",
+              "Collega valore, margine e costi pertinenti al periodo senza duplicarli.",
+              "Usa gli indicatori di percorso per spiegare il risultato, senza sostituirli alle vendite."
+            ]
+          },
+          {
+            "id": "outcome-returning",
+            "name": "Favorire ritorno o riacquisto",
+            "when": "Il cliente ha una base di clienti e un bisogno reale di continuità o riacquisto.",
+            "steps": [
+              "Definisci coorte iniziale, azione di ritorno e finestra adatta al ciclo.",
+              "Distingui riacquisto, rinnovo o riattivazione da semplice apertura del messaggio.",
+              "Confronta risultato e valore della coorte con una base compatibile, dichiarando i limiti."
+            ]
+          }
+        ],
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "sourceRefs": [
+          {
+            "lessonId": "l-001",
+            "sectionId": "concept-4-the-metrics-that-matter-are-specific-to-your-goal"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "exercise-5-define-your-success-metrics-review-process"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "framework-1-the-7-step-advertising-campaign-design-process"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "concept-3-every-business-has-a-different-social-media-goal-and-you-must-choose"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "step-5-set-up-measurement-and-review-cadence"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "mistake-3-measuring-vanity-metrics-instead-of-business-metrics"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "exercise-3-goal-clarity-test"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "tip-3-goal-definition"
+          },
+          {
+            "lessonId": "l-001",
+            "sectionId": "tip-5-measurement-reality-check"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "framework-1-the-digital-marketing-strategy-development-process-5-step-system"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "mistake-4-optimizing-for-vanity-metrics-instead-of-business-results"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "beginner-version-quick-start-1-week"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "intermediate-version-proper-strategy-3-weeks"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "advanced-version-comprehensive-system-8-weeks"
+          },
+          {
+            "lessonId": "l-002",
+            "sectionId": "card-8-success-metrics"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "mistake-2-using-wrong-imc-elements-for-your-customer"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "mistake-8-social-media-as-strategy-not-tactic"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "concept-2-the-metrics-hierarchy-what-to-measure-at-each-stage"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "mistake-4-tracking-everything-analysis-paralysis"
+          },
+          {
+            "lessonId": "l-056",
+            "sectionId": "framework-1-gtm-funnel-measurement-framework"
+          },
+          {
+            "lessonId": "l-048",
+            "sectionId": "step-2-set-clear-measurable-goals-not-multiple-goals"
+          },
+          {
+            "lessonId": "l-056",
+            "sectionId": "concept-1-the-gtm-funnel-has-multiple-bottlenecks-not-just-lead-volume"
+          },
+          {
+            "lessonId": "l-056",
+            "sectionId": "exercise-1-funnel-measurement"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "concept-1-vanity-metrics-vs-business-metrics-stop-measuring-what-doesn-t-matter"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "mistake-1-measuring-vanity-metrics-and-ignoring-business-results"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "beginner-version-basic-analytics-1-week"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "advanced-version-comprehensive-analytics-system-8-weeks"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "exercise-2-audit-your-current-analytics-implementation"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "5-mistakes-traps-and-bad-execution"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "6-actionable-implementation"
+          },
+          {
+            "lessonId": "l-063",
+            "sectionId": "7-exercises"
+          }
+        ],
+        "links": [],
+        "recommendedFor": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ]
+      }
+    },
+    {
+      "canonicalId": "paid-funnel-handoff",
+      "mergedIds": [
+        "paid-funnel-handoff",
+        "strategy-passaggio-commerciale"
+      ],
+      "rationale": "Le due procedure gestiscono lo stesso passaggio dalla richiesta al commerciale. Una aggiunge proprietari, stati e ritorno a marketing; l’altra aggiunge prova del percorso, appuntamenti, vendite e costi. La fusione mantiene un solo protocollo e un solo registro degli esiti.",
+      "operation": {
+        "id": "paid-funnel-handoff",
+        "title": "Collega ogni richiesta a una risposta e a un esito",
+        "phase": "sales",
+        "scope": "client",
+        "kind": "strategy",
+        "summary": "Assegna la presa in carico, prova il passaggio e riporta qualità, vendita e costi alla campagna.",
+        "when": "Per campagne con richieste, preventivi, appuntamenti o vendita assistita.",
+        "inputs": [
+          {
+            "key": "routing",
+            "label": "Presa in carico",
+            "type": "textarea",
+            "required": true,
+            "help": "Origine e ricezione delle richieste, dati minimi, referente, sostituto, tempo di risposta realistico e canale."
+          },
+          {
+            "key": "response",
+            "label": "Risposta e prossimo passo",
+            "type": "textarea",
+            "required": true,
+            "help": "Domande di chiarimento essenziali, criterio di qualifica già concordato, passo successivo e modalità di conferma. Non riscrivere l’intera rubrica."
+          },
+          {
+            "key": "outcomes",
+            "label": "Stati, esiti e controllo",
+            "type": "textarea",
+            "required": true,
+            "help": "Stati e motivi di perdita; esito della prova; per periodo e fonte, richieste, qualificati, appuntamenti, clienti e costi pertinenti senza doppio conteggio. Indica chi rivede i dati e quando."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Riprendi la definizione di richiesta utile e le informazioni minime per riconoscerla, senza creare una seconda rubrica di qualifica.",
+            "Indica dove arriva ogni richiesta, chi la prende in carico, chi lo sostituisce e un tempo di risposta compatibile con la disponibilità reale.",
+            "Trasmetti al referente origine, messaggio e contesto utile. Mantieni solo i dati necessari a rispondere senza far ripetere tutto alla persona.",
+            "Prepara poche domande di chiarimento e il passo successivo: appuntamento, informazioni mirate o preventivo. Evita un copione rigido e spiega cosa accadrà dopo.",
+            "Concorda stati semplici e univoci: da contattare, in valutazione, appuntamento o proposta quando pertinenti, non idoneo, cliente o perso; registra motivo e data dei cambiamenti.",
+            "Esegui una richiesta interna di prova dal punto di ingresso fino al referente. Controlla ricezione, assegnazione, risposta, eventuale conferma e registrazione dell’esito.",
+            "Rivedi per periodo e origine richieste ricevute, contatti gestiti e qualificati, appuntamenti e clienti. Controlla prima richieste senza proprietario e risposte mancate, considerando i ritardi di vendita.",
+            "Riconcilia i costi di marketing e gestione pertinenti senza contarli due volte; rendili disponibili alla verifica economica e assegna una correzione concreta a marketing o commerciale."
+          ],
+          "intermediate": [
+            "Riutilizza la qualifica e definisci origine, dati minimi, proprietario, sostituto e tempo di risposta.",
+            "Concorda domande, prossimo passo, stati e motivi di perdita; prova l’intero passaggio con una richiesta interna.",
+            "Riconcilia esiti per fonte e periodo, richieste non gestite, latenze e costi; assegna il prossimo intervento con il commerciale."
+          ],
+          "advanced": [
+            "Consegna un protocollo unico di presa in carico con contesto minimo, owner, backup, tempi realistici e transizioni di stato collegate alla rubrica vigente.",
+            "Valida il percorso con una richiesta di prova fino alla risposta e al suo esito; nessuna richiesta deve restare priva di proprietario e il prossimo passo deve essere comprensibile.",
+            "Riconcilia periodi, fonti, qualificati, appuntamenti e clienti con i costi pertinenti una volta sola. Esplicita latenza e attribuzione incompleta, quindi assegna correzione, responsabile e riesame."
+          ]
+        },
+        "checks": [
+          "Ogni richiesta ha referente, sostituto e tempo di risposta realistico",
+          "Qualifica riutilizzata e stati definiti senza confondere lead e clienti",
+          "Percorso fino al referente provato e relativo esito registrato",
+          "Esito e motivi di perdita tornano a marketing con origine e periodo",
+          "Costi pertinenti riconciliati senza duplicazioni e limiti dei dati espliciti",
+          "Correzione, responsabile e prossimo controllo registrati"
+        ],
+        "strategies": [
+          {
+            "id": "handoff-appointment",
+            "name": "Portare a un appuntamento",
+            "when": "Un incontro è necessario per valutare il bisogno o completare la vendita.",
+            "steps": [
+              "Conferma compatibilità minima e motivo dell’incontro.",
+              "Assegna referente, disponibilità e modalità di conferma.",
+              "Registra prenotato, svolto, assente ed esito commerciale senza contare la sola prenotazione come cliente."
+            ]
+          },
+          {
+            "id": "handoff-quote",
+            "name": "Preparare una proposta o un preventivo",
+            "when": "La richiesta richiede informazioni specifiche prima del prezzo o del perimetro.",
+            "steps": [
+              "Raccogli solo i chiarimenti necessari alla valutazione.",
+              "Assegna chi prepara la risposta e comunica tempi realistici.",
+              "Registra proposta inviata, decisione e motivo dell’eventuale perdita, poi riporta la qualità alla campagna."
+            ]
+          }
+        ],
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "sourceRefs": [
+          {
+            "lessonId": "l-053",
+            "sectionId": "step-5-promotion-conversion-stage-close"
+          },
+          {
+            "lessonId": "l-056",
+            "sectionId": "framework-1-gtm-funnel-measurement-framework"
+          },
+          {
+            "lessonId": "l-051",
+            "sectionId": "crm-client-communication"
+          },
+          {
+            "lessonId": "l-053",
+            "sectionId": "5-five-critical-mistakes-with-multi-platform-systems"
+          },
+          {
+            "lessonId": "l-053",
+            "sectionId": "6-actionable-implementation"
+          },
+          {
+            "lessonId": "l-053",
+            "sectionId": "7-practical-exercises"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "framework-3-personal-selling-economics-and-relationship-building"
+          },
+          {
+            "lessonId": "l-004",
+            "sectionId": "stage-4-purchase-and-consumption"
+          },
+          {
+            "lessonId": "l-017",
+            "sectionId": "step-2-professional-fit-score-1-5"
+          },
+          {
+            "lessonId": "l-004",
+            "sectionId": "stage-5-post-purchase-and-loyalty"
+          },
+          {
+            "lessonId": "l-004",
+            "sectionId": "mistake-5-not-following-up-after-purchase"
+          },
+          {
+            "lessonId": "l-004",
+            "sectionId": "exercise-4-create-a-post-purchase-sequence"
+          },
+          {
+            "lessonId": "l-004",
+            "sectionId": "card-6-conversion-rate"
+          },
+          {
+            "lessonId": "l-007",
+            "sectionId": "scenario-2-b2b-software-company-selling-to-hr-departments"
+          }
+        ],
+        "links": [],
+        "recommendedFor": [
+          "meta",
+          "google",
+          "tiktok",
+          "email"
+        ]
+      }
+    },
+    {
+      "canonicalId": "paid-custom-proposal",
+      "mergedIds": [
+        "paid-custom-proposal",
+        "strategy-proposta"
+      ],
+      "rationale": "Le procedure producono la stessa proposta dell’agenzia. La struttura sfida→visione→metodo viene unita a deliverable, opzioni economiche, esclusioni e condizioni, evitando due preventivi con campi quasi uguali. Rimane attività commerciale dell’agenzia e non entra nelle raccomandazioni della campagna cliente.",
+      "operation": {
+        "id": "paid-custom-proposal",
+        "title": "Prepara una proposta con perimetro e opzioni chiare",
+        "phase": "sales",
+        "scope": "agency",
+        "kind": "strategy",
+        "summary": "Collega il bisogno verificato a metodo, consegne, responsabilità, investimento e decisione richiesta.",
+        "when": "Dopo scoperta e qualifica del potenziale cliente dell’agenzia, prima dell’accordo.",
+        "inputs": [
+          {
+            "key": "solution",
+            "label": "Soluzione e perimetro",
+            "type": "textarea",
+            "required": true,
+            "help": "Situazione e obiettivo già raccolti, metodo, deliverable, materiali, persone, tempi, dipendenze ed esclusioni. Collega il brief esistente senza duplicarlo."
+          },
+          {
+            "key": "commercialOptions",
+            "label": "Opzioni e investimento",
+            "type": "textarea",
+            "required": true,
+            "help": "Opzioni motivate e confrontabili, compensi, ricorrenze, budget media, costi esterni e ipotesi di valore. Specifica cosa include ogni importo."
+          },
+          {
+            "key": "decision",
+            "label": "Condizioni e prossimo passo",
+            "type": "textarea",
+            "required": true,
+            "help": "Revisioni, approvazioni, responsabilità, condizioni verificate, referente, decisione richiesta e seguito concordabile."
+          }
+        ],
+        "levels": {
+          "beginner": [
+            "Riprendi scoperta e qualifica: sintetizza sfida, vincoli e criterio con cui il cliente valuterà il lavoro. Fai chiarire eventuali informazioni mancanti prima del prezzo.",
+            "Descrivi lo stato desiderato con misure e condizioni realistiche; distingui gli output che consegni dai risultati che dipendono anche da mercato e cliente.",
+            "Spiega il metodo e collega ogni fase a un bisogno emerso, evitando presentazioni generiche sull’agenzia.",
+            "Elenca deliverable, materiali, responsabili, tempi, dipendenze ed esclusioni. Chiarisci contributi richiesti al cliente e disponibilità effettiva del team.",
+            "Scegli un perimetro unico o poche opzioni motivate. Mantieni criteri confrontabili e differenze leggibili, senza aggiungere pacchetti solo per moltiplicare le scelte.",
+            "Separa compensi iniziali, ricorrenze, media ed esterni; verifica listino, costi e condizioni specifiche. Se presenti scenari di valore, mostra ipotesi e limiti senza garantire il ritorno.",
+            "Definisci revisioni, approvazioni e condizioni applicabili con riferimenti verificati. Controlla coerenza fra testo, prezzo, tempi ed esclusioni.",
+            "Concludi con decisione richiesta, referente e prossimo passo concordabile; fai rileggere la versione finale prima della presentazione."
+          ],
+          "intermediate": [
+            "Riutilizza scoperta e qualifica per collegare sfida, risultato desiderato e metodo.",
+            "Definisci perimetro, deliverable, dipendenze e responsabilità; presenta un’unica proposta o opzioni realmente confrontabili con costi separati.",
+            "Verifica prezzi, ipotesi, revisioni e condizioni, poi esplicita referente, decisione e seguito."
+          ],
+          "advanced": [
+            "Consegna una proposta tracciabile al bisogno raccolto: sfida, stato desiderato, metodo e perimetro con output, owner, materiali, tempi, dipendenze ed esclusioni.",
+            "Verifica sostenibilità e confrontabilità economica separando avvio, ricorrenze, media ed esterni. Qualsiasi scenario di valore deve dichiarare base, ipotesi e limiti, senza impegni di risultato impliciti.",
+            "Riconcilia offerta, listino e condizioni specifiche; documenta revisioni e approvazioni, fai controllare la versione finale e chiudi con decisione, referente e prossimo passo."
+          ]
+        },
+        "checks": [
+          "Ogni attività e consegna risponde al bisogno verificato",
+          "Output promessi distinti da risultati non controllabili",
+          "Prezzi, costi media ed esterni separati e coerenti con il perimetro",
+          "Opzioni confrontabili e differenze motivate quando presenti",
+          "Responsabilità, dipendenze, tempi, esclusioni e revisioni espliciti",
+          "Condizioni verificate e decisione, referente e prossimo passo registrati"
+        ],
+        "strategies": [
+          {
+            "id": "proposal-single",
+            "name": "Un perimetro definito",
+            "when": "Bisogno e vincoli indicano una soluzione chiara senza alternative utili.",
+            "steps": [
+              "Descrivi una soluzione completa al problema confermato.",
+              "Mostra consegne, limiti, prezzo e responsabilità.",
+              "Chiedi una decisione sul perimetro o chiarimenti specifici senza creare opzioni artificiali."
+            ]
+          },
+          {
+            "id": "proposal-options",
+            "name": "Poche opzioni confrontabili",
+            "when": "Esistono priorità, risorse o livelli di servizio realmente diversi da valutare.",
+            "steps": [
+              "Mantieni una base comune e chiarisci cosa cambia in attività o servizio.",
+              "Separa importi e costi inclusi con criteri omogenei.",
+              "Spiega il compromesso di ciascuna opzione e quale bisogno soddisfa."
+            ]
+          }
+        ],
+        "services": [
+          "social",
+          "meta",
+          "google",
+          "seo",
+          "tiktok",
+          "email"
+        ],
+        "sourceRefs": [
+          {
+            "lessonId": "l-059",
+            "sectionId": "3-framework-the-5-step-pitch-structure-defense"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "mistake-5-leaving-the-next-step-unclear"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "concept-1-a-pitch-isn-t-a-presentation-it-s-a-conversation-that-leads-to-a-presentation"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "concept-3-the-pitch-has-five-key-components-in-order"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "step-2-the-vision-success-state"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "step-3-the-process-your-methodology"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "step-4-solutions-specific-recommendations"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "beginner-version-create-one-customized-pitch"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "intermediate-version-build-a-pitch-template-system"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "real-client-business-version-full-pitch-to-close-system"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "exercise-5-customize-a-pitch-for-a-real-prospect"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "5-mistakes-traps-and-bad-execution"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "6-actionable-implementation"
+          },
+          {
+            "lessonId": "l-059",
+            "sectionId": "7-exercises"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "framework-3-business-proposal-structure-for-loans-services-projects"
+          },
+          {
+            "lessonId": "l-019",
+            "sectionId": "essential-contract-sections-minimum"
+          },
+          {
+            "lessonId": "l-021",
+            "sectionId": "phase-3-design-your-service-offerings-week-2-3"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "how-to-write-letters-proposals-and-agreements-that-win-deals-and-build-relationships"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "scenario-3-request-financing-business-proposal"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "advanced-create-a-business-proposal-3-6-hours"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "exercise-5-write-a-financing-proposal"
+          },
+          {
+            "lessonId": "l-013",
+            "sectionId": "card-3-proposal-section-breakdown"
+          },
+          {
+            "lessonId": "l-021",
+            "sectionId": "intermediate-version-design-full-offering-and-pricing-month-1"
+          },
+          {
+            "lessonId": "l-021",
+            "sectionId": "exercise-3-write-out-your-official-service-offering-s"
+          }
+        ],
+        "links": [],
+        "recommendedFor": []
+      }
+    }
+  ],
+  "distinct": [
+    {
+      "operationIds": [
+        "strategy-qualifica",
+        "paid-qualification-rubric"
+      ],
+      "rationale": "Sono procedure complementari con soggetti e decisioni diversi. strategy-qualifica (scope agency, fase sales) decide se l’agenzia può e vuole accettare un potenziale cliente, considerando problema, budget, competenze e collaborazione. paid-qualification-rubric (scope client, fase brief) costruisce invece i criteri condivisi per qualificare i lead generati dalle campagne di quel cliente, separando fit e maturità. La prima produce una decisione di accettazione dell’incarico; la seconda una rubrica versionata usata da marketing e commerciale. Non vanno fuse né condivise come unico modulo."
+    }
+  ]
+}
