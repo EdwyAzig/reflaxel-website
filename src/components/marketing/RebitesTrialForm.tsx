@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState,type FormEvent} from 'react';
-import {CheckCircle2,Mail,Send,Store} from 'lucide-react';
+import {CheckCircle2,Mail,MessageCircle,Send,Store} from 'lucide-react';
+import {company} from '@/data/company';
 import {getLocale,localizeHref,translate as tr} from '@/i18n/core';
 import {submitContact} from '@/services/contact';
 import {rebitesPlans,rebitesTrialPayload,type RebitesPlanId,type RebitesTrialValues} from '@/data/rebitesOffer';
@@ -9,20 +10,30 @@ export function RebitesTrialForm({plan,onPlan}:{plan:RebitesPlanId;onPlan:(plan:
   const [values,setValues]=useState({...empty}),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const [result,setResult]=useState<'local'|'sent'|null>(null);
   const resultRef=useRef<HTMLDivElement>(null);
+  const submitting=useRef(false);
+  const whatsappUrl='https://wa.me/39'+company.contact.phone+'?text='+encodeURIComponent(tr('Ciao, vorrei provare REBITES nel mio locale.'));
   useEffect(()=>{if(result)resultRef.current?.focus();},[result]);
   function field<K extends keyof RebitesTrialValues>(key:K,value:RebitesTrialValues[K]){setValues(previous=>({...previous,[key]:value}));setError('');}
   async function submit(event:FormEvent<HTMLFormElement>){
-    event.preventDefault();if(busy)return;setBusy(true);setError('');
+    event.preventDefault();
+    if(submitting.current)return;
+    if(!values.company.trim()||!values.name.trim()){
+      setError(tr('Inserisci il nome del locale e il tuo nome.'));
+      return;
+    }
+    submitting.current=true;
+    setBusy(true);setError('');
     try{
       const params=new URLSearchParams(location.search);
       const delivery=await submitContact(rebitesTrialPayload(values,plan,{locale:getLocale(),pathname:location.pathname,referrer:document.referrer,utm_source:params.get('utm_source')??undefined,utm_medium:params.get('utm_medium')??undefined,utm_campaign:params.get('utm_campaign')??undefined,utm_term:params.get('utm_term')??undefined,utm_content:params.get('utm_content')??undefined}));
       setResult(delivery.mode);
     }catch(cause){setError(tr(cause instanceof Error?cause.message:'Invio non riuscito. Riprova tra poco.'));}
-    finally{setBusy(false);}
+    finally{submitting.current=false;setBusy(false);}
   }
   return <section className="rb-trial rb-wrap" id="prova-locale" aria-labelledby="rb-trial-title">
     <div className="rb-trial-copy"><span className="rb-eyebrow">{tr('PORTA REBITES NEL TUO LOCALE')}</span><h2 id="rb-trial-title">{tr('Facciamolo sul tuo menù.')}</h2><p>{tr('Dicci chi sei e dove lavori. Ti contattiamo per preparare una prova adatta al tuo locale.')}</p><div className="rb-trial-promise"><Store size={22}/><span>{tr('Partiamo dagli ordini d’asporto. Gli ordini al tavolo sono in arrivo.')}</span></div><small>{tr('È una richiesta di contatto, senza acquisto né addebiti.')}</small></div>
-    {result?<div ref={resultRef} className="rb-trial-result" role="status" tabIndex={-1}><CheckCircle2 size={32}/><h3>{tr(result==='sent'?'Richiesta inviata.':'Richiesta salvata in anteprima.')}</h3><p>{tr(result==='sent'?'Ti contattiamo per parlare del tuo locale.':'Nessun messaggio inviato: questa richiesta è salvata soltanto su questo dispositivo.')}</p><button className="rb-button rb-secondary" type="button" onClick={()=>{setResult(null);setValues({...empty});}}>{tr('Nuova richiesta')}</button></div>:<form className="rb-trial-form" onSubmit={submit}>
+    <div className="rb-trial-panel">
+    {result?<div ref={resultRef} className="rb-trial-result" role="status" tabIndex={-1}><CheckCircle2 size={32}/><h3>{tr(result==='sent'?'Richiesta inviata.':'Richiesta salvata in anteprima.')}</h3><p>{tr(result==='sent'?'Ti contattiamo per parlare del tuo locale.':'Nessun messaggio inviato: questa richiesta è salvata soltanto su questo dispositivo.')}</p><button className="rb-button rb-secondary" type="button" onClick={()=>{setResult(null);setValues({...empty});}}>{tr('Nuova richiesta')}</button></div>:<form className="rb-trial-form" onSubmit={submit} aria-busy={busy}>
       {import.meta.env.DEV&&<p className="rb-trial-preview">{tr('Anteprima locale: la richiesta non viene inviata online.')}</p>}
       <fieldset disabled={busy}><legend>{tr('Quale piano ti interessa?')}</legend><div className="rb-trial-plans">{[...rebitesPlans,{id:'undecided' as const,name:tr('Da decidere')}].map(item=><label key={item.id}><input type="radio" name="rebites-plan" value={item.id} checked={plan===item.id} onChange={()=>onPlan(item.id)}/><span>{item.name}{item.id==='rebites'&&<small>{tr('Sala in arrivo')}</small>}</span></label>)}</div>
       <div className="rb-trial-fields"><label><span>{tr('Nome del locale')}</span><input name="company" autoComplete="organization" required maxLength={160} value={values.company} onChange={event=>field('company',event.target.value)}/></label><label><span>{tr('Il tuo nome')}</span><input name="name" autoComplete="name" required maxLength={100} value={values.name} onChange={event=>field('name',event.target.value)}/></label><label><span>{tr('Email')}</span><input type="email" name="email" autoComplete="email" required maxLength={254} value={values.email} onChange={event=>field('email',event.target.value)}/></label><label><span>{tr('Telefono (facoltativo)')}</span><input type="tel" name="phone" autoComplete="tel" maxLength={40} value={values.phone} onChange={event=>field('phone',event.target.value)}/></label></div>
@@ -33,5 +44,7 @@ export function RebitesTrialForm({plan,onPlan}:{plan:RebitesPlanId;onPlan:(plan:
       <button type="submit" className="rb-button rb-primary rb-trial-submit" disabled={busy}>{busy?<Mail size={18}/>:<Send size={18}/>} {tr(busy?'Invio in corso…':'Voglio provarlo nel mio locale')}</button>
       </fieldset>
     </form>}
+    <a className="rb-trial-whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer"><MessageCircle size={19} aria-hidden="true"/>{tr('Scrivici su WhatsApp')}</a>
+    </div>
   </section>;
 }

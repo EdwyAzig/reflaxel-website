@@ -28,3 +28,9 @@
 .rb-access .rb-access-entry{align-self:center;display:grid;gap:14px;text-align:center}
 .rb-access-entry .rb-button{justify-content:center;min-height:48px}
 .rb-access-entry small{font-size:14px;color:#62596c}
+
+.rb-trial-panel{display:grid;min-width:0;gap:12px}
+.rb-trial-whatsapp{display:inline-flex;align-items:center;justify-content:center;justify-self:start;gap:9px;min-height:44px;padding:8px 14px;border:1px solid #c8ded1;border-radius:10px;background:#f4faf6;color:#175d37;font-size:15px;font-weight:650;text-decoration:none}
+.rb-trial-whatsapp:hover{background:#e8f4ec;border-color:#a4cdb0}
+.rb-trial-whatsapp:focus-visible{outline:2px solid #175d37;outline-offset:3px}
+@media(max-width:700px){.rb-trial-whatsapp{justify-self:stretch}}
