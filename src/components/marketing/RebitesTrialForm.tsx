@@ -3,9 +3,13 @@ import {CheckCircle2,Mail,MessageCircle,Send,Store} from 'lucide-react';
 import {company} from '@/data/company';
 import {getLocale,localizeHref,translate as tr} from '@/i18n/core';
 import {submitContact} from '@/services/contact';
+import { BusinessDetailsFields } from '@/components/forms/BusinessDetailsFields';
+import { EmailInput, PhoneInput } from '@/components/forms/ContactInputs';
+import { emptyBusiness, fillBusinessBlanks } from '@/services/businessDetails';
+import { isValidPhone } from '@/services/contactInput';
 import {rebitesPlans,rebitesTrialPayload,type RebitesPlanId,type RebitesTrialValues} from '@/data/rebitesOffer';
 
-const empty:RebitesTrialValues={company:'',name:'',email:'',phone:'',note:'',privacy:false,website:''};
+const empty:RebitesTrialValues & typeof emptyBusiness={...emptyBusiness,company:'',name:'',email:'',phone:'',note:'',privacy:false,website:''};
 export function RebitesTrialForm({plan,onPlan}:{plan:RebitesPlanId;onPlan:(plan:RebitesPlanId)=>void}){
   const [values,setValues]=useState({...empty}),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const [result,setResult]=useState<'local'|'sent'|null>(null);
@@ -17,8 +21,13 @@ export function RebitesTrialForm({plan,onPlan}:{plan:RebitesPlanId;onPlan:(plan:
   async function submit(event:FormEvent<HTMLFormElement>){
     event.preventDefault();
     if(submitting.current)return;
-    if(!values.company.trim()||!values.name.trim()){
+    if(!(values.company.trim()||values.legalName.trim())||!values.name.trim()){
       setError(tr('Inserisci il nome del locale e il tuo nome.'));
+      return;
+    }
+    if (!isValidPhone(values.phone)) {
+      setError(tr('Controlla il numero, incluso il prefisso internazionale.'));
+      event.currentTarget.querySelector<HTMLInputElement>('#rb-trial-phone')?.focus();
       return;
     }
     submitting.current=true;
@@ -36,10 +45,13 @@ export function RebitesTrialForm({plan,onPlan}:{plan:RebitesPlanId;onPlan:(plan:
     {result?<div ref={resultRef} className="rb-trial-result" role="status" tabIndex={-1}><CheckCircle2 size={32}/><h3>{tr(result==='sent'?'Richiesta inviata.':'Richiesta salvata in anteprima.')}</h3><p>{tr(result==='sent'?'Ti contattiamo per parlare del tuo locale.':'Nessun messaggio inviato: questa richiesta è salvata soltanto su questo dispositivo.')}</p><button className="rb-button rb-secondary" type="button" onClick={()=>{setResult(null);setValues({...empty});}}>{tr('Nuova richiesta')}</button></div>:<form className="rb-trial-form" onSubmit={submit} aria-busy={busy}>
       {import.meta.env.DEV&&<p className="rb-trial-preview">{tr('Anteprima locale: la richiesta non viene inviata online.')}</p>}
       <fieldset disabled={busy}><legend>{tr('Quale piano ti interessa?')}</legend><div className="rb-trial-plans">{[...rebitesPlans,{id:'undecided' as const,name:tr('Da decidere')}].map(item=><label key={item.id}><input type="radio" name="rebites-plan" value={item.id} checked={plan===item.id} onChange={()=>onPlan(item.id)}/><span>{item.name}{item.id==='rebites'&&<small>{tr('Sala in arrivo')}</small>}</span></label>)}</div>
-      <div className="rb-trial-fields"><label><span>{tr('Nome del locale')}</span><input name="company" autoComplete="organization" required maxLength={160} value={values.company} onChange={event=>field('company',event.target.value)}/></label><label><span>{tr('Il tuo nome')}</span><input name="name" autoComplete="name" required maxLength={100} value={values.name} onChange={event=>field('name',event.target.value)}/></label><label><span>{tr('Email')}</span><input type="email" name="email" autoComplete="email" required maxLength={254} value={values.email} onChange={event=>field('email',event.target.value)}/></label><label><span>{tr('Telefono (facoltativo)')}</span><input type="tel" name="phone" autoComplete="tel" maxLength={40} value={values.phone} onChange={event=>field('phone',event.target.value)}/></label></div>
+      <div className="rb-trial-fields"><label><span>{tr('Nome del locale')}</span><input name="company" autoComplete="organization" required={!values.legalName.trim()} maxLength={160} placeholder={values.legalName} value={values.company} onChange={event=>field('company',event.target.value)}/></label><label><span>{tr('Il tuo nome')}</span><input name="name" autoComplete="name" required maxLength={100} value={values.name} onChange={event=>field('name',event.target.value)}/></label><div className="smart-contact-field"><label htmlFor="rb-trial-email">{tr('Email')}</label><EmailInput id="rb-trial-email" name="email" required value={values.email} onValue={email => field('email', email)}/></div><label><span>{tr('Telefono (facoltativo)')}</span><PhoneInput id="rb-trial-phone" name="phone" value={values.phone} onValue={phone => field('phone', phone)}/></label></div>
+      <BusinessDetailsFields value={values}
+        onChange={business => setValues(previous => ({...previous, ...business}))}
+        onFound={business => setValues(previous => ({...previous, ...fillBusinessBlanks(previous, business)}))}/>
       <details className="rb-trial-note"><summary>{tr('Aggiungi una nota (facoltativo)')}</summary><label className="sr-only" htmlFor="rb-trial-message">{tr('Il tuo messaggio')}</label><textarea id="rb-trial-message" name="message" rows={3} maxLength={1200} value={values.note} onChange={event=>field('note',event.target.value)}/></details>
       <div hidden aria-hidden="true"><label>{tr('Sito web')}<input name="website" tabIndex={-1} autoComplete="off" value={values.website} onChange={event=>field('website',event.target.value)}/></label></div>
-      <label className="rb-trial-privacy"><input type="checkbox" name="privacy" required checked={values.privacy} onChange={event=>field('privacy',event.target.checked)}/><span>{tr('Ho letto l’informativa privacy e acconsento a essere ricontattato per questa richiesta.')} <a href={localizeHref('/privacy')} target="_blank" rel="noopener noreferrer">{tr('Leggi la privacy')}</a></span></label>
+      <label className="rb-trial-privacy"><input type="checkbox" name="privacy" required checked={values.privacy} onChange={event=>field('privacy',event.target.checked)}/><span>{tr('Ho letto l’informativa sulla privacy.')} <a href={localizeHref('/privacy')} target="_blank" rel="noopener noreferrer">{tr('Leggi la privacy')}</a></span></label>
       {error&&<p className="rb-form-error" role="alert">{error}</p>}
       <button type="submit" className="rb-button rb-primary rb-trial-submit" disabled={busy}>{busy?<Mail size={18}/>:<Send size={18}/>} {tr(busy?'Invio in corso…':'Voglio provarlo nel mio locale')}</button>
       </fieldset>

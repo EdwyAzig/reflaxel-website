@@ -1,4 +1,4 @@
-import { contactFormName, contactFields } from '@/data/contactFields';
+import { contactKind, contactKinds, contactFields } from '@/data/contactFields';
 type ContactInput=Record<string,unknown>;
 interface DeliveryOptions {production:boolean;apiUrl?:string;delivery?:string;fetcher:typeof fetch;saveLocal:(data:ContactInput)=>Promise<unknown>}
 /** A successful public submission requires a successful remote response. */
@@ -12,7 +12,7 @@ export async function deliverContact(data:ContactInput,options:DeliveryOptions):
  }
  if(options.production){
   if(options.delivery!=='netlify')throw new Error('Invio non disponibile. Scrivici a info.reflaxel@gmail.com.');
-  const encoded=new URLSearchParams({'form-name':contactFormName});
+  const encoded=new URLSearchParams({'form-name':contactKinds[contactKind(data)].form});
   for(const field of contactFields)if(data[field]!==undefined)encoded.set(field,String(data[field]));
   const response=await options.fetcher('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:encoded.toString()});
   if(!response.ok)throw new Error('Non siamo riusciti a inviare la richiesta. Scrivici a info.reflaxel@gmail.com.');

@@ -1,0 +1,18 @@
+.smart-contact-field { display: grid; min-width: 0; gap: .35rem; }
+.smart-contact-field > input { width: 100%; }
+.smart-field-error { color: #a42a21; font-size: .82rem; }
+.smart-field-hint { font-size: .82rem; min-width: 0; overflow-wrap: anywhere; }
+.smart-field-action { color: inherit; text-decoration: underline; text-underline-offset: .15em; min-height: 34px; text-align: left; }
+.smart-business { border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); border-radius: .65rem; min-width: 0; }
+.smart-business > summary { cursor: pointer; min-height: 44px; padding: .65rem .85rem; font-weight: 600; }
+.smart-business > summary svg { display: inline-block; vertical-align: middle; margin: 0 .45rem; }
+.smart-business-content { display: grid; gap: .55rem; padding: 0 .85rem .85rem; }
+.smart-business-content label { font-size: .9rem; font-weight: 550; }
+.smart-business-content small:empty { display: none; }
+.smart-business-content input { width: 100%; min-width: 0; }
+.smart-lookup-row { display: flex; align-items: stretch; gap: .5rem; }
+.smart-lookup-button { min-height: 44px; flex: none; display: inline-flex; gap: .4rem; align-items: center; justify-content: center; border: 1px solid currentColor; border-radius: .5rem; padding-inline: .65rem; font-size: .85rem; }
+.smart-lookup-button:disabled { opacity: .6; }
+.rb-trial-form .smart-business { margin-top: 1rem; }
+.rb-trial-form .smart-business input { min-height: 48px; padding: .65rem .75rem; border: 1px solid #d5c6e0; border-radius: .55rem; background: #fff; font-size: 16px; }
+@media (max-width: 420px) { .smart-lookup-row { flex-wrap: wrap; } .smart-lookup-button { width: 100%; } }

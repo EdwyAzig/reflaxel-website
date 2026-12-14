@@ -48,7 +48,7 @@ export function ContactSection() {
                       @
                     </span>
                     <span>
-                      <span className="block text-xs text-[#8a8992]">{tr("E-mail")}</span>
+                      <span className="block text-xs text-[#5e5765]">{tr("E-mail")}</span>
                       <span className="font-medium">{company.contact.email}</span>
                     </span>
                   </a>
@@ -61,7 +61,7 @@ export function ContactSection() {
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
                        {tr("Tel")} </span>
                     <span>
-                      <span className="block text-xs text-[#8a8992]">{tr("Telefono")}</span>
+                      <span className="block text-xs text-[#5e5765]">{tr("Telefono")}</span>
                       <span className="font-medium">{company.contact.phoneDisplay}</span>
                     </span>
                   </a>
@@ -73,7 +73,7 @@ export function ContactSection() {
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#928bc9]/15 text-[#6d5da8] text-xs font-bold">
                      {tr("Demo")} </span>
                   <span>
-                    <span className="block text-xs text-[#8a8992]">{tr("Senza registrazione")}</span>
+                    <span className="block text-xs text-[#5e5765]">{tr("Senza registrazione")}</span>
                     <span className="font-medium">{t.nav.tryDemo}</span>
                   </span>
                 </Link>
@@ -85,7 +85,7 @@ export function ContactSection() {
                     ↗
                   </span>
                   <span>
-                    <span className="block text-xs text-[#8a8992]">{tr("Reparto dedicato")}</span>
+                    <span className="block text-xs text-[#5e5765]">{tr("Reparto dedicato")}</span>
                     <span className="font-medium">{tr("Idee → Realtà")}</span>
                   </span>
                 </a>

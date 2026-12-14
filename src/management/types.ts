@@ -1,9 +1,11 @@
+import type { BusinessDetails } from '@/services/businessDetails';
+
 export type Program='referral'|'affiliate'|'solution'|'supplier';
 export type SaleStatus='quote'|'active'|'completed'|'cancelled';
 export type ProjectStage='brief'|'design'|'development'|'review'|'delivered';
 export interface RebitesAccount{userId:string;email:string;createdAt:string}
-export interface Client{id:string;name:string;email:string;phone:string;website:string;notes:string;createdAt:string;origin:'manual'|'portfolio'|'lead';rebitesAccount?:RebitesAccount;rebitesRequested?:boolean}
-export interface Lead{id:string;fingerprint:string;name:string;company:string;email:string;phone:string;message:string;service:string;program:string;summary:string;createdAt:string;status:'new'|'qualified'|'converted'|'archived';clientId?:string}
+export interface Client{id:string;name:string;email:string;phone:string;website:string;notes:string;createdAt:string;origin:'manual'|'portfolio'|'lead';rebitesAccount?:RebitesAccount;rebitesRequested?:boolean;business?:BusinessDetails}
+export interface Lead{id:string;fingerprint:string;name:string;company:string;email:string;phone:string;message:string;service:string;program:string;summary:string;createdAt:string;status:'new'|'qualified'|'converted'|'archived';clientId?:string;business?:BusinessDetails}
 export interface Sale{id:string;clientId:string;serviceId:string;title:string;setupCents:number;monthlyCents:number;minimumMonths:number;startDate:string;status:SaleStatus;promo:boolean;createdAt:string}
 export interface Project{id:string;saleId:string;clientId:string;name:string;stage:ProjectStage;dueDate:string;clientNote:string;internalNote:string}
 export interface Partner{id:string;clientId:string;program:Program;rateBps:number;agreement:string;active:boolean}

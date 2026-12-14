@@ -34,3 +34,15 @@
 .rb-trial-whatsapp:hover{background:#e8f4ec;border-color:#a4cdb0}
 .rb-trial-whatsapp:focus-visible{outline:2px solid #175d37;outline-offset:3px}
 @media(max-width:700px){.rb-trial-whatsapp{justify-self:stretch}}
+
+.rb-page .rb-hero-copy h1 { font-size: clamp(2.6rem, 5.65vw, 5.5rem); line-height: .99; letter-spacing: -.042em; max-width: 13ch; }
+.rb-page .rb-hero-copy > p { max-width: 41ch; text-wrap: pretty; }
+.rb-page .rb-price-extras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 30px; margin: 24px 0 0; padding: 18px 0; border-top: 1px solid #dfd6e5; }
+.rb-page .rb-price-extras dt { color: #331f3f; font-size: 1rem; font-weight: 650; }
+.rb-page .rb-price-extras dd { margin: 4px 0 0; color: #5e5267; font-size: .94rem; line-height: 1.5; }
+@media (max-width: 600px) {
+  .rb-page .rb-hero-copy h1 { font-size: clamp(2.25rem, 9.7vw, 3.75rem); max-width: 16ch; }
+  .rb-page .rb-hero-copy > p { margin-block: 14px 18px; }
+  .rb-page .rb-quiet { margin-top: 10px; }
+  .rb-page .rb-price-extras { grid-template-columns: 1fr; }
+}

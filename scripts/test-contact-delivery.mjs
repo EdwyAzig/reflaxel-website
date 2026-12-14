@@ -12,7 +12,21 @@ const settings={production:false,saveLocal:async()=>{local++;},fetcher:async(url
 assert.deepEqual(await deliverContact(sample,settings),{mode:'local'});assert.equal(local,1);assert.equal(requests.length,0);
 assert.deepEqual(await deliverContact(sample,{...settings,production:true,delivery:'netlify'}),{mode:'sent'});
 assert.equal(local,1,'Public visitors must not initialize the local CRM.');
-let body=new URLSearchParams(requests[0].init.body);assert.equal(body.get('form-name'),'reflaxel-projects');assert.equal(body.get('marketingSummary'),sample.marketingSummary);assert.equal(body.get('privacy'),'true');
+let body=new URLSearchParams(requests[0].init.body);assert.equal(body.get('form-name'),'reflaxel-marketing');assert.equal(body.get('marketingSummary'),sample.marketingSummary);assert.equal(body.get('privacy'),'true');
+for (const [service, source, formName] of [
+ ['sites', undefined, 'reflaxel-siti-web'],
+ ['software', 'rebites-trial', 'reflaxel-rebites'],
+ ['factory', undefined, 'reflaxel-fabbriche'],
+ ['growth', undefined, 'reflaxel-growth-hub'],
+ ['software', undefined, 'reflaxel-software'],
+ ['custom', undefined, 'reflaxel-projects'],
+]) {
+  const request = {...sample, service, source, vatNumber: 'IT01234567897', legalName: 'Azienda di prova', registeredOffice: 'Via di prova'};
+  await deliverContact(request,{...settings,production:true,delivery:'netlify'});
+  const data = new URLSearchParams(requests.at(-1).init.body);
+  assert.equal(data.get('form-name'),formName);
+  for (const key of ['vatNumber','legalName','registeredOffice']) assert.equal(data.get(key),request[key]);
+}
 await assert.rejects(deliverContact(sample,{...settings,production:true}),/Invio non disponibile/);
 await assert.rejects(deliverContact(sample,{...settings,production:true,delivery:'netlify',fetcher:async()=>new Response('',{status:404})}),/inviare/);
 await deliverContact(sample,{...settings,production:true,apiUrl:'/custom-contact'});assert.equal(requests.at(-1).url,'/custom-contact');assert.equal(JSON.parse(requests.at(-1).init.body).email,sample.email);

@@ -1,6 +1,7 @@
 import { saveWebsiteContact } from '@/management/storage';
 import { deliverContact } from './contactDelivery';
-export interface ContactFormData {
+import type { BusinessDetails } from './businessDetails';
+export interface ContactFormData extends Partial<BusinessDetails> {
   preferredChannel?: 'email'|'whatsapp';
   locale?: 'it'|'en'|'ro';
   name: string;

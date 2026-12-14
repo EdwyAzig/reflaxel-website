@@ -20,15 +20,25 @@ for(const route of release.indexableRoutes){
  assert.ok(!html.includes('https://flexius.it'));
 }
 const sitemap=await fs.readFile(path.join(dist,'sitemap.xml'),'utf8');
-for(const hidden of ['/area-clienti','/gestionale','/demo','/studio','localhost','127.0.0.1'])assert.ok(!sitemap.includes(hidden),'Non-indexable URL in sitemap: '+hidden);
+for(const hidden of ['/area-clienti','/gestionale','/ads-manager','/demo','/studio','/login','localhost','127.0.0.1'])assert.ok(!sitemap.includes(hidden),'Non-indexable URL in sitemap: '+hidden);
 for(const route of ['/area-clienti','/demo','/studio'])assert.match(await fs.readFile(path.join(dist,route.slice(1),'index.html'),'utf8'),/noindex,nofollow/);
 const html=await fs.readFile(path.join(dist,'index.html'),'utf8');
 for(const language of release.languages){
- for(const route of ['area-clienti','demo','studio'])assert.match(await fs.readFile(path.join(dist,language,route,'index.html'),'utf8'),/noindex,nofollow/);
+ for(const route of ['area-clienti','demo','studio','gestionale','ads-manager','login']){
+  const internal=await fs.readFile(path.join(dist,language,route,'index.html'),'utf8');
+  assert.match(internal,/noindex,nofollow/);
+  assert.doesNotMatch(internal,/hreflang=/);
+ }
  const localized=await fs.readFile(path.join(dist,language,'marketing/index.html'),'utf8');
  assert.ok(localized.includes({it:'Contenuti social e campagne pubblicitarie',en:'Social content and advertising campaigns',ro:'Conținut social și campanii publicitare'}[language]));
 }
-assert.match(html,/name="reflaxel-projects"[^>]+data-netlify="true"/);
+for (const name of ['projects','siti-web','marketing','software','fabbriche','growth-hub','rebites']) {
+ const form=html.match(new RegExp('<form name="reflaxel-'+name+'"[^>]*>.*?</form>'))?.[0];
+ assert.ok(form, 'Form Netlify mancante: '+name);
+ assert.match(form,/data-netlify="true"/);
+ assert.match(form,/name="subject" data-remove-prefix value="\[RE: Flaxel\]/);
+ for(const field of ['email','vatNumber','legalName','registeredOffice'])assert.ok(form.includes('name="'+field+'"'));
+}
 for(const field of ['locale','email','service','websiteSummary','marketingSummary','privacy','website'])assert.ok(html.includes('name="'+field+'"'),'Netlify form missing '+field);
 const image=await sharp(path.join(dist,'social/reflaxel-lexy-1200x630.png')).metadata();
 // The founders chose illustrated avatars: photographic portraits must not ship.

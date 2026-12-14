@@ -1,7 +1,7 @@
 // i18n: explicit source copy
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUpRight, ArrowRight, Factory, Tablet, Monitor, BellRing, Check, CheckCheck, PackageCheck, Layers, Boxes, ClipboardCheck, LockKeyhole, RotateCcw, CircleHelp, Wrench, ScanLine, FileCheck2, Network, Settings2, ShieldCheck, ChevronDown } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, ArrowRight, Factory, Tablet, Monitor, BellRing, Check, CheckCheck, PackageCheck, Layers, Boxes, ClipboardCheck, LockKeyhole, RotateCcw, CircleHelp, Wrench, ScanLine, FileCheck2, Network, ShieldCheck, ChevronDown } from 'lucide-react';
 import { Seo } from '@/components/Seo';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { translate as tr } from '@/i18n/core';
@@ -48,7 +48,18 @@ export function FactoryPage() {
   const selection=useMemo(()=>({...initialFactorySelection(),...storedSelection,plan:'factory' as const,addons:(storedSelection.addons??[]).filter(id=>factoryAddons.some(item=>item.id===id))}),[storedSelection]);
   const [preview,setPreview]=useState<FactoryPreview>({names:[tr('Magazzino'),tr('Produzione'),tr('Controllo qualità'),tr('Logistica')],done:[false,false,false,false],alert:false});
   return <div className="rf-site fx-page"><Seo title={factoryTitle} description={factoryDescription} path="/fabbriche"/>
-    <section className="rf-wrap fx-hero"><div className="fx-hero-copy"><span className="rf-eyebrow"><Factory size={15}/>{tr('RE: FLAXEL / SISTEMI PER LA PRODUZIONE')}</span><span className="fx-hero-label">{tr('Dall’ufficio all’ultimo reparto.')}</span><h1>{tr('La tua fabbrica.')}<br/>{tr('Un unico')}<br/><em>{tr('flusso di lavoro.')}</em></h1><p className="rf-hero-description">{tr('Ogni reparto sa cosa fare. Tu sai a che punto è. Colleghiamo persone, commesse e tablet in un sistema progettato intorno alla tua produzione.')}</p><div className="rf-hero-actions"><a className="rf-button rf-button-dark" href="#prova-reparti">{tr('Prova il flusso dei reparti')}<ArrowDown size={17}/></a><a className="rf-text-link" href="#configura-fabbrica">{tr('Configura e scopri i prezzi')}<ArrowDown size={15}/></a><Link className="rf-text-link" to={contactPath}>{tr('Parliamo della tua fabbrica')}<ArrowUpRight size={17}/></Link></div><p className="fx-hero-footnote"><Settings2 size={16}/>{tr('Su misura per il tuo stabilimento. Si può partire da un reparto.')}</p></div><FactoryOverview state={preview}/></section>
+    <section className="rf-wrap fx-hero" aria-labelledby="fx-product-title">
+      <div className="fx-hero-copy">
+        <h1 id="fx-product-title">RE: Fabbriche <em>{tr('Un flusso per tutti i reparti.')}</em></h1>
+        <p className="rf-hero-description">{tr('Ogni reparto sa cosa fare. Tu sai a che punto è. Colleghiamo persone, commesse e tablet in un sistema progettato intorno alla tua produzione.')}</p>
+        <div className="rf-hero-actions" data-mobile-cta-trigger>
+          <a className="rf-button rf-button-dark" href="#prova-reparti">{tr('Prova il flusso dei reparti')}<ArrowDown size={17} aria-hidden="true"/></a>
+          <a className="rf-text-link" href="#configura-fabbrica">{tr('Configura e scopri i prezzi')}<ArrowDown size={15} aria-hidden="true"/></a>
+          <Link className="rf-text-link" to={contactPath}>{tr('Parliamo della tua fabbrica')}<ArrowUpRight size={17} aria-hidden="true"/></Link>
+        </div>
+      </div>
+      <FactoryOverview state={preview}/>
+    </section>
     <div className="fx-principles"><div className="rf-wrap"><span><Tablet size={17}/>{tr('Un tablet per reparto')}</span><span><Network size={17}/>{tr('Una commessa condivisa')}</span><span><Monitor size={17}/>{tr('Una vista per chi coordina')}</span></div></div>
     <FactoryShowroom selection={selection} onPlan={plan=>setSelection(value=>({...value,plan}))} onPreview={setPreview}/>
     <section className="rf-wrap fx-benefits"><ScrollReveal><div className="fx-section-heading"><div><span className="rf-eyebrow">{tr('02 / MENO RINCORSE, PIÙ CHIAREZZA')}</span><h2>{tr('Il lavoro si muove.')}<br/><em>{tr('Le informazioni anche.')}</em></h2></div><p>{tr('Togliamo i passaggi inutili tra un reparto e l’altro: cercare la scheda, chiedere se un pezzo è pronto, ricopiare un aggiornamento. Il dato resta dove serve, insieme alla commessa.')}</p></div></ScrollReveal><div className="fx-benefit-grid">{benefits.map((item,index)=><ScrollReveal key={item.title} delay={index*.06}><article><span>{String(index+1).padStart(2,'0')}</span><item.icon size={30} strokeWidth={1.2}/><h3>{item.title}</h3><p>{item.text}</p></article></ScrollReveal>)}</div></section>

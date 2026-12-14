@@ -22,7 +22,8 @@ export async function saveWebsiteContact(input:Record<string,unknown>){
  const email=str('email',320).toLowerCase(),name=str('name',200);
  if(!email||!name||!input.privacy)throw new Error(tr("Nome, email e consenso sono richiesti."));
  const software=str('service')==='software'?[str('package')&&str('package')!=='undecided'?tr("Piano software richiesto: ")+str('package',100):'',str('operators')?tr("Operatori previsti: ")+str('operators',100):''].filter(Boolean).join(' · '):'';
- const payload={name,company:str('company',200),email,phone:str('phone',100),service:str('service',100),program:str('program',100),message:str('message'),summary:[str('websiteSummary'),str('marketingSummary'),software].filter(Boolean).join('\n')};
+ const business={vatNumber:str('vatNumber',40),legalName:str('legalName',200),registeredOffice:str('registeredOffice',300)};
+ const payload={name,company:str('company',200),email,phone:str('phone',100),service:str('service',100),program:str('program',100),message:str('message'),summary:[str('websiteSummary'),str('marketingSummary'),software].filter(Boolean).join('\n'),business:Object.values(business).some(Boolean)?business:undefined};
  const raw=new TextEncoder().encode(JSON.stringify(payload)+new Date().toISOString().slice(0,10));
  const hash=await crypto.subtle.digest('SHA-256',raw);
  const fingerprint=Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');

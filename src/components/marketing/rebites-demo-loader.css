@@ -37,3 +37,18 @@
 @media(max-width:600px){.rb-demo-intro{padding:25px 20px}.rb-intro-brand{gap:7px;margin-bottom:5px}.rb-intro-brand>strong{font-size:23px}.rb-intro-brand>svg{width:21px}.rb-intro-demo{font-size:10px;padding-left:10px;margin-left:3px}.rb-intro-scene{width:350px;max-width:100%;height:250px;margin:15px 0 18px}.rb-intro-connections{display:none}.rb-intro-halo{width:220px;height:220px;left:calc(50% - 110px);top:5px}.rb-intro-orbit{width:252px;height:252px;left:calc(50% - 126px);top:-11px}.rb-intro-orbit::before{top:32px;left:32px;width:5px;height:5px}.rb-intro-bag-wrap{width:165px;height:218px;left:calc(50% - 82px);top:15px;z-index:2}.rb-intro-steam{top:-4px;transform:scale(.8)}.rb-intro-bag-seal{width:31px;height:31px;right:5px;bottom:51px}.rb-intro-bag-seal>svg{width:15px}.rb-intro-phone{left:20px;top:59px;zoom:.72;z-index:1}.rb-intro-kitchen{right:-2px;top:172px;zoom:.7;z-index:3}.rb-intro-star--one{left:3%;top:18px;font-size:18px}.rb-intro-star--two{right:22%;bottom:0}.rb-intro-spark--one{left:22%;top:14px}.rb-intro-spark--two{left:7%;bottom:3px}.rb-intro-leaf--one{left:27%;top:30px;width:14px;height:8px}.rb-intro-leaf--two{right:0;bottom:8px}.rb-intro-copy h1{font-size:clamp(26px,7vw,32px)}.rb-intro-copy p{font-size:15px;max-width:300px;margin-top:17px}.rb-intro-flow{gap:10px;margin-top:24px}.rb-intro-flow>span{font-size:13px;gap:5px}.rb-intro-flow>i{width:12px}.rb-intro-footnote{font-size:12px}.rb-intro-loading-line{margin-top:21px}.rb-intro-slow{font-size:13px}}
 @media(max-height:700px) and (min-width:601px){.rb-demo-intro{padding-block:20px}.rb-intro-scene{height:260px;zoom:.83;margin-block:0 5px}.rb-intro-brand{margin-bottom:0}.rb-intro-copy h1{font-size:29px}.rb-intro-copy p{margin-top:12px}.rb-intro-flow{margin-top:17px}.rb-intro-loading-line{margin-top:17px}.rb-intro-footnote{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.rb-demo-intro,.rb-demo-intro *,.rb-demo-frame>iframe{animation:none!important;transition:none!important}.rb-demo-intro.is-leaving{transform:none}.rb-intro-packet,.rb-intro-steam,.rb-intro-phone-touch{display:none}.rb-intro-bag-seal,.rb-intro-ticket-check,.rb-intro-order-button>svg{opacity:1}.rb-intro-loading-line>span{width:65%;opacity:.8}}
+
+.rb-demo-intro .rb-intro-copy { animation: none; }
+.rb-demo-intro .rb-intro-copy h1 { font-size: clamp(2rem, 5vw, 3.3rem); color: #fff4ea; }
+.rb-demo-intro .rb-intro-copy p { margin: 8px auto 0; }
+.rb-demo-intro .rb-intro-slow { border: 0; padding: 0; margin-top: 13px; }
+.rb-intro-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 17px; }
+.rb-demo-intro .rb-intro-slow .rb-intro-open { background: #ffb482; color: #261b2d; border-radius: 6px; padding: 0 15px; text-decoration: none; font-weight: 650; }
+.rb-demo-intro .rb-intro-slow .rb-intro-open:hover { background: #ffe0be; }
+.rb-demo-intro .rb-intro-loading-line { margin-top: 8px; }
+.rb-demo-intro .rb-intro-footnote { margin-top: 10px; }
+@media (max-width: 500px) {
+  .rb-demo-intro { padding-block: 18px; }
+  .rb-demo-intro .rb-intro-copy h1 { font-size: 2rem; }
+  .rb-demo-intro .rb-intro-copy p { font-size: .96rem; }
+}

@@ -371,3 +371,33 @@
 .mk-format-ad[data-copy-length="long"] .mk-card-copy{padding:8px 10px}
 .mk-format-ad[data-copy-length="long"] h3{font-size:clamp(16px,1.5vw,20px);line-height:1.08}
 .mk-format-ad[data-copy-length="long"] .mk-card-action{margin-top:6px;padding-top:6px;font-size:7px}
+
+.rf-marketing-page .mk-hero-layout {
+  width: var(--studio-content-width);
+  padding-block: clamp(32px, 5vw, 75px);
+}
+.rf-marketing-page .mk-hero h1 {
+  font: 400 clamp(2.6rem, 5.2vw, 5rem) / .99 Baskervville, Georgia, serif;
+  letter-spacing: -.038em;
+  max-width: 13ch;
+}
+.rf-marketing-page .mk-hero .rf-hero-description {
+  margin-block: 18px 22px;
+  max-width: 46ch;
+  font-size: clamp(1rem, 1.4vw, 1.16rem);
+  line-height: 1.6;
+  color: #594852;
+  text-wrap: pretty;
+}
+.rf-marketing-page .mk-ad-budget-note { margin-top: 15px; color: #594852; font-size: .94rem; }
+.rf-marketing-page .mk-editorial-art { min-width: 0; margin: 0; }
+.rf-marketing-page .mk-editorial-art img { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border-radius: 5px; }
+.rf-marketing-page .mk-editorial-art figcaption { margin-top: 7px; color: #594852; font-size: .85rem; }
+.rf-marketing-page .mk-hero-bottom { justify-content: flex-end; padding-block: 3px; }
+.rf-marketing-page .mk-hero-bottom button { min-height: var(--studio-target); color: #594852; font-size: .84rem; }
+.rf-marketing-page .mk-page-nav > a { align-items: center; min-height: var(--studio-target); font-size: .93rem; }
+@media (max-width: 760px) {
+  .rf-marketing-page .mk-hero-layout { gap: 20px; }
+  .rf-marketing-page .mk-hero h1 { max-width: 17ch; }
+  .rf-marketing-page .mk-hero .rf-hero-description { margin-block: 12px 16px; }
+}

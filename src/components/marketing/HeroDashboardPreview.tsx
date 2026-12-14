@@ -107,14 +107,12 @@ export function HeroDashboardPreview({
   });
 
   return (
-    <Link
-      to="/demo"
-      className={`cms-hero-preview group block rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200/80 shadow-lg sm:shadow-xl bg-white transition-all duration-300 hover:shadow-2xl sm:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500 ${
+    <div
+      className={`cms-hero-preview group relative block rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200/80 shadow-lg sm:shadow-xl bg-white transition-all duration-300 hover:shadow-2xl sm:hover:-translate-y-0.5 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-cyan-500 ${
         isHero ? 'cms-hero-preview--hero md:rounded-[1.15rem] lg:rounded-[1.25rem]' : ''
       } ${isTeaser ? 'cms-hero-preview--teaser lg:rounded-[1.25rem]' : ''}`}
-      aria-label={tr("Apri la demo interattiva del gestionale RE: Flaxel")}
     >
-      <div className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 bg-[#0c0f14] border-b border-white/5">
+      <div className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 bg-[#0c0f14] border-b border-white/5" aria-hidden="true">
         <div className="flex gap-1 sm:gap-1.5 shrink-0">
           <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-red-500/80" />
           <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-amber-500/80" />
@@ -125,13 +123,13 @@ export function HeroDashboardPreview({
            {tr("Panoramica")} </span>
       </div>
 
-      <div className="sm:hidden bg-[#0c0f14] border-b border-white/5 px-3 py-2.5 space-y-2">
+      <div className="sm:hidden bg-[#0c0f14] border-b border-white/5 px-3 py-2.5 space-y-2" aria-hidden="true">
         <PreviewLogo />
         <PreviewSidebarNav compact />
       </div>
 
       <div className="flex items-stretch">
-        <aside className="hero-preview-sidebar hidden sm:flex shrink-0 flex-col self-stretch bg-[#0c0f14] border-r border-white/5">
+        <aside className="hero-preview-sidebar hidden sm:flex shrink-0 flex-col self-stretch bg-[#0c0f14] border-r border-white/5" aria-hidden="true">
           <div className="px-2 md:px-2.5 py-2.5 md:py-3 border-b border-white/5">
             <PreviewLogo />
           </div>
@@ -140,6 +138,7 @@ export function HeroDashboardPreview({
 
         <div className="flex-1 min-w-0 flex flex-col">
           <div
+            aria-hidden="true"
             className={`hero-preview-body flex-1 ${
               isProminent
                 ? 'min-h-[320px] sm:min-h-[380px] lg:min-h-[400px] max-h-[360px] sm:max-h-[440px] lg:max-h-none'
@@ -205,12 +204,12 @@ export function HeroDashboardPreview({
             </div>
           </div>
 
-          <div className="px-2.5 sm:px-3 py-1.5 bg-slate-50 border-t border-slate-100 text-[9px] sm:text-[10px] text-slate-500 text-center group-hover:text-cyan-700 transition-colors">
-            <span className="hidden sm:inline">{tr("Clicca per provare la demo interattiva →")}</span>
-            <span className="sm:hidden">{tr("Tocca per aprire la demo →")}</span>
-          </div>
+          <Link to="/demo" className="block px-2.5 sm:px-3 py-1.5 bg-slate-50 border-t border-slate-100 text-[9px] sm:text-[10px] text-slate-500 text-center group-hover:text-cyan-700 transition-colors">
+            {tr("Apri la demo interattiva del gestionale RE: Flaxel")}
+            <span className="absolute inset-0 z-20" aria-hidden="true" />
+          </Link>
         </div>
       </div>
-    </Link>
+    </div>
   );
 }

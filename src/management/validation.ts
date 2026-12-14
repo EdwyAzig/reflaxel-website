@@ -8,6 +8,12 @@ function date(v:unknown){return text(v,10)&&/^\d{4}-\d{2}-\d{2}$/.test(v as stri
 function cents(v:unknown){return Number.isSafeInteger(v)&&Math.abs(v as number)<=10000000000;}
 function id(v:unknown){return text(v,150)&&!!v;}
 export function safeWebsite(value:string){if(!value.trim())return '';try{const raw=value.trim();if(/^[a-z][a-z\d+.-]*:/i.test(raw)&&!/^https?:\/\//i.test(raw))return '';const u=new URL(/^https?:\/\//i.test(raw)?raw:'https://'+raw);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
+function validBusiness(value: unknown) {
+ if (value === undefined) return true;
+ if (!value || typeof value !== 'object') return false;
+ const record = value as Record<string, unknown>;
+ return text(record.vatNumber, 40) && text(record.legalName, 200) && text(record.registeredOffice, 300);
+}
 export function validateWorkspace(input:unknown):Workspace{
  if(!input||typeof input!=='object')return fail();const d=input as Workspace;
  if(d.version!==1||!Number.isSafeInteger(d.revision)||!text(d.updatedAt,40)||!Number.isFinite(Date.parse(d.updatedAt)))return fail();
@@ -15,6 +21,7 @@ export function validateWorkspace(input:unknown):Workspace{
  for(const key of keys){if(!Array.isArray(d[key])||d[key].length>20000)return fail();for(const row of d[key]){if(!row||!id(row.id)||seen.has(row.id))return fail();seen.add(row.id);}}
  const clients=new Set(d.clients.map(c=>c.id)),sales=new Set(d.sales.map(s=>s.id)),partners=new Set(d.partners.map(p=>p.id)),refs=new Set(d.referrals.map(r=>r.id)),receipts=new Set(d.receipts.map(p=>p.id));
  for(const c of d.clients)if(!text(c.name,200)||!c.name.trim()||![c.email,c.phone,c.website,c.notes,c.createdAt].every(v=>text(v))||!['manual','portfolio','lead'].includes(c.origin))return fail();
+ for(const row of [...d.clients, ...d.leads])if(!validBusiness(row.business))return fail();
  for(const c of d.clients)if(c.rebitesRequested!==undefined&&typeof c.rebitesRequested!=='boolean')return fail();
  for(const c of d.clients)if(c.rebitesAccount){const a=c.rebitesAccount;if(typeof a!=='object'||Object.keys(a).some(k=>!['userId','email','createdAt'].includes(k))||!text(a.userId,36)||!/^[a-f0-9-]{36}$/i.test(a.userId)||!text(a.email,150)||!/^\S+@\S+\.\S+$/.test(a.email)||!text(a.createdAt,40)||!Number.isFinite(Date.parse(a.createdAt)))return fail();}
  for(const l of d.leads)if(![l.fingerprint,l.name,l.company,l.email,l.phone,l.message,l.service,l.program,l.summary,l.createdAt].every(v=>text(v))||!['new','qualified','converted','archived'].includes(l.status)||(l.clientId&&!clients.has(l.clientId)))return fail();

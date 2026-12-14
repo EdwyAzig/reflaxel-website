@@ -1,5 +1,6 @@
 // i18n: explicit source copy
 import { translate as tr, getIntlLocale } from '@/i18n/core';
+import { readVatNumber } from '@/services/businessDetails';
 import type { Client, Workspace, Sale, Receipt, Referral, Program, Service, SaleStatus } from './types';
 export const uid=()=>crypto.randomUUID();
 export const now=()=>new Date().toISOString();
@@ -21,8 +22,10 @@ export function addClient(d:Workspace,input:Omit<Client,'id'|'createdAt'|'origin
 export function convertLead(d:Workspace,id:string){
  const lead=d.leads.find(l=>l.id===id);requireThat(lead,tr("Richiesta non trovata."));
  if(lead.clientId)return lead.clientId;
- let client=d.clients.find(c=>lead.email&&c.email.toLowerCase()===lead.email.toLowerCase());
- if(!client)client=addClient(d,{name:lead.company||lead.name,email:lead.email,phone:lead.phone,website:'',notes:[lead.message,lead.service?tr("Servizio richiesto: ")+lead.service:'',lead.summary].filter(Boolean).join('\n\n'),origin:'lead'});
+ const vat = readVatNumber(lead.business?.vatNumber ?? '')?.normalized;
+ let client = vat ? d.clients.find(c => readVatNumber(c.business?.vatNumber ?? '')?.normalized === vat) : undefined;
+ client ??= d.clients.find(c => lead.email && c.email.toLowerCase() === lead.email.toLowerCase());
+ if(!client)client=addClient(d,{name:lead.company||lead.business?.legalName||lead.name,email:lead.email,phone:lead.phone,website:'',business:lead.business,notes:[lead.message,lead.service?tr("Servizio richiesto: ")+lead.service:'',lead.summary].filter(Boolean).join('\n\n'),origin:'lead'});
  lead.clientId=client.id;lead.status='converted';return client.id;
 }
 export function promoCount(d:Workspace){return new Set(d.sales.filter(s=>s.promo&&s.status!=='quote'&&s.status!=='cancelled').map(s=>s.clientId)).size;}

@@ -15,8 +15,22 @@ export function PartnersPage(){
  const reduced=useReducedMotion();
  const [active,setActive]=useState(1);const [params]=useSearchParams();
  const requested=params.get('program');const program=partnerPrograms.some(item=>item.id===requested)?requested as PartnerProgramId:'affiliate';
+ const preview=partnerPrograms[active];
  return <div className="rf-site rf-partners-page"><Seo title={tr("Growth Hub — Referral, affiliati, partner e fornitori | RE: Flaxel")} description={tr("Entra nell’ecosistema RE: Flaxel: referral da €250 di credito, affiliati al 15%, solution partner e fornitori. Scopri condizioni e candidatura.")} path="/partners"/>
- <section className="rf-growth-hero rf-wrap"><div><p className="rf-eyebrow">{tr("IL LAVORO MIGLIORE NASCE DALLE CONNESSIONI GIUSTE.")}</p><h1>{tr("La tua rete.")}<br/>{tr("Il nostro ecosistema.")}<br/><em>{tr("Più possibilità.")}</em></h1><p className="rf-hero-description">{tr("Presentaci un cliente, porta la tua competenza o fai entrare il tuo catalogo. Referral, affiliazioni e partnership: ogni contributo ha il suo percorso.")}</p><div className="rf-hero-actions"><a className="rf-button rf-button-dark" href={localizeHref("#programmi")}>{tr("Trova il tuo percorso")} <ArrowDown size={17}/></a><a className="rf-text-link" href={localizeHref("#simulatore")}>{tr("Simula le commissioni")} <ArrowUpRight size={15}/></a></div></div><GrowthNetwork active={active} onSelect={setActive}/></section>
+ <section className="rf-growth-hero rf-wrap" aria-labelledby="growth-page-title">
+  <div>
+   <h1 id="growth-page-title">Growth Hub <em>{tr('La tua rete, più possibilità.')}</em></h1>
+   <p className="rf-hero-description">{tr("Presentaci un cliente, porta la tua competenza o fai entrare il tuo catalogo. Referral, affiliazioni e partnership: ogni contributo ha il suo percorso.")}</p>
+   <div className="rf-hero-actions" data-mobile-cta-trigger><a className="rf-button rf-button-dark" href={localizeHref("#programmi")}>{tr("Trova il tuo percorso")} <ArrowDown size={17} aria-hidden="true"/></a><a className="rf-text-link" href={localizeHref("#simulatore")}>{tr("Simula le commissioni")} <ArrowUpRight size={15} aria-hidden="true"/></a></div>
+  </div>
+  <div className="rf-growth-explorer">
+   <GrowthNetwork active={active} onSelect={setActive}/>
+   <div className="rf-growth-program-preview" aria-live="polite">
+    <div><strong>{programNames[preview.id]}</strong><p>{preview.lead}</p></div>
+    <Link to={preview.href}>{tr('Condizioni del programma')} <ArrowUpRight size={17} aria-hidden="true"/></Link>
+   </div>
+  </div>
+ </section>
  <nav className="rf-growth-program-nav" aria-label={tr("Programmi del Growth Hub")}><div className="rf-wrap">{partnerPrograms.map(item=><a key={item.id} href={localizeHref(`#${item.id}`)}><item.icon size={19}/><span>{programNames[item.id]}</span><strong>{item.metric}</strong></a>)}</div></nav>
  <section className="rf-growth-programs rf-wrap" id="programmi"><div className="rf-section-heading"><div><p className="rf-eyebrow">{tr("QUATTRO PERCORSI. OGNUNO CON LE SUE REGOLE.")}</p><h2>{tr("Trova il tuo modo")}<br/><em>{tr("di far parte del progetto.")}</em></h2></div><p>{tr("Prima capisci come funziona.")}<br/>{tr("Poi scegli se partire con noi.")}</p></div>{partnerPrograms.map((item,i)=><article className={`rf-program-detail rf-program-${item.id}`} id={item.id} key={item.id}><div className="rf-program-detail-number">0{i+1}<item.icon size={35} strokeWidth={1.1}/></div><div className="rf-program-detail-copy"><p className="rf-eyebrow">{item.label}</p><h3>{item.title}</h3><p>{item.lead}</p><ul>{item.points.map(point=><li key={point}><Check size={16}/>{point}</li>)}</ul><Link className="rf-button rf-button-dark" to={programApplicationUrl(item.id)}>{item.id==='affiliate'?tr("Richiedi un invito"):item.id==='supplier'?tr("Porta il tuo catalogo"):item.id==='solution'?tr("Diventa partner"):tr("Attiva il tuo percorso referral")}<ArrowUpRight size={18}/></Link></div><div className="rf-program-detail-value"><strong>{item.metric}</strong><span>{item.metricLabel}</span><small>{i===0?tr("CREDITO COMMERCIALE"):i===1?tr("SUI CANONI NETTI INCASSATI"):i===2?tr("PRIMO ANNO / CERTIFIED"):tr("ACCORDO SU PROGETTO")}</small></div></article>)}</section>
  <AffiliateCalculator/>

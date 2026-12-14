@@ -1,46 +1,17 @@
 // i18n: explicit source copy
-import { translate as tr } from '@/i18n/core';
-﻿import { Link } from 'react-router-dom';
-import { Container } from '@/components/ui/Container';
-import { Button } from '@/components/ui/Button';
-import { useContent } from '@/hooks/useContent';
 import { Seo } from '@/components/Seo';
+import { translate as tr } from '@/i18n/core';
+import { LegalLayout } from '@/components/LegalLayout';
 
+const sections = [
+ ["Strumenti necessari","Il sito pubblico non installa strumenti di analytics pubblicitari o cookie di profilazione. La scelta della lingua resta nel browser per ricordare la preferenza. Il cookie reflaxel_studio_session mantiene l’accesso agli ambienti dello studio per un massimo di due ore e viene rimosso all’uscita."],
+ ["Area clienti, demo e strumenti dello studio","L’area clienti, quando attiva, conserva nel browser la sessione Supabase fino all’uscita o alla sua scadenza. La demo locale usa memoria di sessione e archivio del browser per mantenere lo stato della prova. Gli strumenti dello studio possono tenere impostazioni e documenti in IndexedDB o nella memoria del browser fino alla cancellazione o al ripristino."],
+ ["Collegamenti esterni e scelte","I servizi aperti su altri domini, come REBITES e WhatsApp, applicano le loro informative. Puoi cancellare i dati del sito dal browser. Questa operazione chiude le sessioni e può rimuovere bozze o documenti salvati solo su quel dispositivo. Se introdurremo strumenti non necessari, li descriveremo e chiederemo il consenso prima di attivarli, quando richiesto."],
+] as const;
 export function CookiePage() {
-  const t = useContent();
-
-  return (
-    <div className="pt-28 pb-16 min-h-screen section-muted" id="page-cookie">
-      <Seo
-        title={tr("Cookie Policy — RE: Flaxel")}
-        description={tr("Informazioni su cookie tecnici e tecnologie simili utilizzate dal sito.")}
-        path="/cookie"
-      />
-      <Container className="max-w-3xl">
-        <h1 className="text-3xl font-bold text-slate-900 mb-2">{t.cookie.title}</h1>
-        <p className="text-slate-600 mb-8">{t.cookie.subtitle}</p>
-
-        <div className="card-light p-8 space-y-6 text-slate-700 leading-relaxed">
-          {t.cookie.sections.map((s) => (
-            <section key={s.title} className="space-y-2">
-              <h2 className="text-lg font-semibold text-slate-900">{s.title}</h2>
-              {s.paragraphs.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
-            </section>
-          ))}
-        </div>
-
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link to="/">
-            <Button variant="outline">{t.cookie.backHome}</Button>
-          </Link>
-          <Link to="/privacy">
-            <Button variant="outline">{tr("Privacy Policy")}</Button>
-          </Link>
-        </div>
-      </Container>
-    </div>
-  );
+ return <LegalLayout id="page-cookie" title={tr("Cookie e archiviazione nel browser")} intro={tr("Quali dati vengono salvati sul dispositivo e a cosa servono.")}>
+  <Seo title={tr('Cookie Policy — RE: Flaxel')} description={tr("Quali dati vengono salvati sul dispositivo e a cosa servono.")} path="/cookie"/>
+  {sections.map(([title,text])=><section key={title}><h2>{tr(title)}</h2><p>{tr(text)}</p></section>)}
+ </LegalLayout>;
 }
 

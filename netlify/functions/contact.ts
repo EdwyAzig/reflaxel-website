@@ -1,9 +1,13 @@
 import type { Handler } from '@netlify/functions';
+import { contactKind, contactSubject } from '../../src/data/contactFields';
 
 type ContactPayload = {
   preferredChannel?: 'email'|'whatsapp';
   name: string;
   company?: string;
+  vatNumber?: string;
+  legalName?: string;
+  registeredOffice?: string;
   email: string;
   phone?: string;
   operators?: string;
@@ -98,6 +102,9 @@ export const handler: Handler = async (event) => {
     `Nome: ${name}`,
     `Email: ${email}`,
     payload.company ? `Azienda: ${payload.company}` : null,
+    payload.vatNumber ? 'Partita IVA: ' + payload.vatNumber : null,
+    payload.legalName ? 'Ragione sociale: ' + payload.legalName : null,
+    payload.registeredOffice ? 'Sede legale: ' + payload.registeredOffice : null,
     payload.phone ? `Telefono: ${payload.phone}` : null,
     payload.operators ? `Operatori: ${payload.operators}` : null,
     `Servizio: ${String(payload.service ?? 'non specificato')}`,
@@ -120,7 +127,7 @@ export const handler: Handler = async (event) => {
 
   const programLabels: Record<string,string> = {referral:'Referral clienti',affiliate:'Affiliati',solution:'Solution partner',supplier:'Fornitori'};
   const programLabel = programLabels[growthProgram ?? ''] ?? 'Programma da definire';
-  const subject = payload.service === 'growth' ? `Candidatura Growth Hub — ${programLabel} — ${name}` : payload.service === 'sites' ? 'Richiesta sito web — '+name : payload.service === 'marketing' ? `Richiesta piano marketing — ${name}` : `Nuovo progetto RE: Flaxel — ${name} (${plan})`;
+  const subject = contactSubject(contactKind(payload)) + ' — ' + name.replace(/[\r\n]/g, ' ');
 
   const notify = await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -178,6 +185,9 @@ export const handler: Handler = async (event) => {
         company: payload.company,
         email,
         phone: payload.phone,
+        vatNumber: payload.vatNumber,
+        legalName: payload.legalName,
+        registeredOffice: payload.registeredOffice,
         message: [payload.websiteSummary ? 'Sito web: '+payload.websiteSummary : null, growthProgram ? `Growth Hub: ${growthProgram}` : null, payload.marketingSummary ? `Marketing: ${payload.marketingSummary}` : null, payload.message].filter(Boolean).join('\n'),
         package: plan,
         service: payload.service,

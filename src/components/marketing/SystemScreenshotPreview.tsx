@@ -38,7 +38,7 @@ export function SystemScreenshotPreview({
           type="button"
           onClick={() => setFocus('system')}
           className="relative block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-          aria-label={(tr("Ingrandisci ") + (label) + tr(""))}
+          aria-label={tr("Vedi sistema") + ': ' + label}
         >
           <div className="relative overflow-hidden rounded-lg ring-1 ring-slate-200/70 shadow-[0_28px_70px_-20px_rgba(15,23,42,0.45)] transition-transform duration-500 ease-out group-hover:-translate-y-0.5">
             <OptimizedImage
@@ -59,7 +59,7 @@ export function SystemScreenshotPreview({
             type="button"
             onClick={() => setFocus('document')}
             className="absolute z-10 top-1 left-0 w-[46%] max-w-[215px] sm:max-w-[235px] lg:max-w-[255px] -translate-x-[54%] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-            aria-label={(tr("Ingrandisci ") + (document.label) + tr(""))}
+            aria-label={tr("Vedi documento") + ': ' + document.label}
           >
             <div className="relative aspect-[210/297]">
               <MarketingDocumentThumb

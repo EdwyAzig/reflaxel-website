@@ -1,7 +1,7 @@
 import {createHmac,randomBytes,scryptSync,timingSafeEqual} from 'node:crypto';
 import {createClient} from '@supabase/supabase-js';
 
-const lifetime=2*60*60,cookieName='reflaxel_management_session';
+const lifetime=2*60*60,cookieName='reflaxel_studio_session';
 const equal=(a,b)=>a.length===b.length&&timingSafeEqual(a,b);
 export function passwordHash(password,salt=randomBytes(16).toString('hex')){return salt+':'+scryptSync(password,salt,64).toString('hex');}
 function verifyPassword(password,encoded){try{const [salt,hash]=encoded.split(':');return Boolean(salt&&/^[a-f0-9]{128}$/.test(hash)&&equal(Buffer.from(hash,'hex'),scryptSync(password,salt,64)));}catch{return false;}}
@@ -10,20 +10,20 @@ class ApiError extends Error{constructor(message,status=400){super(message);this
 function configuration(env){
  const email=env.REFLAXEL_MANAGEMENT_EMAIL?.trim().toLowerCase(),hash=env.REFLAXEL_MANAGEMENT_PASSWORD_HASH,secret=env.REFLAXEL_MANAGEMENT_SESSION_SECRET;
  const url=env.REBITES_SUPABASE_URL?.trim(),key=env.REBITES_SUPABASE_SERVICE_ROLE_KEY?.trim();
- const origins=(env.REFLAXEL_MANAGEMENT_ORIGINS||'http://127.0.0.1:5174,http://localhost:5174').split(',').map(s=>s.trim()).filter(Boolean);
+ const origins=(env.REFLAXEL_MANAGEMENT_ORIGINS||'https://reflaxel.com,https://www.reflaxel.com,http://127.0.0.1:5174,http://localhost:5174').split(',').map(s=>s.trim()).filter(Boolean);
  let project='';try{const parsed=new URL(url);if(parsed.protocol==='https:'&&/^[a-z0-9]+\.supabase\.co$/.test(parsed.hostname))project=parsed.hostname;}catch{/* Unconfigured server. */}
  const authConfigured=Boolean(email&&hash&&secret?.length>=32);
  return{email,hash,secret,url,key,project,origins,authConfigured,configured:Boolean(authConfigured&&project&&key)};
 }
-function signature(payload,secret){return createHmac('sha256',secret).update(payload).digest('base64url');}
+function signature(payload,cfg){return createHmac('sha256',cfg.secret).update(cfg.hash).update('\0').update(payload).digest('base64url');}
 function session(request,cfg,now){try{
  const token=request.headers.get('cookie')?.split(';').map(s=>s.trim()).find(s=>s.startsWith(cookieName+'='))?.slice(cookieName.length+1);
  if(!token||token.length>2048)return null;const [payload,sig]=token.split('.');
- if(!payload||!sig||!equal(Buffer.from(sig),Buffer.from(signature(payload,cfg.secret))))return null;
+ if(!payload||!sig||!equal(Buffer.from(sig),Buffer.from(signature(payload,cfg))))return null;
  const value=JSON.parse(Buffer.from(payload,'base64url').toString());
  return value.email===cfg.email&&value.project===cfg.project&&Number.isSafeInteger(value.expires)&&value.expires>now&&value.expires<=now+lifetime*1000?value:null;
 }catch{return null;}}
-function sessionCookie(value,request,clear=false){return `${cookieName}=${value}; Path=/api/management/rebites; HttpOnly; SameSite=Strict; Max-Age=${clear?0:lifetime}${new URL(request.url).protocol==='https:'?'; Secure':''}`;}
+function sessionCookie(value,request,clear=false){return `${cookieName}=${value}; Path=/; HttpOnly; SameSite=Strict; Max-Age=${clear?0:lifetime}${new URL(request.url).protocol==='https:'?'; Secure':''}`;}
 function safeUser(user){return{id:user.id,email:user.email,createdAt:user.created_at};}
 
 /** Privileged SDK and operator credentials remain on the Reflaxel server. */
@@ -61,7 +61,7 @@ export function createRebitesManagementHandler({environment=()=>process.env,cloc
     if(!valid){const previous=bucket&&bucket.until>clock()?bucket:{count:0,until:clock()+15*60000};failures.set(cfg.email,{...previous,count:previous.count+1});throw new ApiError('Email o password non valide.',401);}
     failures.delete(cfg.email);
     const payload=Buffer.from(JSON.stringify({email:cfg.email,project:cfg.project,expires:clock()+lifetime*1000,nonce:randomBytes(16).toString('hex')})).toString('base64url');
-    return response({authenticated:true,email:cfg.email,project:cfg.project},200,{'Set-Cookie':sessionCookie(payload+'.'+signature(payload,cfg.secret),request)});
+    return response({authenticated:true,email:cfg.email,project:cfg.project},200,{'Set-Cookie':sessionCookie(payload+'.'+signature(payload,cfg),request)});
    }
    if(!logged)throw new ApiError('Accedi con l’account del gestionale Reflaxel.',401);
    if(action==='logout')return response({authenticated:false},200,{'Set-Cookie':sessionCookie('',request,true)});
@@ -84,12 +84,16 @@ export function createRebitesManagementHandler({environment=()=>process.env,cloc
 }
 
 export function rebitesManagementPlugin(environment){
- const handle=createRebitesManagementHandler({environment});
  return{name:'reflaxel-rebites-management',apply:'serve',configureServer(server){
+  const localHosts=()=>{const address=server.httpServer?.address();const port=address&&typeof address==='object'?address.port:server.config.server.port;return ['127.0.0.1:'+port,'localhost:'+port];};
+  const handle=createRebitesManagementHandler({environment:()=>{
+   const env=environment();
+   return {...env,REFLAXEL_MANAGEMENT_ORIGINS:[env.REFLAXEL_MANAGEMENT_ORIGINS,...localHosts().map(host=>'http://'+host)].filter(Boolean).join(',')};
+  }});
   server.middlewares.use(async(req,res,next)=>{
    if(!req.url?.startsWith('/api/management/rebites/'))return next();
    try{
-    const host=req.headers.host;if(!['127.0.0.1:5174','localhost:5174'].includes(host)){res.writeHead(403);res.end();return;}
+    const host=req.headers.host;if(!localHosts().includes(host)){res.writeHead(403);res.end();return;}
     const chunks=[];let size=0;for await(const chunk of req){size+=chunk.length;if(size>12000){res.writeHead(413);res.end();return;}chunks.push(chunk);}
     const request=new Request('http://'+host+req.url,{method:req.method,headers:req.headers,...(req.method!=='GET'&&req.method!=='HEAD'?{body:Buffer.concat(chunks)}:{})});
     const result=await handle(request);res.writeHead(result.status,Object.fromEntries(result.headers));res.end(Buffer.from(await result.arrayBuffer()));

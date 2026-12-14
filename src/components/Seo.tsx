@@ -76,7 +76,16 @@ export function Seo({ title:inputTitle, description:inputDescription, path, imag
     upsertMeta('name', 'description', description);
     upsertLink('canonical', url);
     document.head.querySelectorAll('link[data-language-alternate]').forEach(node=>node.remove());
-    for(const language of [...locales,'x-default'] as const){const alternate=document.createElement('link');alternate.rel='alternate';alternate.hreflang=language;alternate.href=new URL(localizedPath(path,language==='x-default'?'it':language),siteUrl).href;alternate.dataset.languageAlternate='true';document.head.appendChild(alternate);}
+    if (!noIndex) {
+      for (const language of [...locales, 'x-default'] as const) {
+        const alternate = document.createElement('link');
+        alternate.rel = 'alternate';
+        alternate.hreflang = language;
+        alternate.href = new URL(localizedPath(path, language === 'x-default' ? 'it' : language), siteUrl).href;
+        alternate.dataset.languageAlternate = 'true';
+        document.head.appendChild(alternate);
+      }
+    }
 
     upsertMeta('property', 'og:type', 'website');
     upsertMeta('property', 'og:locale', intlLocales[locale].replace('-','_'));
@@ -103,7 +112,7 @@ export function Seo({ title:inputTitle, description:inputDescription, path, imag
     }
 
     removeJsonLdScripts();
-    const structured=page&&!noIndex?pageStructuredData(siteUrl,localizedRoute,{...page,title,description,service:page.service?tr(page.service):undefined},company,locale):jsonLd;
+    const structured=noIndex?undefined:page?pageStructuredData(siteUrl,localizedRoute,{...page,title,description,service:page.service?tr(page.service):undefined},company,locale):jsonLd;
     if (structured) {
       const items = Array.isArray(structured) ? structured : [structured];
       items.forEach((item, i) => upsertJsonLd(`seo-${i}`, item));

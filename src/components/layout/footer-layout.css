@@ -1,0 +1,54 @@
+.rf-layout > .rf-footer {
+  background: #2c2e33;
+  color: #e4dbe9;
+  padding-top: clamp(30px, 5vw, 72px);
+}
+
+.rf-layout .rf-footer .rf-wrap {
+  width: var(--studio-content-width);
+}
+
+.rf-footer-lead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px 28px;
+  padding-bottom: clamp(24px, 3.8vw, 48px);
+  border-bottom: 1px solid #fff4;
+}
+
+.rf-layout .rf-footer .rf-footer-identity .brand-lockup { width: clamp(156px, 18vw, 218px); }
+.rf-footer-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(16px, 2.8vw, 38px);
+  margin-top: 12px;
+}
+
+.rf-footer-contact-links a { display: flex; align-items: center; min-height: 34px; font-size: 1rem; color: #fffdf8; }
+.rf-footer-lead-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.rf-footer-lead-actions .rf-button { min-height: var(--studio-target); padding: 10px 14px; }
+.rf-footer-lead-actions .rf-footer-social { margin: 0; gap: 4px; display: flex; }
+.rf-footer-lead-actions .rf-footer-social > a { display: grid; width: var(--studio-target); height: var(--studio-target); place-items: center; color: #e4dbe9; }
+.rf-footer-lead-actions .rf-footer-social > a:hover { color: #fff; background: #fff2; border-radius: 4px; }
+
+.rf-footer-nav-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 40px);
+  padding-block: clamp(24px, 4vw, 54px);
+}
+
+.rf-footer-nav-grid h2 { font-size: .99rem; font-weight: 600; color: #eadcf4; margin-bottom: 5px; }
+.rf-footer-nav-grid a { display: flex; align-items: center; min-height: 32px; width: fit-content; font-size: .93rem; line-height: 1.35; }
+.rf-footer-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 16px; border-top: 1px solid #fff4; padding-top: 15px; font-size: .81rem; }
+.rf-footer-legal ul { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.rf-footer-legal a { display: flex; min-height: 32px; align-items: center; }
+
+@media (max-width: 700px) {
+  .rf-footer-nav-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .rf-footer-lead { gap: 12px; }
+  .rf-footer-contact-links { display: grid; margin-top: 8px; }
+  .rf-footer-contact-links a { min-height: 38px; }
+}

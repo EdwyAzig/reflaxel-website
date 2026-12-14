@@ -1,4 +1,4 @@
-import {ChefHat,Check,ClipboardList,Flame,Smartphone,UtensilsCrossed} from 'lucide-react';
+import {ChefHat,Check,ClipboardList,Flame,UtensilsCrossed} from 'lucide-react';
 import {translate as tr} from '@/i18n/core';
 import './rebites-demo-loader.css';
 
@@ -8,6 +8,18 @@ export function RebitesDemoLoader({embedded=false,leaving=false,slow=false,desti
     <div className="rb-intro-grain" aria-hidden="true"/>
     <div className="rb-intro-content">
       <div className="rb-intro-brand"><UtensilsCrossed size={24} aria-hidden="true"/><strong>{tr('RE')}<span>{tr('BITES')}</span></strong><span className="rb-intro-demo">{tr('DEMO INTERATTIVA')}</span></div>
+      <div className="rb-intro-copy">
+        <h1>{tr('Prova REBITES')}</h1>
+        <p>{tr('Prova il menù, invia un ordine di esempio e seguilo in cucina.')}</p>
+        <span className="sr-only" role="status">{tr('Caricamento della demo REBITES')}</span>
+      </div>
+      {destination&&(slow||!embedded)&&<div className="rb-intro-slow">
+        {slow&&<p role="status">{tr('Il caricamento sta richiedendo un po’ più di tempo.')}</p>}
+        <div className="rb-intro-actions">
+          <a className="rb-intro-open" href={destination}>{tr(embedded?'Apri a schermo intero':'Apri la demo')}</a>
+          {!embedded&&<a href="/rebites">{tr('Torna a REBITES')}</a>}
+        </div>
+      </div>}
       <div className="rb-intro-scene" aria-hidden="true">
         <div className="rb-intro-halo"/><div className="rb-intro-orbit"/>
         <svg className="rb-intro-connections" viewBox="0 0 760 330" fill="none"><path className="rb-intro-track" d="M180 190C245 295 305 294 379 235S516 94 593 160"/><path className="rb-intro-signal" d="M180 190C245 295 305 294 379 235S516 94 593 160"/><circle className="rb-intro-packet" r="5" fill="#ffb36b"/></svg>
@@ -50,11 +62,8 @@ export function RebitesDemoLoader({embedded=false,leaving=false,slow=false,desti
         <span className="rb-intro-star rb-intro-star--one">✦</span><span className="rb-intro-star rb-intro-star--two">✦</span>
         <span className="rb-intro-leaf rb-intro-leaf--one"/><span className="rb-intro-leaf rb-intro-leaf--two"/>
       </div>
-      <div className="rb-intro-copy" role="status" aria-live="polite" aria-atomic="true"><h1>{tr('Si accende il tuo locale.')}<span>{tr('Un assaggio di REBITES.')}</span></h1><p>{tr('Menù, ordini e cucina. Tra poco puoi provare tutto.')}</p></div>
-      <div className="rb-intro-flow" aria-hidden="true"><span><Smartphone size={17}/>{tr('Menù')}</span><i/><span><ClipboardList size={17}/>{tr('Ordini')}</span><i/><span><ChefHat size={18}/>{tr('Cucina')}</span></div>
       <div className="rb-intro-loading-line" aria-hidden="true"><span/></div>
       <p className="rb-intro-footnote">{tr('Solo dati di esempio. Nessun pagamento reale.')}</p>
-      {destination&&(slow||!embedded)&&<div className="rb-intro-slow">{slow&&<p>{tr('Il caricamento sta richiedendo un po’ più di tempo.')}</p>}<a href={destination}>{tr('Apri a schermo intero')}</a></div>}
     </div>
   </section>;
 }

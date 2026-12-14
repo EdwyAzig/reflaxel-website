@@ -6,6 +6,10 @@
 [functions]
   node_bundler = "esbuild"
 
+[[edge_functions]]
+  path = "/workspace-assets/*"
+  function = "studio-assets"
+
 [build.environment]
   NODE_VERSION = "22"
   VITE_CONTACT_DELIVERY = "netlify"

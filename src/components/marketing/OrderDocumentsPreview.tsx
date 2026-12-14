@@ -52,7 +52,7 @@ export function OrderDocumentsPreview() {
           type="button"
           onClick={() => setFocus('system')}
           className="relative block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-          aria-label={tr("Ingrandisci schermata ordine")}
+          aria-label={tr("Vedi sistema") + ': ' + SYSTEM_IMAGE.label}
         >
           <div className="relative overflow-hidden rounded-lg ring-1 ring-slate-200/70 shadow-[0_28px_70px_-20px_rgba(15,23,42,0.45)] transition-transform duration-500 ease-out group-hover:-translate-y-1">
             <OptimizedImage
@@ -77,7 +77,7 @@ export function OrderDocumentsPreview() {
           type="button"
           onClick={() => setFocus('documents')}
           className="absolute left-0 bottom-0 w-[42%] max-w-[200px] sm:max-w-[230px] lg:max-w-[260px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500/50 focus-visible:ring-offset-4"
-          aria-label={tr("Ingrandisci documenti ordine")}
+          aria-label={tr("Vedi documenti") + ': ' + tr("Documenti generati dall'ordine")}
         >
           <div className="relative aspect-[210/297]">
             {STACK_DOCUMENTS.map((doc) => (

@@ -15,6 +15,10 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/Button';
 import { useContent } from '@/hooks/useContent';
 import { submitContact, type ContactFormData } from '@/services/contact';
+import { BusinessDetailsFields } from '@/components/forms/BusinessDetailsFields';
+import { EmailInput, PhoneInput } from '@/components/forms/ContactInputs';
+import { emptyBusiness, fillBusinessBlanks } from '@/services/businessDetails';
+import { isValidPhone } from '@/services/contactInput';
 
 interface ContactFormProps {
   factorySelection?: FactorySelection;
@@ -47,7 +51,8 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
 
   const baseContext = useMemo(() => leadContext ?? {}, [leadContext]);
 
-  const [form, setForm] = useState<ContactFormData>({
+  const [form, setForm] = useState<ContactFormData & typeof emptyBusiness>({
+    ...emptyBusiness,
     name: '',
     company: '',
     email: '',
@@ -72,17 +77,23 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
   const selectedMarketing = form.service === 'marketing' ? marketingSelection : undefined;
   const selectedFactory = form.service === 'factory' ? factorySelection : undefined;
   const [status, setStatus] = useState<'idle' | 'success' | 'error' | 'prepared'>('idle');
-  const [errorKind, setErrorKind] = useState<'validation' | 'delivery' | 'length' | null>(null);
+  const [errorKind, setErrorKind] = useState<'validation' | 'delivery' | 'length' | 'phone' | null>(null);
   const [loading, setLoading] = useState(false);
 
   useEffect(()=>{setStatus(previous=>previous==='prepared'?'idle':previous);},[form]);
-  const buildPayload=():ContactFormData => ({...form, ...baseContext, preferredChannel:channel, message: [form.message,selectedFactory ? factorySelectionSummary(selectedFactory) : undefined].filter(Boolean).join('\n\n'), locale:getLocale(), websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
+  const buildPayload=():ContactFormData => ({...form, ...baseContext, company: form.company.trim() || form.legalName, preferredChannel:channel, message: [form.message,selectedFactory ? factorySelectionSummary(selectedFactory) : undefined].filter(Boolean).join('\n\n'), locale:getLocale(), websitePlan: selectedWebsiteQuote?.plan.id, websiteGoal: selectedWebsiteQuote?.goal, websiteStyle: selectedWebsite?.style, websiteSetup: selectedWebsiteQuote?.setup, websiteMonthly: selectedWebsiteQuote?.monthly, websiteMinimumMonths: selectedWebsiteQuote?.minimumMonths, websiteSummary: selectedWebsite ? websiteSelectionSummary(selectedWebsite,confirmedWebsiteClients) : undefined, program: form.service === 'growth' ? form.program : undefined, package: form.service === 'software' ? form.package : 'undecided', operators: form.service === 'software' ? form.operators : '', marketingBundle: selectedMarketing?.bundle, marketingGoal: selectedMarketing?.goal, marketingSector: selectedMarketing?.sector, marketingSpending: selectedMarketing?.spending, marketingPlan: selectedMarketing?.plan, marketingDuration: selectedMarketing ? marketingServiceMonths(selectedMarketing) : undefined, adDuration: selectedMarketing ? marketingCommitment(selectedMarketing)?.adMonths : undefined, adChannel: selectedMarketing?.channel, adBudget: selectedMarketing?.budget, marketingSummary: selectedMarketing ? marketingSelectionSummary(selectedMarketing) : undefined});
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!validContactRequest(form,channel)) {
       setErrorKind('validation');
       setStatus('error');
+      return;
+    }
+    if (!isValidPhone(form.phone)) {
+      setErrorKind('phone');
+      setStatus('error');
+      e.currentTarget instanceof HTMLFormElement && e.currentTarget.querySelector<HTMLInputElement>('#phone')?.focus();
       return;
     }
     if (form.website && form.website.trim().length > 0) {
@@ -102,6 +113,7 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
       setErrorKind(null);
       setStatus('success');
       setForm({
+        ...emptyBusiness,
         name: '',
         company: '',
         email: '',
@@ -143,18 +155,21 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
       />
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <FormField {...field(t.contact.name, 'name', true)} labelClass={labelClass}>
-          <input id="name" type="text" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className={inputClass} />
+          <input id="name" name="name" autoComplete="name" maxLength={100} type="text" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className={inputClass} />
         </FormField>
         <FormField {...field(t.contact.company, 'company')} labelClass={labelClass}>
-          <input id="company" type="text" value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} className={inputClass} />
+          <input id="company" name="company" autoComplete="organization" maxLength={200} type="text" value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} className={inputClass} />
         </FormField>
         <FormField {...field(channel==='whatsapp'?tr('Email (facoltativa)'):t.contact.email, 'email', channel==='email')} labelClass={labelClass}>
-          <input id="email" type="email" required={channel==='email'} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className={inputClass} />
+          <EmailInput id="email" name="email" required={channel==='email'} value={form.email} onValue={email => setForm(previous => ({...previous, email}))} className={inputClass} />
         </FormField>
         <FormField {...field(t.contact.phone, 'phone')} labelClass={labelClass}>
-          <input id="phone" type="tel" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} className={inputClass} />
+          <PhoneInput id="phone" name="phone" value={form.phone} onValue={phone => setForm(previous => ({...previous, phone}))} className={inputClass} />
         </FormField>
       </div>
+      <BusinessDetailsFields value={form} inputClass={inputClass}
+        onChange={business => setForm(previous => ({...previous, ...business}))}
+        onFound={business => setForm(previous => ({...previous, ...fillBusinessBlanks(previous, business)}))}/>
       {defaultService !== 'growth' && <>
       <FormField {...field(tr("Di cosa hai bisogno?"), 'service')} labelClass={labelClass}>
         <select id="service" value={form.service} onChange={(e) => setForm({ ...form, service: e.target.value })} className={inputClass}>
@@ -193,7 +208,7 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
       <label className="flex items-start gap-3 cursor-pointer">
         <input type="checkbox" id="privacy-consent" checked={form.privacy} onChange={(e) => setForm({ ...form, privacy: e.target.checked })} className="mt-1 rounded border-slate-500" required />
         <span className={`text-sm ${privacyClass}`}>
-          {t.contact.privacy}{' '}
+          {tr('Ho letto la')}{' '}
           <Link to="/privacy" className="underline underline-offset-2 hover:text-slate-900">
              {tr("Privacy Policy")} </Link>
           .
@@ -205,7 +220,7 @@ export function ContactForm({ defaultPackage = 'undecided', defaultService = 'un
         <p className="text-sm text-red-600 font-medium" role="alert">
           {errorKind === 'delivery'
             ? tr("Invio non riuscito. Riprova tra poco oppure scrivici via email.")
-            : errorKind==='length'?tr('Per WhatsApp il messaggio è troppo lungo. Riducilo oppure scegli email.'):channel==='whatsapp'?tr('Controlla il nome, l’email se inserita e il consenso alla privacy.'):t.contact.error}
+            : errorKind==='phone'?tr('Controlla il numero, incluso il prefisso internazionale.'):errorKind==='length'?tr('Per WhatsApp il messaggio è troppo lungo. Riducilo oppure scegli email.'):channel==='whatsapp'?tr('Controlla il nome, l’email se inserita e il consenso alla privacy.'):t.contact.error}
           {errorKind==='delivery'&&<span className="contact-delivery-fallback"><a href={contactEmailUrl(buildPayload())}>{tr('Apri la tua app email')}</a><button type="button" onClick={()=>{setChannel('whatsapp');setStatus('idle');}}>{tr('Passa a WhatsApp')}</button></span>}
         </p>
       )}

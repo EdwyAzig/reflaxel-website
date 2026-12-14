@@ -19,7 +19,7 @@ export function RebitesDemoPage(){
   const standalone=target?.hostname===rebitesTenantDomain||target?.hostname==='rebites.netlify.app',destination=target?.href;
   useEffect(()=>{
     if(!standalone||!destination)return;
-    const timer=window.setTimeout(()=>window.location.replace(destination),reduced?0:1800);
+    const timer=window.setTimeout(()=>window.location.replace(destination),reduced?0:550);
     return()=>window.clearTimeout(timer);
   },[standalone,destination,reduced]);
   return <div className="rb-demo-page">

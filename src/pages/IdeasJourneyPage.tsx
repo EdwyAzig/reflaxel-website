@@ -1,6 +1,6 @@
 // i18n: explicit source copy
 import { translate as tr, localizeHref } from '@/i18n/core';
-import { useEffect, useState } from 'react';
+import { useState, type KeyboardEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
@@ -76,6 +76,24 @@ const ideaLabStages = [
   },
 ] as const;
 
+function selectStageWithKeyboard(event: KeyboardEvent<HTMLDivElement>, select: (index: number) => void) {
+  const tabs = Array.from(event.currentTarget.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+  const index = tabs.findIndex(tab => tab === event.target);
+  if (index < 0) return;
+
+  let next: number;
+  switch (event.key) {
+    case 'Home': next = 0; break;
+    case 'End': next = tabs.length - 1; break;
+    case 'ArrowLeft': next = (index - 1 + tabs.length) % tabs.length; break;
+    case 'ArrowRight': next = (index + 1) % tabs.length; break;
+    default: return;
+  }
+  event.preventDefault();
+  select(next);
+  tabs[next].focus();
+}
+
 function BlueprintDeck() {
   const [active, setActive] = useState(0);
   const reduced = useReducedMotion();
@@ -83,19 +101,11 @@ function BlueprintDeck() {
   const Icon = item.icon;
   const choose = (index: number) => setActive((index + blueprint.length) % blueprint.length);
 
-  useEffect(() => {
-    if (reduced) return;
-    const timer = window.setTimeout(() => {
-      if (!document.hidden) setActive(current => (current + 1) % blueprint.length);
-    }, 5000);
-    return () => window.clearTimeout(timer);
-  }, [active, reduced]);
-
   return (
     <div className="rf-blueprint-mobile">
-      <div className="rf-blueprint-mobile-nav" role="tablist" aria-label={tr("Le quattro fasi del progetto")}>
+      <div className="rf-blueprint-mobile-nav" role="tablist" aria-label={tr("Le quattro fasi del progetto")} onKeyDown={event => selectStageWithKeyboard(event, choose)}>
         {blueprint.map((phase, index) => (
-          <button key={phase.number} type="button" role="tab" aria-selected={active === index} onClick={() => choose(index)}>
+          <button key={phase.number} type="button" role="tab" id={'blueprint-step-' + index} aria-label={phase.number + ' ' + phase.title} aria-controls="blueprint-step-panel" aria-selected={active === index} tabIndex={active === index ? 0 : -1} onClick={() => choose(index)}>
             <span>{phase.number}</span><i />
           </button>
         ))}
@@ -104,6 +114,8 @@ function BlueprintDeck() {
           <motion.article
             key={item.number}
             role="tabpanel"
+            id="blueprint-step-panel"
+            aria-labelledby={'blueprint-step-' + active}
             initial={reduced ? false : { opacity: .35, x: 28, rotate: 1.5 }}
             animate={{ opacity: 1, x: 0, rotate: 0 }}
             exit={reduced ? {} : { opacity: 0, x: -20, rotate: -1 }}
@@ -127,14 +139,6 @@ function IdeaLab() {
   const reduced = useReducedMotion();
   const stage = ideaLabStages[active];
   const next = () => setActive(current => (current + 1) % ideaLabStages.length);
-
-  useEffect(() => {
-    if (reduced) return;
-    const timer = window.setTimeout(() => {
-      if (!document.hidden) setActive(current => (current + 1) % ideaLabStages.length);
-    }, 5500);
-    return () => window.clearTimeout(timer);
-  }, [active, reduced]);
 
   return (
     <section className="rf-idea-lab" aria-labelledby="idea-lab-title">
@@ -176,10 +180,10 @@ function IdeaLab() {
           </div>
 
           <div className="rf-idea-lab-workbench">
-            <div className="rf-idea-lab-tabs" role="tablist" aria-label={tr("Come trasformiamo un’idea")}>
+            <div className="rf-idea-lab-tabs" role="tablist" aria-label={tr("Come trasformiamo un’idea")} onKeyDown={event => selectStageWithKeyboard(event, setActive)}>
               {ideaLabStages.map((item, index) => (
-                <button key={item.eyebrow} type="button" role="tab" aria-selected={active === index} onClick={() => setActive(index)}>
-                  <span>{String(index + 1).padStart(2, '0')}</span><i /><b>{[tr("Idea"), tr("Offerta"), tr("Esperienza"), tr("Sistema"), tr("Numeri")][index]}</b>
+                <button key={item.eyebrow} type="button" role="tab" id={'idea-lab-step-' + index} aria-controls="idea-lab-step-panel" aria-selected={active === index} tabIndex={active === index ? 0 : -1} onClick={() => setActive(index)}>
+                  <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><i /><b>{[tr("Idea"), tr("Offerta"), tr("Esperienza"), tr("Sistema"), tr("Numeri")][index]}</b>
                 </button>
               ))}
             </div>
@@ -188,6 +192,8 @@ function IdeaLab() {
                 className="rf-idea-lab-panel"
                 key={stage.eyebrow}
                 role="tabpanel"
+                id="idea-lab-step-panel"
+                aria-labelledby={'idea-lab-step-' + active}
                 initial={reduced ? false : { opacity: .35, x: 24 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={reduced ? {} : { opacity: 0, x: -18 }}
@@ -240,43 +246,26 @@ export function IdeasJourneyPage() {
 
       <section className="rf-service-hero rf-ideas-hero rf-wrap">
         <div className="rf-ideas-hero-copy">
-          <p className="rf-eyebrow"><span className="rf-status-dot" />  {tr("01 / IDEE, STRATEGIA & NUOVI INIZI")}</p>
-          <h1>{tr("Tu portaci")}<br />{tr("quell’idea che")}<br /><em>{tr("non ti lascia stare.")}</em></h1>
-          <p className="rf-hero-description">
-             {tr("Non deve essere già perfetta. Non devi avere un’azienda, un team o tutte le risposte. Partiamo da ciò che immagini e costruiamo il piano, i numeri e gli strumenti per farlo esistere davvero.")} </p>
-          <div className="rf-hero-actions">
+          <h1>{tr('Dall’idea alla realtà.')} <em>{tr('Si parte da ciò che immagini.')}</em></h1>
+          <p className="rf-hero-description">{tr('Definiamo strategia, costi e strumenti per lanciare la tua attività. Puoi arrivare anche con una nota sul telefono.')}</p>
+          <div className="rf-hero-actions" data-mobile-cta-trigger>
             <Link className="rf-button rf-button-dark" to="/#contatti">{tr("Raccontaci la tua idea")} <ArrowUpRight size={19} /></Link>
             <a className="rf-text-link" href={localizeHref("#idea-lab-title")}>{tr("Guarda cosa succede dopo")} <ArrowDown size={16} /></a>
           </div>
-          <p className="rf-ideas-hero-note"><Sparkles size={15} />  {tr("Puoi arrivare anche solo con una nota sul telefono.")}</p>
         </div>
 
-        <motion.div className="rf-idea-board" aria-label={tr("Da un’idea a un progetto completo")} initial={reduced ? false : { opacity: 0, y: 35, rotate: 2 }} animate={{ opacity: 1, y: 0, rotate: 0 }} whileHover={reduced ? {} : { rotate: -1, scale: 1.012 }} transition={{ duration: reduced ? 0 : .9, ease: [.16, 1, .3, 1] }}>
-          <span className="rf-board-label">{tr("WORK IN PROGRESS / LA TUA PROSSIMA COSA")}</span>
-          <div className="rf-idea-paper">
-            <span className="rf-paper-tape" />
-            <small>{tr("PUNTO DI PARTENZA")}</small>
-            <p>{tr("E se")}<br /><em>{tr("lo facessimo")}<br />{tr("davvero?")}</em></p>
-            <div className="rf-paper-line" />
-            <span>{tr("NON SERVE SAPERE GIÀ COME.")}</span>
-          </div>
-          <div className="rf-idea-note"><Check size={18} /><span>{tr("Noi partiamo da qui.")}</span></div>
-          <span className="rf-idea-board-chip rf-idea-board-chip-one">{tr("PIANO")}</span>
-          <span className="rf-idea-board-chip rf-idea-board-chip-two">{tr("SITO")}</span>
-          <span className="rf-idea-board-chip rf-idea-board-chip-three">{tr("GESTIONE")}</span>
-          <span className="rf-idea-board-chip rf-idea-board-chip-four">{tr("LANCIO")}</span>
-          <span className="rf-board-bottom">{tr("DALL’INTUIZIONE A QUALCOSA CHE FUNZIONA. ↗")}</span>
-        </motion.div>
+        <motion.figure className="rf-idea-postcard" initial={reduced ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : .32 }}>
+          <img
+            src="/images/ideas/vespa-liguria-concept.webp"
+            alt={tr('Esempio illustrativo di un’esperienza in Vespa sulla costa ligure')}
+            width={1920} height={1152} fetchPriority="high"
+          />
+          <figcaption>
+            <span>{tr('Esempio illustrativo')}</span>
+            <q>{tr('Vorrei far scoprire la Liguria in Vespa.')}</q>
+          </figcaption>
+        </motion.figure>
       </section>
-
-      <div className="rf-ideas-manifesto" aria-label={tr("Le aree che colleghiamo")}>
-        <div className="rf-ideas-manifesto-track">
-          {[0, 1].map(copy => <div key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
-            <span>{tr("STRATEGIA")}</span><i>✦</i><span>{tr("NUMERI")}</span><i>✦</i><span>{tr("IDENTITÀ")}</span><i>✦</i>
-            <span>{tr("SITO")}</span><i>✦</i><span>{tr("SOFTWARE")}</span><i>✦</i><span>{tr("MARKETING")}</span><i>✦</i><span>{tr("CRESCITA")}</span><i>✦</i>
-          </div>)}
-        </div>
-      </div>
 
       <IdeaLab />
 

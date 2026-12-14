@@ -1,15 +1,65 @@
 // i18n: explicit source copy
-import { translate as tr, localizeHref } from '@/i18n/core';
+import { translate as tr } from '@/i18n/core';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, CirclePlay, Check, Pause, Play, Users, Package, Truck, ArrowDown, Workflow } from 'lucide-react';
-import { motion } from 'framer-motion';
-import { SoftwarePreviewMotion } from '@/components/software/SoftwarePreviewMotion';
-import { HeroDashboardPreview } from '@/components/marketing/HeroDashboardPreview';
-export function HeroSection({motionEnabled=true,reduced=false,onToggleMotion}:{motionEnabled?:boolean;reduced?:boolean;onToggleMotion?:()=>void}){
- return <section id="prodotto" className="rf-software-hero"><div className="sx-hero-grid" aria-hidden="true"/><div className="rf-wrap">
-  <div className="sx-hero-layout"><div className="rf-software-hero-heading"><div><p className="rf-eyebrow"><Workflow size={15}/>  {tr("04 / SOFTWARE & GESTIONE")}</p><h1>{tr("Il lavoro scorre.")}<br/><em>{tr("Tu hai il controllo.")}</em></h1></div><div><p className="rf-hero-description">{tr("Clienti, ordini, magazzino e logistica. Un unico spazio per seguire il lavoro dal primo contatto alla consegna.")}</p><div className="rf-hero-actions"><Link className="rf-button rf-button-dark" to="/demo">{tr("Entra nella demo")} <CirclePlay size={19}/></Link><Link className="rf-text-link" to="/pricing">{tr("Esplora i piani")} <ArrowUpRight size={17}/></Link></div></div></div>
-  <SoftwarePreviewMotion motionEnabled={motionEnabled}><motion.div className="sx-workspace-stage" initial={motionEnabled?{opacity:0,y:20}:false} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:.6}}><div className="sx-workspace-tabs" aria-hidden="true"><span><Users size={14}/>  {tr("Clienti")}</span><i/><span><Package size={14}/>  {tr("Magazzino")}</span><i/><span><Truck size={14}/>  {tr("Consegne")}</span><small>{tr("OGNI PARTE, COLLEGATA.")}</small></div><div className="rf-dashboard-frame"><div className="rf-dashboard-label"><span><span className="rf-status-dot"/>  {tr("RE: FLAXEL WORKSPACE")}</span><span>{tr("ANTEPRIMA CON DATI DI ESEMPIO")}</span></div><HeroDashboardPreview variant="hero"/></div><div className="sx-workspace-foot"><p>{tr("Una visione d’insieme.")}<br/><strong>{tr("Il dettaglio, quando ti serve.")}</strong></p><Link to="/demo">{tr("Apri il workspace")}<ArrowUpRight size={17}/></Link></div></motion.div></SoftwarePreviewMotion></div>
-  <div className="sx-hero-bottom"><div className="rf-software-promises">{[tr("Demo con dati di esempio"),tr("Nessuna registrazione"),tr("Dall’ordine alla consegna")].map(item=><span key={item}><Check size={14}/>{item}</span>)}</div><button type="button" onClick={onToggleMotion} disabled={reduced}>{motionEnabled?<Pause size={13}/>:<Play size={13}/>} {reduced?tr("Movimento ridotto"):motionEnabled?tr("Pausa animazioni"):tr("Riattiva animazioni")}</button></div>
-  <nav className="sx-page-nav" aria-label={tr("Esplora il software")}>{[{href:'#operazioni',label:tr("Le operazioni")},{href:'#workflow',label:tr("Il flusso")},{href:'#prezzi',label:tr("I piani")},{href:'#faq',label:tr("Le risposte")}].map((item,i)=><a href={localizeHref(item.href)} key={item.href}><span>0{i+1}</span>{item.label}<ArrowDown size={13}/></a>)}</nav>
- </div></section>;
+import { ArrowDown, ArrowUpRight, CirclePlay, Pause, Play } from 'lucide-react';
+
+const sections = [
+  { href: '#operazioni', label: 'Le operazioni' },
+  { href: '#workflow', label: 'Il flusso' },
+  { href: '#prezzi', label: 'I piani' },
+  { href: '#faq', label: 'Le risposte' },
+];
+
+export function HeroSection({ motionEnabled = true, reduced = false, onToggleMotion }: { motionEnabled?: boolean; reduced?: boolean; onToggleMotion?: () => void }) {
+  return (
+    <section id="prodotto" className="rf-software-hero" aria-labelledby="sx-showroom-title">
+      <div className="rf-wrap sx-editorial-wrap">
+        <div className="sx-editorial-hero">
+          <div>
+            <h1 id="sx-showroom-title">RE: Showroom <em>{tr('Vendite, ordini e magazzino.')}</em></h1>
+            <p className="rf-hero-description">{tr('Segui clienti, preventivi e consegne nello stesso gestionale, dal primo contatto all’ordine chiuso.')}</p>
+            <div className="rf-hero-actions" data-mobile-cta-trigger>
+              <Link className="rf-button rf-button-dark" to="/demo">{tr('Entra nella demo')} <CirclePlay size={19} aria-hidden="true" /></Link>
+              <Link className="rf-text-link" to="/pricing">{tr('Esplora i piani')} <ArrowUpRight size={17} aria-hidden="true" /></Link>
+            </div>
+          </div>
+          <figure className="sx-editorial-proof">
+            <Link to="/demo" aria-label={tr('Apri la demo interattiva del gestionale RE: Flaxel')}>
+              <img src="/images/software/showroom-demo.webp" width={1024} height={592} alt="" fetchPriority="high" />
+            </Link>
+            <figcaption>{tr('Demo con dati di esempio')}</figcaption>
+            <ol className="sx-showroom-flow">
+              <li>{tr('Preventivi')}</li>
+              <li>{tr('Ordini')}</li>
+              <li>{tr('Consegne')}</li>
+            </ol>
+          </figure>
+        </div>
+        <div className="sx-editorial-tools">
+          <nav className="sx-page-nav" aria-label={tr('Esplora il software')}>
+            {sections.map(item => <a href={item.href} key={item.href}>{tr(item.label)}<ArrowDown size={14} aria-hidden="true" /></a>)}
+          </nav>
+          <button type="button" onClick={onToggleMotion} disabled={reduced}>{motionEnabled ? <Pause size={13} aria-hidden="true" /> : <Play size={13} aria-hidden="true" />} {reduced ? tr('Movimento ridotto') : motionEnabled ? tr('Pausa animazioni') : tr('Riattiva animazioni')}</button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function SoftwareFamily() {
+  return (
+    <section className="sx-editorial-family" aria-labelledby="sx-family-title">
+      <div className="rf-wrap sx-editorial-wrap">
+        <div>
+          <h2 id="sx-family-title">{tr('Altri prodotti e software su misura')}</h2>
+          <p>{tr('Ogni strumento risponde a un flusso di lavoro diverso. Se il tuo progetto richiede integrazioni o funzioni particolari, possiamo definirle insieme.')}</p>
+        </div>
+        <ul>
+          <li><a href="/rebites"><span><strong>REBITES</strong><small>{tr('Menù e ordini d’asporto.')}</small></span><ArrowUpRight size={18} aria-hidden="true" /></a></li>
+          <li><Link to="/fabbriche"><span><strong>RE: Fabbriche</strong><small>{tr('Commesse e avanzamento dei reparti.')}</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link></li>
+          <li><Link to="/?service=custom#contatti"><span><strong>{tr('Software su misura')}</strong><small>{tr('Un progetto per i tuoi processi aziendali.')}</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link></li>
+        </ul>
+      </div>
+    </section>
+  );
 }

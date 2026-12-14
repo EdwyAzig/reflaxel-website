@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Layout, DemoLayout } from '@/components/layout/Layout';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { LandingPage } from '@/pages/LandingPage';
@@ -25,9 +25,8 @@ const CookiePage = lazy(() => import('@/pages/CookiePage').then((m) => ({ defaul
 const TermsPage = lazy(() => import('@/pages/TermsPage').then((m) => ({ default: m.TermsPage })));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })));
 const LoginRedirectPage = lazy(() => import('@/pages/LoginRedirectPage').then((m) => ({ default: m.LoginRedirectPage })));
-// The local archive and its preview are development tools, excluded from public builds.
-const ManagementPage = import.meta.env.DEV ? lazy(() => import('@/management/ManagementPage')) : null;
-const MarketingWorkspacePage = import.meta.env.DEV ? lazy(() => import('@/marketing-workspace/MarketingWorkspacePage')) : null;
+const ManagementPage = lazy(() => import('@/management/ManagementPage'));
+const MarketingWorkspacePage = lazy(() => import('@/marketing-workspace/MarketingWorkspacePage'));
 const ClientAccessPage = lazy(() => import('@/portal/ClientAccessPage'));
 const WorkspaceAccess = lazy(() => import('@/management/ManagementAccess').then(m=>({default:m.ManagementAccess})));
 const StudioPage = lazy(() => import('@/studio/StudioPage'));
@@ -48,10 +47,10 @@ export function App() {
           <BrowserRouter basename={typeof window !== 'undefined' && !localeFromPath(window.location.pathname) ? '' : '/'+getLocale()}>
             <Routes>
               <Route path="rebites/demo" element={<Suspense fallback={<RebitesDemoLoader />}><RebitesDemoPage /></Suspense>} />
-              <Route path="gestionale/*" element={ManagementPage ? <Suspense fallback={<PageLoader />}><ManagementPage /></Suspense> : <Navigate to="/area-clienti" replace />} />
-              <Route path="ads-manager/*" element={MarketingWorkspacePage ? <Suspense fallback={<PageLoader />}><WorkspaceAccess><MarketingWorkspacePage /></WorkspaceAccess></Suspense> : <Navigate to="/area-clienti" replace />} />
+              <Route path="gestionale/*" element={<Suspense fallback={<PageLoader />}><WorkspaceAccess workspace="management"><ManagementPage /></WorkspaceAccess></Suspense>} />
+              <Route path="ads-manager/*" element={<Suspense fallback={<PageLoader />}><WorkspaceAccess workspace="ads"><MarketingWorkspacePage /></WorkspaceAccess></Suspense>} />
               <Route path="area-clienti/*" element={<Suspense fallback={<PageLoader />}><ClientAccessPage /></Suspense>} />
-              <Route path="studio/*" element={<Suspense fallback={<PageLoader />}><WorkspaceAccess><StudioPage /></WorkspaceAccess></Suspense>} />
+              <Route path="studio/*" element={<Suspense fallback={<PageLoader />}><WorkspaceAccess workspace="creative"><StudioPage /></WorkspaceAccess></Suspense>} />
               <Route element={<Layout />}>
                 <Route index element={<LandingPage />} />
                 <Route path="rebites" element={<Suspense fallback={<PageLoader />}><RebitesPage /></Suspense>} />
